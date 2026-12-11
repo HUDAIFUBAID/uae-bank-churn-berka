@@ -1,0 +1,5 @@
+target,campaign,customers,expected_net_aed
+Riskiest 10%,A: Call + cashback to all,449,-47773
+Riskiest 10%,"B: Digital, reward only if kept",449,28080
+Riskiest 20%,A: Call + cashback to all,898,-106010
+Riskiest 20%,"B: Digital, reward only if kept",898,46346

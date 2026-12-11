@@ -1,0 +1,17 @@
+# Raw Berka data is large (trans.csv is ~70 MB); download it from Kaggle instead
+data/raw/
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Power BI temporary files
+*.pbix.bak
+~$*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

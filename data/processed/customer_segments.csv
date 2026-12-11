@@ -1,0 +1,4488 @@
+account_id,segment
+1,"Newer, light users"
+2,Power users (loans & many orders)
+3,Everyday main-bank
+4,Pensioners
+5,Pensioners
+69,"Newer, light users"
+70,Everyday main-bank
+71,Power users (loans & many orders)
+97,Power users (loans & many orders)
+98,Pensioners
+99,Everyday main-bank
+100,Everyday main-bank
+109,"Newer, light users"
+110,Power users (loans & many orders)
+112,Pensioners
+113,Pensioners
+114,Pensioners
+156,"Newer, light users"
+157,Pensioners
+158,Everyday main-bank
+159,Everyday main-bank
+160,Everyday main-bank
+193,Everyday main-bank
+194,Everyday main-bank
+195,Everyday main-bank
+196,Power users (loans & many orders)
+208,Power users (loans & many orders)
+209,Power users (loans & many orders)
+210,Everyday main-bank
+211,"Cash-only, no bills"
+212,Everyday main-bank
+221,Everyday main-bank
+222,"Cash-only, no bills"
+223,"Cash-only, no bills"
+224,Pensioners
+225,Everyday main-bank
+231,"Newer, light users"
+232,"Newer, light users"
+234,Pensioners
+235,"Newer, light users"
+256,"Cash-only, no bills"
+257,Everyday main-bank
+258,Pensioners
+259,Pensioners
+260,Everyday main-bank
+276,"Newer, light users"
+277,"Cash-only, no bills"
+278,Everyday main-bank
+279,"Newer, light users"
+280,Everyday main-bank
+301,"Newer, light users"
+302,Pensioners
+303,Power users (loans & many orders)
+304,Everyday main-bank
+305,Pensioners
+306,"Newer, light users"
+320,"Cash-only, no bills"
+321,Pensioners
+322,Everyday main-bank
+323,Pensioners
+335,Pensioners
+336,Everyday main-bank
+337,"Cash-only, no bills"
+338,"Newer, light users"
+339,Power users (loans & many orders)
+340,Pensioners
+357,"Newer, light users"
+358,Power users (loans & many orders)
+359,Pensioners
+360,"Cash-only, no bills"
+379,Power users (loans & many orders)
+381,"Cash-only, no bills"
+382,"Newer, light users"
+383,"Newer, light users"
+384,"Cash-only, no bills"
+385,Power users (loans & many orders)
+419,"Cash-only, no bills"
+420,Everyday main-bank
+421,"Newer, light users"
+422,"Cash-only, no bills"
+423,"Newer, light users"
+453,Everyday main-bank
+454,Everyday main-bank
+455,Everyday main-bank
+456,"Cash-only, no bills"
+458,Everyday main-bank
+480,Everyday main-bank
+481,Pensioners
+483,"Newer, light users"
+484,Power users (loans & many orders)
+485,Power users (loans & many orders)
+539,"Cash-only, no bills"
+540,"Newer, light users"
+541,Power users (loans & many orders)
+584,"Newer, light users"
+585,"Newer, light users"
+586,"Cash-only, no bills"
+587,"Newer, light users"
+588,Power users (loans & many orders)
+625,Everyday main-bank
+626,Everyday main-bank
+627,Everyday main-bank
+653,"Newer, light users"
+654,Pensioners
+655,Power users (loans & many orders)
+689,Power users (loans & many orders)
+690,Everyday main-bank
+691,"Newer, light users"
+692,Everyday main-bank
+693,Everyday main-bank
+718,Power users (loans & many orders)
+719,Everyday main-bank
+720,"Newer, light users"
+721,"Newer, light users"
+767,Power users (loans & many orders)
+768,"Newer, light users"
+770,"Cash-only, no bills"
+771,Everyday main-bank
+772,Power users (loans & many orders)
+802,Pensioners
+803,"Cash-only, no bills"
+804,Everyday main-bank
+805,Overdraft-stressed
+806,"Newer, light users"
+807,Everyday main-bank
+828,Everyday main-bank
+829,"Newer, light users"
+830,"Cash-only, no bills"
+831,"Newer, light users"
+832,"Newer, light users"
+833,Pensioners
+834,"Newer, light users"
+836,Everyday main-bank
+856,Power users (loans & many orders)
+857,Pensioners
+858,Everyday main-bank
+859,Power users (loans & many orders)
+860,Everyday main-bank
+887,Pensioners
+888,Pensioners
+889,Pensioners
+890,"Newer, light users"
+891,Pensioners
+949,"Cash-only, no bills"
+950,Everyday main-bank
+951,Pensioners
+952,"Newer, light users"
+953,Everyday main-bank
+988,Pensioners
+989,Pensioners
+990,Everyday main-bank
+991,Everyday main-bank
+1013,"Newer, light users"
+1014,"Newer, light users"
+1015,"Newer, light users"
+1016,Everyday main-bank
+1017,Everyday main-bank
+1052,"Newer, light users"
+1053,Everyday main-bank
+1054,Everyday main-bank
+1079,Everyday main-bank
+1080,Everyday main-bank
+1081,Pensioners
+1082,Pensioners
+1083,Power users (loans & many orders)
+1154,Everyday main-bank
+1155,Pensioners
+1156,"Newer, light users"
+1157,"Cash-only, no bills"
+1158,Pensioners
+1159,Everyday main-bank
+1181,"Newer, light users"
+1182,"Cash-only, no bills"
+1183,Everyday main-bank
+1184,"Cash-only, no bills"
+1185,Pensioners
+1186,"Newer, light users"
+1187,Pensioners
+1205,Pensioners
+1206,Pensioners
+1207,Everyday main-bank
+1208,"Newer, light users"
+1209,Pensioners
+1210,"Cash-only, no bills"
+1248,Pensioners
+1249,Power users (loans & many orders)
+1250,Power users (loans & many orders)
+1251,Everyday main-bank
+1296,Pensioners
+1297,Everyday main-bank
+1298,Everyday main-bank
+1299,Everyday main-bank
+1373,"Newer, light users"
+1374,"Cash-only, no bills"
+1375,Power users (loans & many orders)
+1376,Pensioners
+1403,Everyday main-bank
+1404,Power users (loans & many orders)
+1424,Everyday main-bank
+1425,Everyday main-bank
+1426,Pensioners
+1427,Everyday main-bank
+1429,"Newer, light users"
+1463,Everyday main-bank
+1464,"Cash-only, no bills"
+1465,Everyday main-bank
+1466,"Newer, light users"
+1467,Everyday main-bank
+34,Everyday main-bank
+35,Pensioners
+36,Everyday main-bank
+66,"Cash-only, no bills"
+67,Power users (loans & many orders)
+68,Power users (loans & many orders)
+105,"Newer, light users"
+106,Everyday main-bank
+107,Power users (loans & many orders)
+108,Everyday main-bank
+149,"Newer, light users"
+150,"Cash-only, no bills"
+151,"Newer, light users"
+174,"Newer, light users"
+176,Power users (loans & many orders)
+177,"Newer, light users"
+178,"Newer, light users"
+179,Power users (loans & many orders)
+180,"Cash-only, no bills"
+386,Everyday main-bank
+387,"Newer, light users"
+388,Everyday main-bank
+389,Everyday main-bank
+410,Pensioners
+411,Everyday main-bank
+412,Everyday main-bank
+413,Pensioners
+414,Everyday main-bank
+435,Pensioners
+436,Power users (loans & many orders)
+437,Everyday main-bank
+438,"Newer, light users"
+463,Everyday main-bank
+464,Pensioners
+465,Everyday main-bank
+466,"Newer, light users"
+554,"Cash-only, no bills"
+555,Power users (loans & many orders)
+556,"Cash-only, no bills"
+557,"Newer, light users"
+589,Everyday main-bank
+590,"Cash-only, no bills"
+591,Pensioners
+592,Pensioners
+593,"Cash-only, no bills"
+594,"Newer, light users"
+595,Everyday main-bank
+596,"Cash-only, no bills"
+628,Everyday main-bank
+629,Pensioners
+656,Everyday main-bank
+657,Everyday main-bank
+658,Pensioners
+659,Everyday main-bank
+702,Pensioners
+703,"Newer, light users"
+704,Everyday main-bank
+705,"Newer, light users"
+706,"Cash-only, no bills"
+734,"Newer, light users"
+735,Pensioners
+736,Pensioners
+737,Pensioners
+738,Power users (loans & many orders)
+794,"Newer, light users"
+795,Everyday main-bank
+796,"Newer, light users"
+797,"Cash-only, no bills"
+798,Everyday main-bank
+800,"Newer, light users"
+801,"Newer, light users"
+842,Pensioners
+843,Power users (loans & many orders)
+844,Everyday main-bank
+845,"Newer, light users"
+863,Everyday main-bank
+864,"Newer, light users"
+865,"Newer, light users"
+866,Power users (loans & many orders)
+906,"Newer, light users"
+907,"Newer, light users"
+908,"Newer, light users"
+909,"Newer, light users"
+910,Pensioners
+911,Everyday main-bank
+931,Power users (loans & many orders)
+932,Pensioners
+933,Pensioners
+934,Pensioners
+935,"Newer, light users"
+1020,Power users (loans & many orders)
+1021,"Newer, light users"
+1022,"Cash-only, no bills"
+1023,"Cash-only, no bills"
+1071,"Cash-only, no bills"
+1072,"Newer, light users"
+1073,Everyday main-bank
+1074,"Cash-only, no bills"
+1075,Everyday main-bank
+1107,Pensioners
+1108,Pensioners
+1109,"Cash-only, no bills"
+1110,"Newer, light users"
+1111,Everyday main-bank
+1124,Power users (loans & many orders)
+1125,Everyday main-bank
+1126,Everyday main-bank
+1127,Everyday main-bank
+1140,"Newer, light users"
+1141,Power users (loans & many orders)
+1142,"Newer, light users"
+1144,"Newer, light users"
+1145,"Newer, light users"
+1165,Everyday main-bank
+1166,Power users (loans & many orders)
+1168,Power users (loans & many orders)
+1262,Pensioners
+1263,"Cash-only, no bills"
+1264,Everyday main-bank
+1265,Pensioners
+1266,Everyday main-bank
+1267,Power users (loans & many orders)
+1268,Everyday main-bank
+1306,Power users (loans & many orders)
+1307,"Newer, light users"
+1308,Pensioners
+1309,Everyday main-bank
+1335,Everyday main-bank
+1336,Everyday main-bank
+1337,Everyday main-bank
+1338,Power users (loans & many orders)
+1377,"Newer, light users"
+1378,Power users (loans & many orders)
+1379,"Newer, light users"
+1380,Everyday main-bank
+1405,Everyday main-bank
+1406,Pensioners
+1407,Power users (loans & many orders)
+1408,"Cash-only, no bills"
+1454,"Newer, light users"
+1455,"Newer, light users"
+1456,"Cash-only, no bills"
+1458,Everyday main-bank
+1459,"Newer, light users"
+1460,Pensioners
+1461,Everyday main-bank
+1510,Everyday main-bank
+1511,"Cash-only, no bills"
+1512,Everyday main-bank
+1513,Power users (loans & many orders)
+1545,Everyday main-bank
+1546,"Newer, light users"
+1547,"Cash-only, no bills"
+1591,Power users (loans & many orders)
+1592,Pensioners
+1593,"Newer, light users"
+1594,Power users (loans & many orders)
+1596,Pensioners
+1597,Pensioners
+1626,"Cash-only, no bills"
+1627,"Cash-only, no bills"
+1628,Pensioners
+1634,"Cash-only, no bills"
+1635,Everyday main-bank
+1636,Everyday main-bank
+1637,Pensioners
+1712,Pensioners
+1713,"Newer, light users"
+1714,Pensioners
+1715,"Cash-only, no bills"
+1716,Everyday main-bank
+1757,"Cash-only, no bills"
+1758,Everyday main-bank
+1759,Everyday main-bank
+1760,Pensioners
+1761,Power users (loans & many orders)
+1782,Pensioners
+1783,"Newer, light users"
+1784,Pensioners
+1785,Pensioners
+1786,Everyday main-bank
+1811,Power users (loans & many orders)
+1812,"Newer, light users"
+1813,Power users (loans & many orders)
+1833,Pensioners
+1834,Everyday main-bank
+1835,Everyday main-bank
+1836,Everyday main-bank
+1880,"Cash-only, no bills"
+1881,"Newer, light users"
+1882,Power users (loans & many orders)
+1884,"Newer, light users"
+1885,"Cash-only, no bills"
+1949,Power users (loans & many orders)
+1950,Everyday main-bank
+1951,Everyday main-bank
+1952,"Cash-only, no bills"
+1976,Everyday main-bank
+1977,"Cash-only, no bills"
+1978,Power users (loans & many orders)
+2002,Pensioners
+2003,"Cash-only, no bills"
+2004,Everyday main-bank
+2005,Everyday main-bank
+2006,Pensioners
+2007,"Cash-only, no bills"
+2008,Everyday main-bank
+2032,Power users (loans & many orders)
+2033,Everyday main-bank
+2034,Everyday main-bank
+2035,Power users (loans & many orders)
+2036,"Newer, light users"
+2037,Everyday main-bank
+2052,Power users (loans & many orders)
+2053,"Newer, light users"
+2054,Power users (loans & many orders)
+2055,"Newer, light users"
+2079,"Cash-only, no bills"
+2080,Power users (loans & many orders)
+2081,"Newer, light users"
+2082,Everyday main-bank
+2083,Everyday main-bank
+2164,Everyday main-bank
+2165,Power users (loans & many orders)
+2166,Everyday main-bank
+2167,Power users (loans & many orders)
+2196,Pensioners
+2197,Everyday main-bank
+2199,Everyday main-bank
+2200,"Newer, light users"
+2201,"Newer, light users"
+2220,Pensioners
+2221,"Newer, light users"
+2222,"Cash-only, no bills"
+2246,"Cash-only, no bills"
+2247,Power users (loans & many orders)
+2250,Everyday main-bank
+2252,"Newer, light users"
+2253,Pensioners
+2280,Everyday main-bank
+2281,Everyday main-bank
+2282,Everyday main-bank
+2285,"Cash-only, no bills"
+2286,Everyday main-bank
+2303,Everyday main-bank
+2304,"Cash-only, no bills"
+2305,Overdraft-stressed
+2306,Everyday main-bank
+3264,Pensioners
+3265,Everyday main-bank
+3266,Pensioners
+3267,Everyday main-bank
+3290,"Cash-only, no bills"
+3291,Pensioners
+3292,Pensioners
+3293,Power users (loans & many orders)
+3294,Everyday main-bank
+3296,Everyday main-bank
+3297,"Cash-only, no bills"
+3337,Everyday main-bank
+3338,"Newer, light users"
+3339,Everyday main-bank
+3342,"Newer, light users"
+3343,Everyday main-bank
+3344,Everyday main-bank
+3345,Overdraft-stressed
+3346,Everyday main-bank
+3378,Everyday main-bank
+3379,"Cash-only, no bills"
+3380,"Newer, light users"
+3381,Everyday main-bank
+3382,"Newer, light users"
+3383,"Newer, light users"
+3384,Pensioners
+3426,Everyday main-bank
+3427,Everyday main-bank
+3428,"Cash-only, no bills"
+3429,Pensioners
+3430,"Newer, light users"
+3431,Everyday main-bank
+3506,Everyday main-bank
+3507,Everyday main-bank
+3508,"Cash-only, no bills"
+3509,Pensioners
+3536,Pensioners
+3537,"Newer, light users"
+3538,"Cash-only, no bills"
+3539,"Cash-only, no bills"
+3581,Everyday main-bank
+3582,"Newer, light users"
+3583,Pensioners
+3584,Power users (loans & many orders)
+3585,Pensioners
+3586,"Cash-only, no bills"
+3605,Power users (loans & many orders)
+3606,"Cash-only, no bills"
+3608,Power users (loans & many orders)
+3609,Everyday main-bank
+3676,Pensioners
+3677,"Newer, light users"
+3678,Overdraft-stressed
+3708,"Cash-only, no bills"
+3709,Power users (loans & many orders)
+3710,Everyday main-bank
+3711,Overdraft-stressed
+3712,Pensioners
+3713,"Cash-only, no bills"
+3738,Everyday main-bank
+3739,"Cash-only, no bills"
+3741,Everyday main-bank
+3742,Pensioners
+3743,Power users (loans & many orders)
+3745,Everyday main-bank
+3760,"Cash-only, no bills"
+3763,Everyday main-bank
+3764,Everyday main-bank
+3765,"Newer, light users"
+3797,"Newer, light users"
+3798,"Newer, light users"
+3799,Power users (loans & many orders)
+3800,Everyday main-bank
+3801,"Cash-only, no bills"
+3802,Pensioners
+3863,Everyday main-bank
+3864,Power users (loans & many orders)
+3865,Everyday main-bank
+3867,Everyday main-bank
+3910,Pensioners
+3911,"Newer, light users"
+3912,Pensioners
+3913,Everyday main-bank
+3914,Everyday main-bank
+3934,Pensioners
+3935,Power users (loans & many orders)
+3936,Power users (loans & many orders)
+3937,Pensioners
+3953,"Cash-only, no bills"
+3954,Pensioners
+3955,Everyday main-bank
+3956,Everyday main-bank
+3982,"Newer, light users"
+3983,"Cash-only, no bills"
+3984,Pensioners
+3985,Pensioners
+3986,Everyday main-bank
+4190,Power users (loans & many orders)
+4195,"Cash-only, no bills"
+4204,"Newer, light users"
+4208,"Newer, light users"
+4214,"Cash-only, no bills"
+4383,Power users (loans & many orders)
+4385,"Cash-only, no bills"
+4386,"Newer, light users"
+4389,"Cash-only, no bills"
+4405,Overdraft-stressed
+4408,Everyday main-bank
+4471,Everyday main-bank
+4473,Power users (loans & many orders)
+4475,"Newer, light users"
+4476,Power users (loans & many orders)
+4478,"Cash-only, no bills"
+4715,"Cash-only, no bills"
+4725,Power users (loans & many orders)
+4727,Power users (loans & many orders)
+4729,"Cash-only, no bills"
+4743,"Cash-only, no bills"
+5180,"Newer, light users"
+5181,"Cash-only, no bills"
+5194,Everyday main-bank
+5196,Power users (loans & many orders)
+5213,"Cash-only, no bills"
+5215,Power users (loans & many orders)
+5593,Power users (loans & many orders)
+5602,"Cash-only, no bills"
+5622,Power users (loans & many orders)
+6461,"Cash-only, no bills"
+6463,Everyday main-bank
+6472,"Cash-only, no bills"
+6473,"Cash-only, no bills"
+7011,"Cash-only, no bills"
+7033,Overdraft-stressed
+7045,"Cash-only, no bills"
+7049,"Cash-only, no bills"
+7052,Overdraft-stressed
+7082,Power users (loans & many orders)
+7099,Power users (loans & many orders)
+7765,Power users (loans & many orders)
+7769,"Cash-only, no bills"
+8261,Power users (loans & many orders)
+8533,"Cash-only, no bills"
+8547,"Cash-only, no bills"
+8558,"Cash-only, no bills"
+8972,Power users (loans & many orders)
+8982,"Cash-only, no bills"
+8998,Overdraft-stressed
+9188,Power users (loans & many orders)
+9192,Overdraft-stressed
+9833,Power users (loans & many orders)
+9859,Power users (loans & many orders)
+10478,"Cash-only, no bills"
+10493,Power users (loans & many orders)
+10520,"Cash-only, no bills"
+10558,Everyday main-bank
+10562,"Cash-only, no bills"
+10812,"Cash-only, no bills"
+10857,Overdraft-stressed
+10884,Power users (loans & many orders)
+10904,"Newer, light users"
+11123,"Cash-only, no bills"
+11135,Power users (loans & many orders)
+11138,"Cash-only, no bills"
+1491,Everyday main-bank
+1492,Pensioners
+1493,Pensioners
+1494,"Cash-only, no bills"
+1495,Everyday main-bank
+1537,"Cash-only, no bills"
+1538,Everyday main-bank
+1539,Overdraft-stressed
+1581,Everyday main-bank
+1582,Pensioners
+1583,Overdraft-stressed
+1584,"Newer, light users"
+1707,"Newer, light users"
+1708,Everyday main-bank
+1709,Everyday main-bank
+1710,Pensioners
+1711,Power users (loans & many orders)
+1743,Pensioners
+1744,Pensioners
+1745,Overdraft-stressed
+1746,"Cash-only, no bills"
+1747,"Newer, light users"
+1749,Everyday main-bank
+1750,Everyday main-bank
+1779,Power users (loans & many orders)
+1780,Everyday main-bank
+1781,"Cash-only, no bills"
+1804,"Cash-only, no bills"
+1805,Everyday main-bank
+1806,Pensioners
+1843,Power users (loans & many orders)
+1844,"Newer, light users"
+1845,Everyday main-bank
+1846,"Newer, light users"
+1912,Pensioners
+1913,Everyday main-bank
+1914,Everyday main-bank
+1915,Everyday main-bank
+1945,"Cash-only, no bills"
+1946,"Newer, light users"
+1947,Pensioners
+1948,Everyday main-bank
+1965,Everyday main-bank
+1966,Everyday main-bank
+1967,Power users (loans & many orders)
+1982,Everyday main-bank
+1983,"Newer, light users"
+1984,"Cash-only, no bills"
+1985,"Newer, light users"
+1986,Everyday main-bank
+1987,"Cash-only, no bills"
+2009,Everyday main-bank
+2010,Pensioners
+2023,Power users (loans & many orders)
+2024,Everyday main-bank
+2025,Everyday main-bank
+2056,"Cash-only, no bills"
+2057,Power users (loans & many orders)
+2058,Power users (loans & many orders)
+2059,"Cash-only, no bills"
+2060,Everyday main-bank
+2061,Everyday main-bank
+2122,Everyday main-bank
+2123,"Newer, light users"
+2124,Everyday main-bank
+2154,"Newer, light users"
+2155,Everyday main-bank
+2156,Everyday main-bank
+2157,Everyday main-bank
+2203,Pensioners
+2204,"Newer, light users"
+2205,Pensioners
+2206,Everyday main-bank
+2207,"Cash-only, no bills"
+2208,"Newer, light users"
+2234,"Newer, light users"
+2235,"Newer, light users"
+2236,Overdraft-stressed
+2237,Power users (loans & many orders)
+2239,Everyday main-bank
+2262,"Cash-only, no bills"
+2263,Everyday main-bank
+2264,Pensioners
+2265,Everyday main-bank
+2266,"Cash-only, no bills"
+2267,Everyday main-bank
+2293,Pensioners
+2294,Everyday main-bank
+2295,"Cash-only, no bills"
+2296,"Newer, light users"
+2297,Power users (loans & many orders)
+2374,"Newer, light users"
+2375,Everyday main-bank
+2376,Everyday main-bank
+2377,Pensioners
+2378,Everyday main-bank
+2421,Power users (loans & many orders)
+2422,Pensioners
+2423,Pensioners
+2424,Everyday main-bank
+2435,Everyday main-bank
+2436,"Cash-only, no bills"
+2437,"Newer, light users"
+2473,"Newer, light users"
+2474,"Newer, light users"
+2475,Power users (loans & many orders)
+2476,Pensioners
+2493,Everyday main-bank
+2494,Power users (loans & many orders)
+2495,"Newer, light users"
+2496,Power users (loans & many orders)
+2509,Power users (loans & many orders)
+2510,Power users (loans & many orders)
+2511,Everyday main-bank
+2513,"Newer, light users"
+2569,Pensioners
+2570,"Newer, light users"
+2571,"Cash-only, no bills"
+2572,"Cash-only, no bills"
+2586,"Cash-only, no bills"
+2587,"Newer, light users"
+2588,Everyday main-bank
+2589,Pensioners
+2590,Power users (loans & many orders)
+2618,Pensioners
+2619,Everyday main-bank
+2620,Everyday main-bank
+2644,Pensioners
+2645,Power users (loans & many orders)
+2646,Everyday main-bank
+2647,Everyday main-bank
+2665,"Cash-only, no bills"
+2666,"Newer, light users"
+2667,"Newer, light users"
+2684,"Newer, light users"
+2685,Pensioners
+2686,Pensioners
+2687,Pensioners
+2688,Pensioners
+2733,Everyday main-bank
+2734,Power users (loans & many orders)
+2736,Everyday main-bank
+2737,Everyday main-bank
+2764,Everyday main-bank
+2765,"Newer, light users"
+2766,"Newer, light users"
+2767,Power users (loans & many orders)
+2768,Everyday main-bank
+2770,Power users (loans & many orders)
+2803,"Cash-only, no bills"
+2804,"Cash-only, no bills"
+2805,"Newer, light users"
+2806,"Newer, light users"
+2807,"Cash-only, no bills"
+2808,"Cash-only, no bills"
+2809,Everyday main-bank
+2820,Pensioners
+2821,Everyday main-bank
+2823,"Newer, light users"
+2824,Power users (loans & many orders)
+2825,Everyday main-bank
+2859,"Cash-only, no bills"
+2860,"Cash-only, no bills"
+2861,Pensioners
+2862,Everyday main-bank
+2882,"Newer, light users"
+2883,Pensioners
+2884,Everyday main-bank
+2885,Everyday main-bank
+2947,Pensioners
+2949,Pensioners
+2950,Everyday main-bank
+2951,Power users (loans & many orders)
+2978,"Newer, light users"
+2979,Pensioners
+2980,Pensioners
+2981,"Newer, light users"
+2982,Power users (loans & many orders)
+2983,"Cash-only, no bills"
+3008,Pensioners
+3009,Pensioners
+3010,"Cash-only, no bills"
+3011,"Newer, light users"
+3036,"Cash-only, no bills"
+3037,Everyday main-bank
+3038,"Cash-only, no bills"
+3051,Power users (loans & many orders)
+3052,"Newer, light users"
+3053,Everyday main-bank
+3055,Pensioners
+3056,Pensioners
+3097,"Newer, light users"
+3098,Everyday main-bank
+3099,Pensioners
+3100,Everyday main-bank
+3101,"Newer, light users"
+3102,"Newer, light users"
+3125,"Newer, light users"
+3126,"Newer, light users"
+3127,Everyday main-bank
+3128,"Cash-only, no bills"
+3129,Pensioners
+3151,Everyday main-bank
+3152,"Newer, light users"
+3153,Power users (loans & many orders)
+3154,Everyday main-bank
+3155,Everyday main-bank
+3172,"Newer, light users"
+27,Everyday main-bank
+29,Power users (loans & many orders)
+30,"Cash-only, no bills"
+41,"Cash-only, no bills"
+42,Power users (loans & many orders)
+43,Everyday main-bank
+44,Pensioners
+72,Power users (loans & many orders)
+73,Everyday main-bank
+75,Everyday main-bank
+76,"Newer, light users"
+120,"Newer, light users"
+121,"Newer, light users"
+122,"Cash-only, no bills"
+123,Pensioners
+181,Everyday main-bank
+182,"Newer, light users"
+183,Everyday main-bank
+184,"Cash-only, no bills"
+395,Power users (loans & many orders)
+396,Power users (loans & many orders)
+430,"Newer, light users"
+431,Everyday main-bank
+432,"Newer, light users"
+433,"Newer, light users"
+434,Everyday main-bank
+467,Everyday main-bank
+468,Everyday main-bank
+469,"Newer, light users"
+470,Power users (loans & many orders)
+486,"Newer, light users"
+487,"Newer, light users"
+488,"Newer, light users"
+489,Everyday main-bank
+498,"Cash-only, no bills"
+500,Everyday main-bank
+501,"Cash-only, no bills"
+573,"Cash-only, no bills"
+574,"Cash-only, no bills"
+575,Everyday main-bank
+576,Pensioners
+608,Pensioners
+609,Power users (loans & many orders)
+610,"Cash-only, no bills"
+611,"Newer, light users"
+612,"Newer, light users"
+650,Pensioners
+651,Everyday main-bank
+652,Everyday main-bank
+686,Power users (loans & many orders)
+687,Everyday main-bank
+688,"Newer, light users"
+713,Pensioners
+714,Pensioners
+715,Power users (loans & many orders)
+716,"Cash-only, no bills"
+717,Everyday main-bank
+744,Pensioners
+745,Pensioners
+746,Pensioners
+747,Everyday main-bank
+773,Everyday main-bank
+774,"Cash-only, no bills"
+872,Everyday main-bank
+873,Power users (loans & many orders)
+874,Power users (loans & many orders)
+875,Pensioners
+876,Pensioners
+877,Everyday main-bank
+878,Everyday main-bank
+900,"Newer, light users"
+901,Pensioners
+902,Power users (loans & many orders)
+917,Everyday main-bank
+918,Everyday main-bank
+919,Everyday main-bank
+920,Pensioners
+921,Pensioners
+922,Power users (loans & many orders)
+954,Power users (loans & many orders)
+955,Everyday main-bank
+956,"Cash-only, no bills"
+957,"Newer, light users"
+958,Pensioners
+980,Everyday main-bank
+981,Everyday main-bank
+982,Power users (loans & many orders)
+1032,"Cash-only, no bills"
+1033,"Newer, light users"
+1034,Everyday main-bank
+1035,Everyday main-bank
+1036,Everyday main-bank
+1037,Power users (loans & many orders)
+1055,"Newer, light users"
+1056,"Newer, light users"
+1057,Pensioners
+1058,Everyday main-bank
+1059,"Newer, light users"
+1090,Everyday main-bank
+1091,"Newer, light users"
+1092,Everyday main-bank
+1093,Power users (loans & many orders)
+1094,Pensioners
+1095,Power users (loans & many orders)
+1096,Pensioners
+1116,Everyday main-bank
+1117,Pensioners
+1118,Everyday main-bank
+1120,Pensioners
+1133,Pensioners
+1134,Everyday main-bank
+1238,Pensioners
+1239,Pensioners
+1240,"Newer, light users"
+1241,Power users (loans & many orders)
+1273,Everyday main-bank
+1274,"Cash-only, no bills"
+1275,Pensioners
+1276,Power users (loans & many orders)
+1302,Pensioners
+1303,"Newer, light users"
+1304,"Cash-only, no bills"
+1305,"Cash-only, no bills"
+1339,"Newer, light users"
+1340,"Newer, light users"
+1341,"Newer, light users"
+1342,Everyday main-bank
+1344,"Cash-only, no bills"
+1357,Everyday main-bank
+1358,Everyday main-bank
+1359,"Newer, light users"
+1360,"Cash-only, no bills"
+1361,Everyday main-bank
+1362,"Newer, light users"
+1363,Power users (loans & many orders)
+1398,"Newer, light users"
+1399,Power users (loans & many orders)
+1401,Pensioners
+1402,Power users (loans & many orders)
+1417,Everyday main-bank
+1418,Everyday main-bank
+1419,Pensioners
+1420,Pensioners
+1468,"Newer, light users"
+1469,Pensioners
+1470,Everyday main-bank
+1471,Power users (loans & many orders)
+1500,Everyday main-bank
+1501,Pensioners
+1502,Everyday main-bank
+1503,Pensioners
+1504,Everyday main-bank
+1505,Overdraft-stressed
+1540,Everyday main-bank
+1541,"Cash-only, no bills"
+1542,Pensioners
+1543,"Cash-only, no bills"
+1544,Everyday main-bank
+1576,Everyday main-bank
+1577,Power users (loans & many orders)
+1578,Pensioners
+1579,Everyday main-bank
+1580,"Cash-only, no bills"
+1615,Pensioners
+1616,"Newer, light users"
+1617,Pensioners
+1618,Everyday main-bank
+1619,Everyday main-bank
+1620,Pensioners
+1621,Everyday main-bank
+1687,Pensioners
+1688,Pensioners
+1689,Pensioners
+1731,Pensioners
+1732,Everyday main-bank
+1733,Everyday main-bank
+1734,Everyday main-bank
+1764,"Newer, light users"
+1765,Pensioners
+1766,Power users (loans & many orders)
+1767,Power users (loans & many orders)
+1789,"Newer, light users"
+1790,Everyday main-bank
+1791,Everyday main-bank
+1792,Pensioners
+1793,Everyday main-bank
+1794,Power users (loans & many orders)
+1823,Pensioners
+1824,Everyday main-bank
+1825,Everyday main-bank
+1826,Everyday main-bank
+1853,"Cash-only, no bills"
+1854,Everyday main-bank
+1855,Pensioners
+1856,"Newer, light users"
+1857,"Newer, light users"
+1858,Pensioners
+1935,"Cash-only, no bills"
+1936,"Newer, light users"
+1937,Pensioners
+1938,Everyday main-bank
+1968,"Newer, light users"
+1969,Everyday main-bank
+1970,Everyday main-bank
+1988,Everyday main-bank
+1989,Pensioners
+1990,"Newer, light users"
+1991,Power users (loans & many orders)
+3173,Pensioners
+3174,Pensioners
+3175,Pensioners
+3176,Pensioners
+3177,"Newer, light users"
+3178,"Newer, light users"
+3179,Everyday main-bank
+3202,Pensioners
+3203,"Newer, light users"
+3204,"Cash-only, no bills"
+3205,Pensioners
+3206,Everyday main-bank
+3213,"Newer, light users"
+3214,Pensioners
+3216,Everyday main-bank
+3217,Everyday main-bank
+3218,Everyday main-bank
+3329,Power users (loans & many orders)
+3330,Everyday main-bank
+3331,Everyday main-bank
+3332,"Cash-only, no bills"
+3333,"Newer, light users"
+3334,"Newer, light users"
+3335,"Newer, light users"
+3336,Pensioners
+3373,Everyday main-bank
+3374,Overdraft-stressed
+3375,"Cash-only, no bills"
+3376,Everyday main-bank
+3377,Everyday main-bank
+3406,Pensioners
+3407,Overdraft-stressed
+3408,"Cash-only, no bills"
+3409,Pensioners
+3410,Power users (loans & many orders)
+3453,Everyday main-bank
+3454,Pensioners
+3455,"Cash-only, no bills"
+3456,Pensioners
+3457,Pensioners
+3514,"Newer, light users"
+3515,Pensioners
+3516,"Cash-only, no bills"
+3517,"Cash-only, no bills"
+3518,Everyday main-bank
+3519,"Newer, light users"
+3540,"Newer, light users"
+3541,Pensioners
+3542,"Newer, light users"
+3543,"Newer, light users"
+3544,Everyday main-bank
+3545,Everyday main-bank
+3572,Pensioners
+3573,"Newer, light users"
+3574,"Newer, light users"
+3575,Everyday main-bank
+3576,Pensioners
+3595,Everyday main-bank
+3596,"Cash-only, no bills"
+3597,Everyday main-bank
+3598,"Newer, light users"
+3599,Pensioners
+3634,"Cash-only, no bills"
+3635,"Newer, light users"
+3636,Power users (loans & many orders)
+3637,Power users (loans & many orders)
+3638,Everyday main-bank
+3688,"Cash-only, no bills"
+3689,"Cash-only, no bills"
+3690,Everyday main-bank
+3691,Pensioners
+3692,Pensioners
+3718,Everyday main-bank
+3719,Everyday main-bank
+3720,Pensioners
+3721,"Newer, light users"
+3749,Everyday main-bank
+3750,Everyday main-bank
+3751,Everyday main-bank
+3778,Everyday main-bank
+3779,Power users (loans & many orders)
+3780,Pensioners
+3788,"Cash-only, no bills"
+3789,Everyday main-bank
+3790,"Cash-only, no bills"
+3791,Power users (loans & many orders)
+3811,Everyday main-bank
+3812,Pensioners
+3813,"Newer, light users"
+3815,"Cash-only, no bills"
+3816,"Newer, light users"
+3817,Everyday main-bank
+3834,Power users (loans & many orders)
+3835,Everyday main-bank
+3856,Pensioners
+3857,"Newer, light users"
+3858,"Cash-only, no bills"
+3859,Overdraft-stressed
+3860,Everyday main-bank
+3861,Everyday main-bank
+3862,Power users (loans & many orders)
+3872,Power users (loans & many orders)
+3874,Everyday main-bank
+3875,"Cash-only, no bills"
+3876,Everyday main-bank
+3877,Everyday main-bank
+3897,Everyday main-bank
+3898,Pensioners
+3899,Everyday main-bank
+3901,"Cash-only, no bills"
+3902,Everyday main-bank
+3903,Everyday main-bank
+3924,Pensioners
+3925,Everyday main-bank
+3926,Pensioners
+3927,Everyday main-bank
+3974,Everyday main-bank
+3975,"Newer, light users"
+3976,Pensioners
+3977,Pensioners
+3978,Power users (loans & many orders)
+4010,Everyday main-bank
+4013,Everyday main-bank
+4014,"Cash-only, no bills"
+4026,Everyday main-bank
+4090,"Newer, light users"
+4091,Everyday main-bank
+4092,"Cash-only, no bills"
+4093,"Newer, light users"
+4099,Power users (loans & many orders)
+4102,"Newer, light users"
+4103,"Cash-only, no bills"
+4245,Everyday main-bank
+4253,Everyday main-bank
+4254,"Newer, light users"
+4255,"Cash-only, no bills"
+4329,"Cash-only, no bills"
+4330,Everyday main-bank
+4332,"Newer, light users"
+4336,Everyday main-bank
+4337,"Cash-only, no bills"
+4526,"Cash-only, no bills"
+4527,"Cash-only, no bills"
+4533,Everyday main-bank
+4534,"Newer, light users"
+4537,"Cash-only, no bills"
+4538,"Newer, light users"
+4543,"Cash-only, no bills"
+4550,Power users (loans & many orders)
+4746,"Cash-only, no bills"
+4753,Overdraft-stressed
+4768,Overdraft-stressed
+4774,Power users (loans & many orders)
+4937,Power users (loans & many orders)
+4948,Power users (loans & many orders)
+5066,Power users (loans & many orders)
+5072,Power users (loans & many orders)
+5092,Overdraft-stressed
+5250,Overdraft-stressed
+5256,"Cash-only, no bills"
+5263,Power users (loans & many orders)
+5267,"Cash-only, no bills"
+5369,Overdraft-stressed
+5372,"Cash-only, no bills"
+5385,Power users (loans & many orders)
+5870,"Cash-only, no bills"
+5878,"Cash-only, no bills"
+5891,"Cash-only, no bills"
+5912,Power users (loans & many orders)
+5927,Overdraft-stressed
+6157,Power users (loans & many orders)
+6158,Overdraft-stressed
+6226,"Cash-only, no bills"
+6265,Power users (loans & many orders)
+6425,"Cash-only, no bills"
+6434,Power users (loans & many orders)
+6440,"Cash-only, no bills"
+6453,Power users (loans & many orders)
+6688,Power users (loans & many orders)
+6699,Power users (loans & many orders)
+6701,"Cash-only, no bills"
+6706,Power users (loans & many orders)
+6902,Power users (loans & many orders)
+6910,"Cash-only, no bills"
+6922,"Cash-only, no bills"
+6924,Power users (loans & many orders)
+7231,"Cash-only, no bills"
+7240,Power users (loans & many orders)
+7262,Power users (loans & many orders)
+7546,Power users (loans & many orders)
+7559,Everyday main-bank
+7562,"Cash-only, no bills"
+7565,Power users (loans & many orders)
+7957,Power users (loans & many orders)
+7965,Power users (loans & many orders)
+7966,Overdraft-stressed
+8129,Power users (loans & many orders)
+8132,"Cash-only, no bills"
+8149,"Cash-only, no bills"
+8341,Overdraft-stressed
+8377,Power users (loans & many orders)
+8381,Overdraft-stressed
+8405,Power users (loans & many orders)
+8505,"Cash-only, no bills"
+8519,Power users (loans & many orders)
+8523,"Cash-only, no bills"
+8625,Power users (loans & many orders)
+8628,Everyday main-bank
+19,Overdraft-stressed
+20,"Newer, light users"
+21,"Newer, light users"
+22,Everyday main-bank
+56,Everyday main-bank
+57,Everyday main-bank
+58,Overdraft-stressed
+59,Everyday main-bank
+86,"Newer, light users"
+88,"Newer, light users"
+89,"Newer, light users"
+90,Power users (loans & many orders)
+124,"Newer, light users"
+125,"Cash-only, no bills"
+126,Everyday main-bank
+127,"Newer, light users"
+128,"Cash-only, no bills"
+152,"Newer, light users"
+153,Everyday main-bank
+154,Everyday main-bank
+155,Everyday main-bank
+189,Power users (loans & many orders)
+190,Power users (loans & many orders)
+191,"Cash-only, no bills"
+192,Pensioners
+197,Everyday main-bank
+198,Pensioners
+199,"Newer, light users"
+200,"Cash-only, no bills"
+213,Everyday main-bank
+214,"Newer, light users"
+215,"Newer, light users"
+216,Pensioners
+217,Everyday main-bank
+226,Everyday main-bank
+227,Everyday main-bank
+228,Everyday main-bank
+229,Pensioners
+230,Power users (loans & many orders)
+261,"Newer, light users"
+263,Everyday main-bank
+264,Everyday main-bank
+265,Pensioners
+266,"Cash-only, no bills"
+267,Pensioners
+281,Everyday main-bank
+282,Everyday main-bank
+283,Pensioners
+284,"Newer, light users"
+285,"Cash-only, no bills"
+307,"Cash-only, no bills"
+308,"Newer, light users"
+309,"Cash-only, no bills"
+311,Power users (loans & many orders)
+312,Everyday main-bank
+313,"Newer, light users"
+314,Power users (loans & many orders)
+324,Pensioners
+325,Pensioners
+326,Pensioners
+327,Everyday main-bank
+328,Pensioners
+329,Everyday main-bank
+341,"Newer, light users"
+342,"Newer, light users"
+343,Everyday main-bank
+344,Power users (loans & many orders)
+371,"Newer, light users"
+372,Everyday main-bank
+373,Everyday main-bank
+374,"Cash-only, no bills"
+415,Everyday main-bank
+416,Pensioners
+417,"Cash-only, no bills"
+418,Everyday main-bank
+444,Everyday main-bank
+445,Everyday main-bank
+446,Everyday main-bank
+476,"Newer, light users"
+477,Power users (loans & many orders)
+478,Everyday main-bank
+479,"Newer, light users"
+490,"Newer, light users"
+491,Everyday main-bank
+492,Overdraft-stressed
+493,"Cash-only, no bills"
+502,"Newer, light users"
+503,Everyday main-bank
+504,"Newer, light users"
+505,"Newer, light users"
+506,Power users (loans & many orders)
+507,"Newer, light users"
+641,Everyday main-bank
+643,"Newer, light users"
+644,"Newer, light users"
+645,Everyday main-bank
+646,Everyday main-bank
+647,Everyday main-bank
+648,Everyday main-bank
+649,"Cash-only, no bills"
+679,Everyday main-bank
+680,Everyday main-bank
+682,"Newer, light users"
+683,Everyday main-bank
+684,"Newer, light users"
+685,"Cash-only, no bills"
+708,"Newer, light users"
+709,"Cash-only, no bills"
+710,Pensioners
+711,Everyday main-bank
+712,"Cash-only, no bills"
+751,Pensioners
+752,Everyday main-bank
+753,Pensioners
+754,Pensioners
+755,Everyday main-bank
+879,"Newer, light users"
+880,Everyday main-bank
+882,Everyday main-bank
+883,Power users (loans & many orders)
+896,Everyday main-bank
+897,Everyday main-bank
+898,Everyday main-bank
+899,"Cash-only, no bills"
+936,Pensioners
+937,Pensioners
+938,"Newer, light users"
+939,"Newer, light users"
+940,"Cash-only, no bills"
+941,"Newer, light users"
+976,Everyday main-bank
+977,Everyday main-bank
+978,Pensioners
+979,Everyday main-bank
+1006,Power users (loans & many orders)
+1007,"Cash-only, no bills"
+1008,Pensioners
+1009,Everyday main-bank
+1048,Pensioners
+1049,"Newer, light users"
+1050,Everyday main-bank
+1051,"Cash-only, no bills"
+1112,"Cash-only, no bills"
+1113,Everyday main-bank
+1114,Everyday main-bank
+1115,"Newer, light users"
+1128,Pensioners
+1129,Everyday main-bank
+1130,Pensioners
+1132,"Cash-only, no bills"
+1146,Everyday main-bank
+1147,"Cash-only, no bills"
+1169,Power users (loans & many orders)
+1170,Everyday main-bank
+1171,"Newer, light users"
+1172,"Newer, light users"
+1173,"Newer, light users"
+1174,Power users (loans & many orders)
+1198,"Cash-only, no bills"
+1199,Everyday main-bank
+1200,Power users (loans & many orders)
+1201,Everyday main-bank
+1228,Pensioners
+1229,"Newer, light users"
+1230,"Cash-only, no bills"
+1231,Everyday main-bank
+1232,"Newer, light users"
+1233,"Newer, light users"
+1234,Pensioners
+1326,Power users (loans & many orders)
+1327,"Newer, light users"
+1328,"Cash-only, no bills"
+1329,Power users (loans & many orders)
+1330,Everyday main-bank
+1331,Everyday main-bank
+1365,Everyday main-bank
+1366,Power users (loans & many orders)
+1367,Power users (loans & many orders)
+1413,Power users (loans & many orders)
+1414,Power users (loans & many orders)
+1416,Overdraft-stressed
+1442,Everyday main-bank
+1443,"Newer, light users"
+1444,Everyday main-bank
+1445,Power users (loans & many orders)
+1477,"Newer, light users"
+1478,Everyday main-bank
+1479,"Newer, light users"
+1480,"Cash-only, no bills"
+1516,"Newer, light users"
+1517,Pensioners
+1518,"Cash-only, no bills"
+1519,Everyday main-bank
+1560,Power users (loans & many orders)
+1561,Pensioners
+1562,"Newer, light users"
+1564,"Cash-only, no bills"
+1565,Power users (loans & many orders)
+1603,Power users (loans & many orders)
+1604,Everyday main-bank
+1629,Pensioners
+1630,Pensioners
+1631,Pensioners
+1632,"Cash-only, no bills"
+1633,Pensioners
+1648,"Newer, light users"
+1650,"Newer, light users"
+1651,"Cash-only, no bills"
+31,Everyday main-bank
+32,"Cash-only, no bills"
+33,Everyday main-bank
+61,Pensioners
+62,Pensioners
+63,Pensioners
+64,"Newer, light users"
+65,Power users (loans & many orders)
+101,Everyday main-bank
+102,Everyday main-bank
+103,Overdraft-stressed
+104,"Newer, light users"
+136,Pensioners
+137,Everyday main-bank
+138,"Newer, light users"
+139,"Cash-only, no bills"
+140,"Newer, light users"
+141,Power users (loans & many orders)
+142,Pensioners
+185,Everyday main-bank
+186,Everyday main-bank
+187,Pensioners
+188,Everyday main-bank
+397,"Cash-only, no bills"
+398,Pensioners
+399,Everyday main-bank
+400,Everyday main-bank
+439,"Newer, light users"
+440,Power users (loans & many orders)
+441,Power users (loans & many orders)
+442,"Newer, light users"
+443,Power users (loans & many orders)
+471,Power users (loans & many orders)
+472,"Cash-only, no bills"
+473,Power users (loans & many orders)
+474,Everyday main-bank
+475,Pensioners
+568,"Cash-only, no bills"
+569,Everyday main-bank
+570,Everyday main-bank
+571,Pensioners
+572,Power users (loans & many orders)
+613,"Cash-only, no bills"
+614,Pensioners
+615,Everyday main-bank
+616,Pensioners
+617,Everyday main-bank
+618,Everyday main-bank
+669,"Newer, light users"
+671,"Newer, light users"
+672,"Newer, light users"
+673,"Newer, light users"
+674,Pensioners
+675,Power users (loans & many orders)
+676,Everyday main-bank
+677,"Newer, light users"
+678,Power users (loans & many orders)
+694,Pensioners
+695,Everyday main-bank
+696,Pensioners
+697,Everyday main-bank
+698,Everyday main-bank
+699,"Cash-only, no bills"
+730,"Cash-only, no bills"
+731,Pensioners
+732,Everyday main-bank
+733,"Cash-only, no bills"
+780,Everyday main-bank
+781,"Newer, light users"
+782,"Newer, light users"
+783,Pensioners
+784,Power users (loans & many orders)
+785,Everyday main-bank
+814,Pensioners
+815,"Newer, light users"
+816,Power users (loans & many orders)
+846,"Cash-only, no bills"
+847,"Newer, light users"
+848,Power users (loans & many orders)
+849,Overdraft-stressed
+850,Everyday main-bank
+851,Everyday main-bank
+867,Everyday main-bank
+868,"Newer, light users"
+870,Everyday main-bank
+871,Everyday main-bank
+892,Pensioners
+893,"Cash-only, no bills"
+894,Pensioners
+895,"Newer, light users"
+942,"Cash-only, no bills"
+943,"Newer, light users"
+944,Everyday main-bank
+970,Everyday main-bank
+971,Everyday main-bank
+972,"Newer, light users"
+973,Pensioners
+974,"Cash-only, no bills"
+975,Pensioners
+1002,Power users (loans & many orders)
+1003,Everyday main-bank
+1004,"Cash-only, no bills"
+1005,Everyday main-bank
+1024,"Newer, light users"
+1026,Everyday main-bank
+1027,"Newer, light users"
+1028,"Newer, light users"
+1029,Power users (loans & many orders)
+1030,Pensioners
+1031,Power users (loans & many orders)
+1066,"Cash-only, no bills"
+1067,Everyday main-bank
+1068,Power users (loans & many orders)
+1069,Pensioners
+1070,Everyday main-bank
+1097,Power users (loans & many orders)
+1098,Pensioners
+1100,Power users (loans & many orders)
+1101,"Newer, light users"
+1102,Everyday main-bank
+1103,"Cash-only, no bills"
+1176,Pensioners
+1177,"Newer, light users"
+1178,Everyday main-bank
+1179,Pensioners
+1180,"Cash-only, no bills"
+1211,Power users (loans & many orders)
+1212,Pensioners
+1213,Pensioners
+1214,Everyday main-bank
+1215,Pensioners
+1216,"Newer, light users"
+1217,Everyday main-bank
+1257,Everyday main-bank
+1258,"Newer, light users"
+1259,Power users (loans & many orders)
+1260,Everyday main-bank
+1261,Everyday main-bank
+1292,Power users (loans & many orders)
+1293,Everyday main-bank
+1294,Everyday main-bank
+1295,"Newer, light users"
+1368,Everyday main-bank
+1369,Everyday main-bank
+1370,Pensioners
+1371,Pensioners
+1372,"Cash-only, no bills"
+1410,Everyday main-bank
+1411,Everyday main-bank
+1412,Power users (loans & many orders)
+1438,"Cash-only, no bills"
+1439,"Newer, light users"
+1440,Power users (loans & many orders)
+1441,Pensioners
+1472,Everyday main-bank
+1473,"Newer, light users"
+1474,Pensioners
+1475,Overdraft-stressed
+1476,Pensioners
+1514,Pensioners
+1515,Power users (loans & many orders)
+1548,"Newer, light users"
+1549,Everyday main-bank
+1550,Everyday main-bank
+1551,Pensioners
+1552,Everyday main-bank
+1598,Everyday main-bank
+1599,Everyday main-bank
+1600,Pensioners
+1601,Pensioners
+1602,Pensioners
+1622,Everyday main-bank
+1623,Everyday main-bank
+1624,Pensioners
+1625,Power users (loans & many orders)
+1638,Everyday main-bank
+1640,Everyday main-bank
+1641,Power users (loans & many orders)
+1642,Pensioners
+1662,Everyday main-bank
+1663,Pensioners
+1664,Everyday main-bank
+1665,Pensioners
+1666,Pensioners
+1677,Everyday main-bank
+1678,Everyday main-bank
+1679,Everyday main-bank
+1680,Everyday main-bank
+1702,Everyday main-bank
+1703,Pensioners
+1704,Pensioners
+1705,Everyday main-bank
+1706,Everyday main-bank
+1774,"Newer, light users"
+1775,Pensioners
+1776,Everyday main-bank
+1777,Power users (loans & many orders)
+1778,Everyday main-bank
+1807,"Newer, light users"
+1808,"Cash-only, no bills"
+1809,Power users (loans & many orders)
+1810,Everyday main-bank
+1830,Everyday main-bank
+1831,Pensioners
+1832,Power users (loans & many orders)
+1871,"Cash-only, no bills"
+1872,"Newer, light users"
+1874,"Newer, light users"
+1992,"Newer, light users"
+1993,"Cash-only, no bills"
+2017,Everyday main-bank
+2018,"Newer, light users"
+2019,"Newer, light users"
+2020,Pensioners
+2021,"Newer, light users"
+2022,Pensioners
+2026,Everyday main-bank
+2027,Pensioners
+2028,"Newer, light users"
+2030,Everyday main-bank
+2089,Overdraft-stressed
+2090,Pensioners
+2091,"Cash-only, no bills"
+2092,Everyday main-bank
+2093,"Cash-only, no bills"
+2094,"Newer, light users"
+2095,"Cash-only, no bills"
+2143,Power users (loans & many orders)
+2144,Overdraft-stressed
+2146,Everyday main-bank
+2147,"Newer, light users"
+2179,Power users (loans & many orders)
+2182,"Newer, light users"
+2183,"Cash-only, no bills"
+2184,Everyday main-bank
+2185,Pensioners
+2223,Pensioners
+2224,"Cash-only, no bills"
+2225,Pensioners
+2226,Everyday main-bank
+2227,Power users (loans & many orders)
+2257,"Newer, light users"
+2258,Pensioners
+2259,Pensioners
+2260,Overdraft-stressed
+2261,Everyday main-bank
+2319,Everyday main-bank
+2321,"Cash-only, no bills"
+2322,Power users (loans & many orders)
+2346,Overdraft-stressed
+2347,Pensioners
+2348,Everyday main-bank
+2349,Pensioners
+2382,Pensioners
+2383,Power users (loans & many orders)
+2384,"Cash-only, no bills"
+2385,"Cash-only, no bills"
+2386,Everyday main-bank
+2387,Pensioners
+2418,"Cash-only, no bills"
+2419,"Cash-only, no bills"
+2420,"Newer, light users"
+2438,"Newer, light users"
+2439,Pensioners
+2440,"Newer, light users"
+2441,Power users (loans & many orders)
+2442,"Newer, light users"
+2443,Everyday main-bank
+2444,"Cash-only, no bills"
+2445,"Cash-only, no bills"
+2446,Everyday main-bank
+2447,Everyday main-bank
+2483,Everyday main-bank
+2484,Power users (loans & many orders)
+2485,Pensioners
+2486,"Cash-only, no bills"
+2531,Pensioners
+2532,Everyday main-bank
+2533,"Cash-only, no bills"
+2534,Everyday main-bank
+2555,Everyday main-bank
+2556,"Newer, light users"
+2557,Everyday main-bank
+2573,"Newer, light users"
+2574,Everyday main-bank
+2575,Pensioners
+2576,Everyday main-bank
+2577,Pensioners
+2609,"Cash-only, no bills"
+2610,Pensioners
+2611,"Cash-only, no bills"
+2612,"Cash-only, no bills"
+2613,Pensioners
+2627,Pensioners
+2628,"Cash-only, no bills"
+2629,"Cash-only, no bills"
+2630,"Cash-only, no bills"
+2677,Power users (loans & many orders)
+2678,"Cash-only, no bills"
+2679,Pensioners
+2680,"Cash-only, no bills"
+2681,Everyday main-bank
+2712,Pensioners
+2713,Pensioners
+2714,"Cash-only, no bills"
+2738,Everyday main-bank
+2739,Everyday main-bank
+2740,"Cash-only, no bills"
+2771,Everyday main-bank
+2772,Everyday main-bank
+2773,Power users (loans & many orders)
+2799,Power users (loans & many orders)
+2800,Everyday main-bank
+2801,Pensioners
+2802,Everyday main-bank
+2818,Everyday main-bank
+2819,Everyday main-bank
+2854,Everyday main-bank
+2855,Pensioners
+2856,Everyday main-bank
+2857,Everyday main-bank
+2858,Everyday main-bank
+2903,Everyday main-bank
+2904,"Cash-only, no bills"
+2905,"Cash-only, no bills"
+2912,"Cash-only, no bills"
+2913,Pensioners
+2914,Everyday main-bank
+2934,"Cash-only, no bills"
+2935,"Newer, light users"
+2936,Power users (loans & many orders)
+2937,Pensioners
+2938,Power users (loans & many orders)
+2952,Pensioners
+2953,Everyday main-bank
+2954,Everyday main-bank
+2955,Pensioners
+2956,Everyday main-bank
+2957,Everyday main-bank
+2958,Pensioners
+2985,Pensioners
+2986,Power users (loans & many orders)
+2987,Everyday main-bank
+3012,"Newer, light users"
+3013,Pensioners
+3014,"Cash-only, no bills"
+3015,"Newer, light users"
+3016,Everyday main-bank
+3017,Power users (loans & many orders)
+3077,Everyday main-bank
+3078,"Newer, light users"
+3079,"Newer, light users"
+3080,Pensioners
+3082,"Newer, light users"
+3083,"Cash-only, no bills"
+3084,Everyday main-bank
+3118,Everyday main-bank
+3119,"Newer, light users"
+3120,Pensioners
+3121,Pensioners
+3122,Everyday main-bank
+3124,Power users (loans & many orders)
+3142,Pensioners
+3143,Power users (loans & many orders)
+3144,Pensioners
+3145,Pensioners
+3168,Pensioners
+3169,"Newer, light users"
+3170,Everyday main-bank
+3171,Pensioners
+3191,Everyday main-bank
+3192,Everyday main-bank
+3193,Everyday main-bank
+3194,Everyday main-bank
+3195,Power users (loans & many orders)
+3278,"Cash-only, no bills"
+3279,Everyday main-bank
+3280,Everyday main-bank
+3281,Pensioners
+3282,"Newer, light users"
+3283,Everyday main-bank
+3307,"Cash-only, no bills"
+3308,"Cash-only, no bills"
+3309,Power users (loans & many orders)
+3357,Pensioners
+3358,Everyday main-bank
+3359,Everyday main-bank
+3360,"Newer, light users"
+3361,Everyday main-bank
+3398,Pensioners
+3399,Power users (loans & many orders)
+3401,"Newer, light users"
+3402,Power users (loans & many orders)
+3403,"Cash-only, no bills"
+3404,"Newer, light users"
+3405,Everyday main-bank
+3432,"Newer, light users"
+3433,Pensioners
+3434,"Newer, light users"
+3435,Pensioners
+3436,"Newer, light users"
+3437,Everyday main-bank
+3468,Everyday main-bank
+3469,Pensioners
+3470,Pensioners
+3471,Everyday main-bank
+3472,Power users (loans & many orders)
+3564,"Cash-only, no bills"
+3565,Power users (loans & many orders)
+3566,Everyday main-bank
+3567,Everyday main-bank
+3592,Pensioners
+3593,Everyday main-bank
+3594,"Newer, light users"
+3610,Pensioners
+3612,Power users (loans & many orders)
+23,Everyday main-bank
+24,Everyday main-bank
+25,Power users (loans & many orders)
+26,Everyday main-bank
+45,"Newer, light users"
+47,Power users (loans & many orders)
+48,Everyday main-bank
+49,Pensioners
+50,Everyday main-bank
+82,"Cash-only, no bills"
+83,Everyday main-bank
+84,Everyday main-bank
+85,Everyday main-bank
+143,Pensioners
+144,Overdraft-stressed
+145,Everyday main-bank
+146,Pensioners
+148,Power users (loans & many orders)
+169,Everyday main-bank
+170,"Cash-only, no bills"
+171,Pensioners
+172,Everyday main-bank
+173,Power users (loans & many orders)
+201,Everyday main-bank
+204,"Newer, light users"
+205,"Newer, light users"
+206,Everyday main-bank
+207,Power users (loans & many orders)
+218,Overdraft-stressed
+219,Everyday main-bank
+220,Pensioners
+236,"Newer, light users"
+237,"Newer, light users"
+238,"Newer, light users"
+239,Power users (loans & many orders)
+244,Power users (loans & many orders)
+245,"Cash-only, no bills"
+268,Everyday main-bank
+269,Everyday main-bank
+270,Everyday main-bank
+271,Pensioners
+272,Everyday main-bank
+273,Power users (loans & many orders)
+290,Power users (loans & many orders)
+291,Power users (loans & many orders)
+292,Pensioners
+293,Power users (loans & many orders)
+294,Power users (loans & many orders)
+295,"Newer, light users"
+296,"Newer, light users"
+297,"Cash-only, no bills"
+298,"Newer, light users"
+299,"Cash-only, no bills"
+300,Pensioners
+315,"Newer, light users"
+316,"Cash-only, no bills"
+317,Pensioners
+318,Everyday main-bank
+319,Power users (loans & many orders)
+330,"Cash-only, no bills"
+331,Pensioners
+332,Everyday main-bank
+333,Power users (loans & many orders)
+334,Everyday main-bank
+347,Overdraft-stressed
+348,"Cash-only, no bills"
+349,Everyday main-bank
+350,Pensioners
+351,"Cash-only, no bills"
+352,Pensioners
+363,"Cash-only, no bills"
+364,"Newer, light users"
+365,Power users (loans & many orders)
+366,Power users (loans & many orders)
+375,Pensioners
+376,Everyday main-bank
+377,"Cash-only, no bills"
+378,Power users (loans & many orders)
+405,Overdraft-stressed
+406,"Newer, light users"
+407,Everyday main-bank
+408,Everyday main-bank
+409,Everyday main-bank
+427,Everyday main-bank
+428,Pensioners
+429,Everyday main-bank
+460,Pensioners
+461,Pensioners
+462,Everyday main-bank
+514,Everyday main-bank
+515,Pensioners
+516,Pensioners
+517,Everyday main-bank
+518,Pensioners
+526,Everyday main-bank
+528,Pensioners
+529,"Newer, light users"
+530,"Cash-only, no bills"
+531,"Newer, light users"
+532,"Cash-only, no bills"
+533,Everyday main-bank
+542,Pensioners
+543,Power users (loans & many orders)
+544,"Cash-only, no bills"
+563,Everyday main-bank
+564,"Newer, light users"
+565,Pensioners
+566,"Cash-only, no bills"
+567,"Cash-only, no bills"
+602,"Newer, light users"
+603,Everyday main-bank
+604,"Cash-only, no bills"
+605,Everyday main-bank
+606,"Newer, light users"
+607,"Newer, light users"
+636,Pensioners
+637,"Newer, light users"
+638,Power users (loans & many orders)
+639,Pensioners
+640,Pensioners
+700,Everyday main-bank
+701,"Cash-only, no bills"
+739,Everyday main-bank
+740,"Newer, light users"
+741,"Cash-only, no bills"
+742,Pensioners
+743,Pensioners
+762,Pensioners
+763,Everyday main-bank
+764,Pensioners
+765,"Cash-only, no bills"
+766,Everyday main-bank
+786,Everyday main-bank
+787,Everyday main-bank
+788,Pensioners
+789,Power users (loans & many orders)
+817,Power users (loans & many orders)
+819,"Cash-only, no bills"
+820,Everyday main-bank
+884,"Newer, light users"
+885,Everyday main-bank
+886,Everyday main-bank
+912,"Newer, light users"
+913,Power users (loans & many orders)
+914,"Newer, light users"
+915,Power users (loans & many orders)
+916,Everyday main-bank
+929,Everyday main-bank
+930,Everyday main-bank
+959,Pensioners
+960,Power users (loans & many orders)
+961,"Newer, light users"
+962,"Cash-only, no bills"
+963,Everyday main-bank
+964,"Cash-only, no bills"
+996,Pensioners
+997,Power users (loans & many orders)
+998,Everyday main-bank
+1000,Power users (loans & many orders)
+1018,"Newer, light users"
+1019,Power users (loans & many orders)
+1060,"Newer, light users"
+1061,"Newer, light users"
+1062,Everyday main-bank
+1063,"Cash-only, no bills"
+1064,Pensioners
+1065,"Cash-only, no bills"
+1121,"Cash-only, no bills"
+1122,"Cash-only, no bills"
+1123,Everyday main-bank
+1135,Pensioners
+1136,Everyday main-bank
+1137,"Newer, light users"
+1138,"Newer, light users"
+1139,Power users (loans & many orders)
+1160,Everyday main-bank
+1161,Pensioners
+1164,"Cash-only, no bills"
+1188,Everyday main-bank
+1189,"Newer, light users"
+1190,Everyday main-bank
+1192,"Cash-only, no bills"
+1193,Everyday main-bank
+1203,Power users (loans & many orders)
+1204,Everyday main-bank
+1235,Pensioners
+1236,"Newer, light users"
+1237,"Cash-only, no bills"
+1269,Everyday main-bank
+1270,Power users (loans & many orders)
+1271,"Newer, light users"
+1272,"Cash-only, no bills"
+1288,Pensioners
+1289,Everyday main-bank
+1291,Pensioners
+1310,"Newer, light users"
+1311,Everyday main-bank
+1312,Pensioners
+1313,"Cash-only, no bills"
+1314,Everyday main-bank
+1332,Everyday main-bank
+1333,Everyday main-bank
+1334,"Cash-only, no bills"
+1345,Everyday main-bank
+1346,"Newer, light users"
+1347,"Newer, light users"
+1348,"Newer, light users"
+1349,Pensioners
+11,"Newer, light users"
+12,Pensioners
+13,Pensioners
+14,Everyday main-bank
+15,Everyday main-bank
+16,"Newer, light users"
+17,"Newer, light users"
+18,"Cash-only, no bills"
+51,Everyday main-bank
+52,Everyday main-bank
+53,Pensioners
+54,"Newer, light users"
+55,Pensioners
+91,Overdraft-stressed
+93,"Cash-only, no bills"
+95,"Cash-only, no bills"
+96,Power users (loans & many orders)
+129,Pensioners
+130,Pensioners
+131,Everyday main-bank
+132,"Cash-only, no bills"
+133,Everyday main-bank
+134,"Newer, light users"
+135,"Cash-only, no bills"
+164,"Newer, light users"
+165,Pensioners
+166,Pensioners
+167,"Cash-only, no bills"
+168,"Newer, light users"
+361,Everyday main-bank
+362,Power users (loans & many orders)
+401,Everyday main-bank
+402,Everyday main-bank
+403,Pensioners
+404,Everyday main-bank
+494,Everyday main-bank
+496,Everyday main-bank
+497,Everyday main-bank
+519,Pensioners
+520,"Newer, light users"
+521,Everyday main-bank
+534,Everyday main-bank
+535,Power users (loans & many orders)
+536,Pensioners
+537,Pensioners
+538,Pensioners
+545,Everyday main-bank
+546,Pensioners
+547,"Newer, light users"
+548,Pensioners
+558,Everyday main-bank
+559,Pensioners
+560,Everyday main-bank
+561,Pensioners
+562,"Cash-only, no bills"
+597,Everyday main-bank
+598,Everyday main-bank
+599,Everyday main-bank
+600,Everyday main-bank
+601,"Newer, light users"
+630,"Newer, light users"
+631,Everyday main-bank
+632,Power users (loans & many orders)
+633,Pensioners
+635,Power users (loans & many orders)
+722,Overdraft-stressed
+725,Everyday main-bank
+726,Everyday main-bank
+727,"Newer, light users"
+728,Everyday main-bank
+729,Power users (loans & many orders)
+756,"Newer, light users"
+757,Everyday main-bank
+758,"Newer, light users"
+759,Everyday main-bank
+760,Everyday main-bank
+761,"Newer, light users"
+790,"Cash-only, no bills"
+791,Pensioners
+792,"Newer, light users"
+793,Power users (loans & many orders)
+821,Everyday main-bank
+822,Pensioners
+823,"Newer, light users"
+824,Everyday main-bank
+825,Power users (loans & many orders)
+826,Power users (loans & many orders)
+827,"Newer, light users"
+852,"Newer, light users"
+853,Everyday main-bank
+854,Power users (loans & many orders)
+855,Everyday main-bank
+903,"Newer, light users"
+904,"Cash-only, no bills"
+905,Power users (loans & many orders)
+945,"Newer, light users"
+946,"Cash-only, no bills"
+947,Everyday main-bank
+984,Everyday main-bank
+985,"Newer, light users"
+986,Pensioners
+987,Everyday main-bank
+1010,Everyday main-bank
+1011,Power users (loans & many orders)
+1012,"Cash-only, no bills"
+1043,Everyday main-bank
+1044,Everyday main-bank
+1045,Pensioners
+1046,Everyday main-bank
+1047,"Newer, light users"
+1085,"Newer, light users"
+1086,"Newer, light users"
+1087,"Cash-only, no bills"
+1088,Pensioners
+1089,Everyday main-bank
+1149,"Newer, light users"
+1150,"Newer, light users"
+1151,Everyday main-bank
+1152,"Newer, light users"
+1153,Everyday main-bank
+1194,Everyday main-bank
+1195,Pensioners
+1196,Everyday main-bank
+1197,Everyday main-bank
+1218,"Cash-only, no bills"
+1219,Everyday main-bank
+1220,Pensioners
+1221,Overdraft-stressed
+1222,Pensioners
+1252,"Cash-only, no bills"
+1253,Everyday main-bank
+1254,"Cash-only, no bills"
+1255,Overdraft-stressed
+1256,Power users (loans & many orders)
+1284,"Cash-only, no bills"
+1285,Everyday main-bank
+1286,Everyday main-bank
+1287,Power users (loans & many orders)
+1321,Everyday main-bank
+1322,Pensioners
+1323,Everyday main-bank
+1324,Everyday main-bank
+1325,"Newer, light users"
+1421,"Cash-only, no bills"
+1422,Pensioners
+1423,"Newer, light users"
+1451,Pensioners
+1452,"Cash-only, no bills"
+1453,Everyday main-bank
+1496,Power users (loans & many orders)
+1497,Everyday main-bank
+1498,"Cash-only, no bills"
+1499,Everyday main-bank
+1528,Everyday main-bank
+1529,Power users (loans & many orders)
+1530,Pensioners
+1532,Everyday main-bank
+1570,Pensioners
+1571,Everyday main-bank
+1572,"Newer, light users"
+1573,Pensioners
+1574,Pensioners
+1575,Pensioners
+1611,Everyday main-bank
+1612,"Cash-only, no bills"
+1613,Pensioners
+1614,Everyday main-bank
+1667,"Newer, light users"
+1668,Pensioners
+1669,"Newer, light users"
+1670,Pensioners
+1671,Pensioners
+1672,Everyday main-bank
+1695,Everyday main-bank
+1696,"Newer, light users"
+1697,"Newer, light users"
+1698,Power users (loans & many orders)
+1727,"Newer, light users"
+1728,"Newer, light users"
+1729,"Newer, light users"
+1730,Pensioners
+1768,"Cash-only, no bills"
+1769,"Newer, light users"
+1770,Everyday main-bank
+1795,Everyday main-bank
+1796,Everyday main-bank
+1797,Everyday main-bank
+1798,"Newer, light users"
+1799,Pensioners
+1800,Everyday main-bank
+1801,Power users (loans & many orders)
+1818,"Cash-only, no bills"
+1819,Power users (loans & many orders)
+1820,Everyday main-bank
+1821,Everyday main-bank
+1822,Pensioners
+1893,Everyday main-bank
+1894,"Cash-only, no bills"
+1895,Everyday main-bank
+1896,Everyday main-bank
+1897,Power users (loans & many orders)
+1920,Everyday main-bank
+1921,"Newer, light users"
+1922,"Cash-only, no bills"
+1924,Pensioners
+1925,Pensioners
+1926,"Newer, light users"
+1953,"Cash-only, no bills"
+6,Pensioners
+7,Everyday main-bank
+8,Everyday main-bank
+9,"Cash-only, no bills"
+10,Everyday main-bank
+37,Power users (loans & many orders)
+38,Power users (loans & many orders)
+39,Pensioners
+40,Everyday main-bank
+77,"Cash-only, no bills"
+78,Everyday main-bank
+79,Pensioners
+80,"Newer, light users"
+81,Power users (loans & many orders)
+115,Everyday main-bank
+116,Everyday main-bank
+117,Pensioners
+118,"Newer, light users"
+119,Everyday main-bank
+161,Pensioners
+162,Pensioners
+163,Pensioners
+240,Everyday main-bank
+241,Power users (loans & many orders)
+242,Everyday main-bank
+243,Everyday main-bank
+246,Pensioners
+248,"Cash-only, no bills"
+249,Everyday main-bank
+250,Everyday main-bank
+251,Everyday main-bank
+252,Pensioners
+253,"Cash-only, no bills"
+255,Everyday main-bank
+274,Everyday main-bank
+275,"Newer, light users"
+286,Everyday main-bank
+287,Pensioners
+288,Pensioners
+289,Everyday main-bank
+345,Everyday main-bank
+346,Everyday main-bank
+353,Pensioners
+354,Everyday main-bank
+355,Everyday main-bank
+356,Everyday main-bank
+367,Everyday main-bank
+368,Power users (loans & many orders)
+370,"Newer, light users"
+390,Everyday main-bank
+391,"Cash-only, no bills"
+392,Everyday main-bank
+393,Everyday main-bank
+424,Everyday main-bank
+425,Power users (loans & many orders)
+426,Overdraft-stressed
+447,Everyday main-bank
+449,Pensioners
+450,Pensioners
+451,"Newer, light users"
+452,Everyday main-bank
+508,Everyday main-bank
+509,"Newer, light users"
+510,Everyday main-bank
+511,"Cash-only, no bills"
+512,Everyday main-bank
+513,Everyday main-bank
+522,Everyday main-bank
+523,"Cash-only, no bills"
+524,Everyday main-bank
+525,Power users (loans & many orders)
+549,Everyday main-bank
+550,Pensioners
+551,"Newer, light users"
+552,Pensioners
+553,"Cash-only, no bills"
+577,Everyday main-bank
+578,Power users (loans & many orders)
+579,"Newer, light users"
+580,Everyday main-bank
+581,Pensioners
+582,Pensioners
+619,Everyday main-bank
+620,"Newer, light users"
+621,Everyday main-bank
+622,Power users (loans & many orders)
+623,Everyday main-bank
+624,"Cash-only, no bills"
+660,Everyday main-bank
+662,"Newer, light users"
+664,Pensioners
+665,Everyday main-bank
+666,Power users (loans & many orders)
+748,Everyday main-bank
+749,Power users (loans & many orders)
+750,Everyday main-bank
+775,Everyday main-bank
+776,Power users (loans & many orders)
+777,"Cash-only, no bills"
+778,"Newer, light users"
+779,"Cash-only, no bills"
+808,Everyday main-bank
+809,Everyday main-bank
+810,Pensioners
+811,"Cash-only, no bills"
+812,Everyday main-bank
+813,"Cash-only, no bills"
+837,Everyday main-bank
+838,"Newer, light users"
+839,Everyday main-bank
+840,Everyday main-bank
+841,Pensioners
+861,Everyday main-bank
+862,Everyday main-bank
+923,Pensioners
+924,"Newer, light users"
+925,Everyday main-bank
+926,Pensioners
+927,Everyday main-bank
+928,Everyday main-bank
+965,"Newer, light users"
+966,"Newer, light users"
+967,Everyday main-bank
+968,Everyday main-bank
+969,"Cash-only, no bills"
+992,Power users (loans & many orders)
+993,"Cash-only, no bills"
+994,"Cash-only, no bills"
+995,"Newer, light users"
+1038,"Newer, light users"
+1039,"Cash-only, no bills"
+1040,Everyday main-bank
+1042,"Cash-only, no bills"
+1076,Everyday main-bank
+1077,"Cash-only, no bills"
+1078,Pensioners
+1104,Everyday main-bank
+1105,Everyday main-bank
+1106,Overdraft-stressed
+1223,Everyday main-bank
+1225,"Cash-only, no bills"
+1226,"Newer, light users"
+1227,Power users (loans & many orders)
+1242,Power users (loans & many orders)
+1243,"Newer, light users"
+1244,Power users (loans & many orders)
+1245,"Newer, light users"
+1246,Pensioners
+1247,"Cash-only, no bills"
+1277,Pensioners
+1279,Pensioners
+1280,Pensioners
+1281,"Cash-only, no bills"
+1315,Power users (loans & many orders)
+1316,Power users (loans & many orders)
+1317,Pensioners
+1318,"Newer, light users"
+1319,Everyday main-bank
+1320,Power users (loans & many orders)
+1352,Power users (loans & many orders)
+1353,Everyday main-bank
+1354,Pensioners
+1355,Everyday main-bank
+1356,"Newer, light users"
+1387,"Newer, light users"
+1388,"Cash-only, no bills"
+1389,Everyday main-bank
+1390,Everyday main-bank
+1391,Everyday main-bank
+1392,Everyday main-bank
+1430,"Newer, light users"
+1431,"Newer, light users"
+1432,Everyday main-bank
+1434,Pensioners
+1435,Everyday main-bank
+1436,Everyday main-bank
+1437,Power users (loans & many orders)
+1481,"Newer, light users"
+1482,Power users (loans & many orders)
+1483,Everyday main-bank
+1484,Pensioners
+1485,Everyday main-bank
+1520,Pensioners
+1521,Pensioners
+1522,"Newer, light users"
+1523,"Newer, light users"
+1524,Pensioners
+1525,Pensioners
+1526,Everyday main-bank
+1527,"Cash-only, no bills"
+1566,Power users (loans & many orders)
+1567,Everyday main-bank
+1568,Power users (loans & many orders)
+1605,Everyday main-bank
+1606,"Cash-only, no bills"
+1607,Everyday main-bank
+1608,Pensioners
+1609,"Newer, light users"
+1610,Everyday main-bank
+1699,Pensioners
+1700,Everyday main-bank
+1701,Everyday main-bank
+1735,"Newer, light users"
+1736,Pensioners
+1737,Everyday main-bank
+1738,"Newer, light users"
+1739,Everyday main-bank
+1740,Pensioners
+8639,"Cash-only, no bills"
+8645,Everyday main-bank
+8680,Power users (loans & many orders)
+8934,"Cash-only, no bills"
+8957,"Cash-only, no bills"
+9093,Power users (loans & many orders)
+9104,"Cash-only, no bills"
+9627,"Cash-only, no bills"
+9631,"Cash-only, no bills"
+9633,"Cash-only, no bills"
+9790,Power users (loans & many orders)
+9814,"Cash-only, no bills"
+9826,Overdraft-stressed
+9828,"Cash-only, no bills"
+10063,Power users (loans & many orders)
+10065,"Cash-only, no bills"
+10068,"Cash-only, no bills"
+10079,"Cash-only, no bills"
+10411,Power users (loans & many orders)
+10436,"Cash-only, no bills"
+10439,Power users (loans & many orders)
+10728,Power users (loans & many orders)
+10738,Power users (loans & many orders)
+10762,Power users (loans & many orders)
+10905,Power users (loans & many orders)
+10906,"Cash-only, no bills"
+10911,Power users (loans & many orders)
+11027,Power users (loans & many orders)
+11042,Power users (loans & many orders)
+11053,Overdraft-stressed
+11054,Power users (loans & many orders)
+11065,"Cash-only, no bills"
+11271,Power users (loans & many orders)
+11295,"Cash-only, no bills"
+3613,Everyday main-bank
+3629,Power users (loans & many orders)
+3631,Pensioners
+3632,"Newer, light users"
+3633,Everyday main-bank
+3650,Everyday main-bank
+3651,Pensioners
+3702,Everyday main-bank
+3703,"Newer, light users"
+3704,Pensioners
+3705,"Cash-only, no bills"
+3706,Everyday main-bank
+3746,Everyday main-bank
+3747,Power users (loans & many orders)
+3748,"Newer, light users"
+3766,Everyday main-bank
+3767,Everyday main-bank
+3768,"Cash-only, no bills"
+3769,Pensioners
+3770,Everyday main-bank
+3771,"Cash-only, no bills"
+3792,Pensioners
+3793,Everyday main-bank
+3794,Everyday main-bank
+3795,Everyday main-bank
+3796,Everyday main-bank
+3821,"Cash-only, no bills"
+3822,Everyday main-bank
+3823,"Newer, light users"
+3824,"Newer, light users"
+3850,Everyday main-bank
+3851,Everyday main-bank
+3852,Pensioners
+3854,Everyday main-bank
+3855,Power users (loans & many orders)
+3892,"Newer, light users"
+3893,Everyday main-bank
+3894,Pensioners
+3895,Everyday main-bank
+3896,Everyday main-bank
+3970,Everyday main-bank
+3971,Power users (loans & many orders)
+3972,Everyday main-bank
+3973,Everyday main-bank
+3996,Pensioners
+3997,"Newer, light users"
+3998,Everyday main-bank
+3999,Power users (loans & many orders)
+4069,"Cash-only, no bills"
+4071,Everyday main-bank
+4078,"Cash-only, no bills"
+4079,Power users (loans & many orders)
+4161,"Cash-only, no bills"
+4171,Everyday main-bank
+4173,"Newer, light users"
+4186,Everyday main-bank
+4263,"Cash-only, no bills"
+4264,"Cash-only, no bills"
+4266,Everyday main-bank
+4268,Everyday main-bank
+4269,"Cash-only, no bills"
+4349,"Cash-only, no bills"
+4350,"Cash-only, no bills"
+4352,Everyday main-bank
+4576,"Cash-only, no bills"
+4580,Power users (loans & many orders)
+4585,Power users (loans & many orders)
+5024,"Cash-only, no bills"
+5033,Power users (loans & many orders)
+5063,Overdraft-stressed
+5065,"Cash-only, no bills"
+5472,Overdraft-stressed
+5477,Power users (loans & many orders)
+5481,"Cash-only, no bills"
+6083,Power users (loans & many orders)
+6097,Everyday main-bank
+6118,Everyday main-bank
+6138,Power users (loans & many orders)
+6148,Power users (loans & many orders)
+6555,"Cash-only, no bills"
+6592,Power users (loans & many orders)
+6602,Overdraft-stressed
+6609,Power users (loans & many orders)
+7101,Overdraft-stressed
+7123,Power users (loans & many orders)
+7133,Power users (loans & many orders)
+8489,Power users (loans & many orders)
+8492,Power users (loans & many orders)
+8564,Power users (loans & many orders)
+8566,Power users (loans & many orders)
+8896,"Cash-only, no bills"
+8899,Power users (loans & many orders)
+8919,Power users (loans & many orders)
+8926,Power users (loans & many orders)
+8931,Power users (loans & many orders)
+9037,Power users (loans & many orders)
+9041,"Cash-only, no bills"
+9051,Overdraft-stressed
+9052,Everyday main-bank
+9225,"Cash-only, no bills"
+9227,"Newer, light users"
+9235,"Cash-only, no bills"
+9236,Power users (loans & many orders)
+9433,"Cash-only, no bills"
+9455,Power users (loans & many orders)
+9472,Power users (loans & many orders)
+9484,"Cash-only, no bills"
+9491,Power users (loans & many orders)
+9730,Power users (loans & many orders)
+9731,Power users (loans & many orders)
+9750,"Cash-only, no bills"
+10131,"Cash-only, no bills"
+10134,Power users (loans & many orders)
+10148,Power users (loans & many orders)
+10152,"Cash-only, no bills"
+10202,Power users (loans & many orders)
+10215,Power users (loans & many orders)
+10774,Everyday main-bank
+10788,"Cash-only, no bills"
+10789,Power users (loans & many orders)
+10799,"Newer, light users"
+10807,"Cash-only, no bills"
+11021,"Cash-only, no bills"
+11362,Power users (loans & many orders)
+11382,"Cash-only, no bills"
+1875,Pensioners
+1903,Everyday main-bank
+1904,Power users (loans & many orders)
+1905,Power users (loans & many orders)
+1906,Power users (loans & many orders)
+1907,Everyday main-bank
+1931,Power users (loans & many orders)
+1932,Overdraft-stressed
+1933,Pensioners
+1934,Power users (loans & many orders)
+2047,Pensioners
+2048,Everyday main-bank
+2049,"Newer, light users"
+2050,Power users (loans & many orders)
+2051,Overdraft-stressed
+2069,Everyday main-bank
+2070,Everyday main-bank
+2071,Everyday main-bank
+2072,Everyday main-bank
+2103,Everyday main-bank
+2104,Everyday main-bank
+2105,Pensioners
+2106,Everyday main-bank
+2107,Everyday main-bank
+2108,Everyday main-bank
+2109,"Newer, light users"
+2138,Everyday main-bank
+2139,Power users (loans & many orders)
+2140,Everyday main-bank
+2141,Everyday main-bank
+2142,Everyday main-bank
+2176,Overdraft-stressed
+2177,Pensioners
+2178,Everyday main-bank
+2228,Power users (loans & many orders)
+2229,Everyday main-bank
+2230,Pensioners
+2231,"Newer, light users"
+2232,Everyday main-bank
+2233,Pensioners
+2298,Everyday main-bank
+2299,"Cash-only, no bills"
+2300,"Newer, light users"
+2301,Everyday main-bank
+2302,Everyday main-bank
+2323,Everyday main-bank
+2324,Everyday main-bank
+2325,Power users (loans & many orders)
+2326,Everyday main-bank
+2350,Power users (loans & many orders)
+2351,Everyday main-bank
+2352,Power users (loans & many orders)
+2353,Everyday main-bank
+2354,Everyday main-bank
+2355,"Cash-only, no bills"
+2388,"Newer, light users"
+2389,Everyday main-bank
+2390,Power users (loans & many orders)
+2391,"Newer, light users"
+2392,"Newer, light users"
+2393,Everyday main-bank
+2425,Everyday main-bank
+2427,Power users (loans & many orders)
+2428,"Cash-only, no bills"
+2470,Power users (loans & many orders)
+2471,Power users (loans & many orders)
+2472,Everyday main-bank
+2497,"Newer, light users"
+2498,Everyday main-bank
+2499,Power users (loans & many orders)
+2500,"Newer, light users"
+2519,Pensioners
+2520,"Newer, light users"
+2521,Everyday main-bank
+2522,Overdraft-stressed
+2541,Power users (loans & many orders)
+2542,Power users (loans & many orders)
+2551,Power users (loans & many orders)
+2552,Everyday main-bank
+2553,Everyday main-bank
+2554,Everyday main-bank
+2578,Pensioners
+2579,"Newer, light users"
+2580,Power users (loans & many orders)
+2581,Everyday main-bank
+2582,Everyday main-bank
+2603,Pensioners
+2604,Pensioners
+2605,Everyday main-bank
+2606,Pensioners
+2607,Everyday main-bank
+2608,Everyday main-bank
+2648,"Cash-only, no bills"
+2649,Power users (loans & many orders)
+2650,Everyday main-bank
+2672,"Newer, light users"
+2673,Everyday main-bank
+2674,"Cash-only, no bills"
+2675,"Newer, light users"
+2676,Power users (loans & many orders)
+2698,"Newer, light users"
+2699,Power users (loans & many orders)
+2700,Power users (loans & many orders)
+2701,Everyday main-bank
+2722,Pensioners
+2723,Everyday main-bank
+2724,Everyday main-bank
+2725,Power users (loans & many orders)
+2726,Everyday main-bank
+2727,"Cash-only, no bills"
+2756,"Newer, light users"
+2757,"Newer, light users"
+2758,Everyday main-bank
+2759,Everyday main-bank
+2760,Everyday main-bank
+2761,Everyday main-bank
+2762,Power users (loans & many orders)
+2787,"Newer, light users"
+2788,Everyday main-bank
+2789,Power users (loans & many orders)
+2790,Everyday main-bank
+2863,Everyday main-bank
+2864,Power users (loans & many orders)
+2865,Power users (loans & many orders)
+2891,Everyday main-bank
+2892,"Newer, light users"
+2893,"Newer, light users"
+2894,"Cash-only, no bills"
+2895,Everyday main-bank
+2920,"Newer, light users"
+2921,Everyday main-bank
+2922,"Cash-only, no bills"
+2923,Pensioners
+2924,"Cash-only, no bills"
+2925,"Newer, light users"
+2933,Power users (loans & many orders)
+2963,Everyday main-bank
+2964,Pensioners
+2965,Pensioners
+2966,Everyday main-bank
+2967,Power users (loans & many orders)
+3023,Pensioners
+3024,Pensioners
+3025,Pensioners
+3026,Everyday main-bank
+3027,Pensioners
+3028,Pensioners
+3043,Pensioners
+3044,Pensioners
+3045,Pensioners
+3046,"Newer, light users"
+3047,"Newer, light users"
+3068,Pensioners
+3069,Everyday main-bank
+3070,"Newer, light users"
+3071,Everyday main-bank
+3114,"Cash-only, no bills"
+3115,Power users (loans & many orders)
+3116,Everyday main-bank
+3117,Pensioners
+3136,Everyday main-bank
+3137,"Cash-only, no bills"
+3138,"Newer, light users"
+3139,"Newer, light users"
+3140,Everyday main-bank
+3141,Everyday main-bank
+3163,Everyday main-bank
+3164,Pensioners
+3166,"Cash-only, no bills"
+3167,"Cash-only, no bills"
+3252,Power users (loans & many orders)
+3253,"Cash-only, no bills"
+3254,Everyday main-bank
+3255,"Newer, light users"
+3256,Everyday main-bank
+3288,Pensioners
+3289,Everyday main-bank
+3316,Everyday main-bank
+3317,"Newer, light users"
+3318,"Newer, light users"
+3319,Everyday main-bank
+3362,Everyday main-bank
+3363,Pensioners
+3364,Power users (loans & many orders)
+3365,Pensioners
+3366,Everyday main-bank
+3392,Everyday main-bank
+3393,"Newer, light users"
+3394,Pensioners
+3395,"Newer, light users"
+3396,"Newer, light users"
+3397,Everyday main-bank
+3422,Everyday main-bank
+3423,"Newer, light users"
+3424,Power users (loans & many orders)
+3425,Everyday main-bank
+3489,Power users (loans & many orders)
+3490,"Newer, light users"
+3491,Power users (loans & many orders)
+3492,Everyday main-bank
+3520,"Cash-only, no bills"
+3521,"Cash-only, no bills"
+3522,Pensioners
+3523,"Newer, light users"
+3524,Pensioners
+3525,"Newer, light users"
+3546,Everyday main-bank
+3547,Pensioners
+1350,Everyday main-bank
+1351,"Newer, light users"
+1381,Pensioners
+1382,"Newer, light users"
+1383,Pensioners
+1384,"Cash-only, no bills"
+1385,Everyday main-bank
+1393,Everyday main-bank
+1394,Pensioners
+1395,Everyday main-bank
+1396,Everyday main-bank
+1397,Everyday main-bank
+1446,Everyday main-bank
+1447,Power users (loans & many orders)
+1448,"Newer, light users"
+1449,Everyday main-bank
+1450,Pensioners
+1486,Power users (loans & many orders)
+1487,"Newer, light users"
+1488,Everyday main-bank
+1490,"Cash-only, no bills"
+1506,"Newer, light users"
+1507,Everyday main-bank
+1508,Everyday main-bank
+1509,Everyday main-bank
+1534,Everyday main-bank
+1535,Everyday main-bank
+1536,Everyday main-bank
+1553,"Newer, light users"
+1554,Everyday main-bank
+1555,Pensioners
+1556,Pensioners
+1557,Pensioners
+1558,Everyday main-bank
+1559,Everyday main-bank
+1585,"Newer, light users"
+1586,Everyday main-bank
+1587,"Cash-only, no bills"
+1588,"Newer, light users"
+1589,"Newer, light users"
+1590,Power users (loans & many orders)
+1644,Power users (loans & many orders)
+1645,Everyday main-bank
+1646,Everyday main-bank
+1647,Everyday main-bank
+1673,Pensioners
+1674,Everyday main-bank
+1675,Pensioners
+1690,Pensioners
+1691,"Newer, light users"
+1692,Everyday main-bank
+1693,Everyday main-bank
+1694,"Cash-only, no bills"
+1717,Pensioners
+1718,Everyday main-bank
+1719,Pensioners
+1721,"Newer, light users"
+1722,Everyday main-bank
+1723,Everyday main-bank
+1724,Pensioners
+1725,"Cash-only, no bills"
+1726,Power users (loans & many orders)
+1751,"Cash-only, no bills"
+1752,"Cash-only, no bills"
+1753,"Newer, light users"
+1754,"Cash-only, no bills"
+1756,Everyday main-bank
+1802,Pensioners
+1803,Everyday main-bank
+1827,Pensioners
+1828,Power users (loans & many orders)
+1829,Everyday main-bank
+1859,Pensioners
+1860,"Newer, light users"
+1861,Everyday main-bank
+1862,"Cash-only, no bills"
+1876,Everyday main-bank
+1877,Pensioners
+1878,Overdraft-stressed
+1879,"Newer, light users"
+1898,"Cash-only, no bills"
+1899,Pensioners
+1900,Everyday main-bank
+1901,Everyday main-bank
+1902,"Cash-only, no bills"
+1916,Everyday main-bank
+1917,Pensioners
+1918,"Newer, light users"
+1919,Everyday main-bank
+1999,Everyday main-bank
+2000,Power users (loans & many orders)
+2001,Everyday main-bank
+2038,Everyday main-bank
+2039,"Cash-only, no bills"
+2040,"Newer, light users"
+2062,Power users (loans & many orders)
+2063,Pensioners
+2064,"Cash-only, no bills"
+2073,"Cash-only, no bills"
+2074,Everyday main-bank
+2075,Power users (loans & many orders)
+2076,Pensioners
+2077,"Cash-only, no bills"
+2078,Everyday main-bank
+2115,"Newer, light users"
+2116,Power users (loans & many orders)
+2117,Everyday main-bank
+2118,Everyday main-bank
+2119,Everyday main-bank
+2121,Everyday main-bank
+2131,Pensioners
+2132,"Cash-only, no bills"
+2133,Pensioners
+2134,Power users (loans & many orders)
+2135,Everyday main-bank
+2136,"Newer, light users"
+2137,"Cash-only, no bills"
+2190,Power users (loans & many orders)
+2191,Everyday main-bank
+2192,Power users (loans & many orders)
+2193,"Newer, light users"
+2194,Everyday main-bank
+2195,"Cash-only, no bills"
+2254,Power users (loans & many orders)
+2255,"Newer, light users"
+2256,Pensioners
+2287,Everyday main-bank
+2288,Everyday main-bank
+2289,Everyday main-bank
+2290,Pensioners
+2291,Pensioners
+2292,Power users (loans & many orders)
+2314,"Cash-only, no bills"
+2315,Pensioners
+2316,"Newer, light users"
+2317,Pensioners
+2318,Power users (loans & many orders)
+2341,"Newer, light users"
+2342,"Newer, light users"
+2343,Power users (loans & many orders)
+2344,Pensioners
+2345,Power users (loans & many orders)
+2394,Everyday main-bank
+2395,Everyday main-bank
+2396,Pensioners
+2397,Everyday main-bank
+2398,"Cash-only, no bills"
+2429,Everyday main-bank
+2430,"Cash-only, no bills"
+2431,Power users (loans & many orders)
+2459,Pensioners
+2460,"Cash-only, no bills"
+2461,"Newer, light users"
+2463,Everyday main-bank
+2464,Power users (loans & many orders)
+2489,Pensioners
+2490,Everyday main-bank
+2491,Everyday main-bank
+2492,Pensioners
+2505,Pensioners
+2506,Everyday main-bank
+2507,Everyday main-bank
+2508,Pensioners
+2526,Pensioners
+2527,Everyday main-bank
+2528,Pensioners
+2530,Power users (loans & many orders)
+2597,Everyday main-bank
+2598,"Cash-only, no bills"
+2599,Everyday main-bank
+2600,Everyday main-bank
+2601,"Newer, light users"
+2602,Everyday main-bank
+2631,"Newer, light users"
+2632,Power users (loans & many orders)
+2633,"Cash-only, no bills"
+2655,Power users (loans & many orders)
+2656,Pensioners
+2657,Pensioners
+2658,"Newer, light users"
+2659,"Cash-only, no bills"
+2660,Everyday main-bank
+2689,Everyday main-bank
+2690,Pensioners
+2691,"Newer, light users"
+2692,Pensioners
+2693,"Newer, light users"
+2694,Power users (loans & many orders)
+2708,"Cash-only, no bills"
+2709,Power users (loans & many orders)
+2710,"Cash-only, no bills"
+2711,Everyday main-bank
+2741,"Cash-only, no bills"
+2742,Everyday main-bank
+2743,Everyday main-bank
+2744,"Newer, light users"
+2745,Everyday main-bank
+2746,Pensioners
+2810,Power users (loans & many orders)
+2811,Everyday main-bank
+2812,Everyday main-bank
+2813,Power users (loans & many orders)
+2835,"Cash-only, no bills"
+2836,Everyday main-bank
+2837,"Cash-only, no bills"
+2838,Power users (loans & many orders)
+2866,Everyday main-bank
+2867,Everyday main-bank
+1954,"Newer, light users"
+1955,"Newer, light users"
+1956,Everyday main-bank
+1957,Everyday main-bank
+1958,Pensioners
+1959,Pensioners
+1979,"Newer, light users"
+1980,Everyday main-bank
+1981,"Newer, light users"
+2011,Power users (loans & many orders)
+2012,Pensioners
+2013,"Cash-only, no bills"
+2015,Everyday main-bank
+2016,Power users (loans & many orders)
+2084,Everyday main-bank
+2085,Power users (loans & many orders)
+2086,"Cash-only, no bills"
+2087,"Cash-only, no bills"
+2088,"Newer, light users"
+2125,Everyday main-bank
+2126,"Cash-only, no bills"
+2127,"Newer, light users"
+2128,Pensioners
+2130,"Cash-only, no bills"
+2169,Everyday main-bank
+2170,Power users (loans & many orders)
+2172,Pensioners
+2173,Pensioners
+2174,"Newer, light users"
+2175,"Cash-only, no bills"
+2215,Pensioners
+2216,Everyday main-bank
+2217,"Newer, light users"
+2218,"Cash-only, no bills"
+2219,"Cash-only, no bills"
+2243,Everyday main-bank
+2244,Pensioners
+2245,"Cash-only, no bills"
+2327,Everyday main-bank
+2328,Pensioners
+2329,"Newer, light users"
+2330,Everyday main-bank
+2356,"Newer, light users"
+2357,Pensioners
+2358,"Newer, light users"
+2359,Everyday main-bank
+2360,Everyday main-bank
+2379,Power users (loans & many orders)
+2380,Everyday main-bank
+2381,Everyday main-bank
+2411,"Cash-only, no bills"
+2413,"Newer, light users"
+2414,"Newer, light users"
+2415,Everyday main-bank
+2416,Everyday main-bank
+2417,Everyday main-bank
+2448,"Newer, light users"
+2449,"Newer, light users"
+2450,Everyday main-bank
+2451,Everyday main-bank
+2452,Pensioners
+2453,"Newer, light users"
+2454,"Cash-only, no bills"
+2477,"Newer, light users"
+2479,Power users (loans & many orders)
+2480,"Cash-only, no bills"
+2481,"Newer, light users"
+2482,Power users (loans & many orders)
+2558,"Newer, light users"
+2559,Everyday main-bank
+2560,"Newer, light users"
+2561,Everyday main-bank
+2562,"Newer, light users"
+2563,Everyday main-bank
+2591,Pensioners
+2592,Everyday main-bank
+2593,Everyday main-bank
+2594,Everyday main-bank
+2595,Pensioners
+2596,"Newer, light users"
+2621,"Newer, light users"
+2622,Power users (loans & many orders)
+2623,Everyday main-bank
+2624,Everyday main-bank
+2625,Everyday main-bank
+2651,Everyday main-bank
+2652,Everyday main-bank
+2653,Everyday main-bank
+2654,Pensioners
+2702,Everyday main-bank
+2703,"Newer, light users"
+2705,Power users (loans & many orders)
+2706,"Newer, light users"
+2707,Everyday main-bank
+2728,Everyday main-bank
+2729,Everyday main-bank
+2730,"Newer, light users"
+2731,Everyday main-bank
+2732,"Cash-only, no bills"
+2763,Everyday main-bank
+2791,Pensioners
+2792,Everyday main-bank
+2793,"Newer, light users"
+2794,Overdraft-stressed
+2795,Power users (loans & many orders)
+2796,Everyday main-bank
+2797,"Cash-only, no bills"
+2798,Everyday main-bank
+2826,Everyday main-bank
+2827,"Cash-only, no bills"
+2829,"Newer, light users"
+2830,Everyday main-bank
+2831,Everyday main-bank
+2832,"Newer, light users"
+2833,Pensioners
+2834,Power users (loans & many orders)
+2846,Pensioners
+2847,Everyday main-bank
+2849,Pensioners
+2850,"Newer, light users"
+2851,"Newer, light users"
+2852,"Newer, light users"
+2853,Everyday main-bank
+2927,"Newer, light users"
+2928,Pensioners
+2929,Power users (loans & many orders)
+2930,Everyday main-bank
+2931,Pensioners
+2932,Power users (loans & many orders)
+2959,Overdraft-stressed
+2960,Everyday main-bank
+2961,Pensioners
+2962,"Cash-only, no bills"
+2997,"Newer, light users"
+2998,Everyday main-bank
+2999,Everyday main-bank
+3000,"Cash-only, no bills"
+3001,"Cash-only, no bills"
+3018,Overdraft-stressed
+3019,"Cash-only, no bills"
+3020,"Cash-only, no bills"
+3021,"Cash-only, no bills"
+3022,Pensioners
+3057,Everyday main-bank
+3058,"Cash-only, no bills"
+3059,Power users (loans & many orders)
+3060,Everyday main-bank
+3061,"Newer, light users"
+3062,Pensioners
+3063,"Newer, light users"
+3085,Everyday main-bank
+3086,Everyday main-bank
+3087,"Newer, light users"
+3088,Everyday main-bank
+3110,"Newer, light users"
+3111,Everyday main-bank
+3112,Power users (loans & many orders)
+3113,Power users (loans & many orders)
+3130,Pensioners
+3131,Everyday main-bank
+3132,Power users (loans & many orders)
+3133,Everyday main-bank
+3146,"Newer, light users"
+3147,Power users (loans & many orders)
+3148,"Newer, light users"
+3149,"Cash-only, no bills"
+3242,Everyday main-bank
+3243,Pensioners
+3244,"Newer, light users"
+3245,Pensioners
+3246,Everyday main-bank
+3258,Power users (loans & many orders)
+3259,Everyday main-bank
+3260,Everyday main-bank
+3273,Overdraft-stressed
+3274,"Newer, light users"
+3275,Everyday main-bank
+3276,"Newer, light users"
+3277,"Cash-only, no bills"
+3303,"Cash-only, no bills"
+3304,Everyday main-bank
+3305,Pensioners
+3306,Everyday main-bank
+3324,"Newer, light users"
+3325,"Cash-only, no bills"
+3326,Overdraft-stressed
+3327,Everyday main-bank
+3328,Pensioners
+3367,Everyday main-bank
+3368,Power users (loans & many orders)
+3369,Everyday main-bank
+3458,Pensioners
+3459,"Cash-only, no bills"
+3460,"Cash-only, no bills"
+3461,"Newer, light users"
+3462,Everyday main-bank
+3463,"Newer, light users"
+3464,Everyday main-bank
+3479,Everyday main-bank
+3480,"Cash-only, no bills"
+3482,Pensioners
+3483,"Newer, light users"
+3498,Everyday main-bank
+3499,"Cash-only, no bills"
+3501,"Newer, light users"
+3502,Everyday main-bank
+3503,"Cash-only, no bills"
+3504,"Newer, light users"
+1652,Pensioners
+1653,Everyday main-bank
+1654,"Cash-only, no bills"
+1655,Everyday main-bank
+1656,Everyday main-bank
+1657,"Newer, light users"
+1658,"Newer, light users"
+1659,Pensioners
+1660,"Cash-only, no bills"
+1681,Everyday main-bank
+1682,"Cash-only, no bills"
+1683,Power users (loans & many orders)
+1684,"Cash-only, no bills"
+1685,"Newer, light users"
+1686,Everyday main-bank
+1771,Everyday main-bank
+1772,Power users (loans & many orders)
+1773,Pensioners
+1814,Pensioners
+1815,Everyday main-bank
+1816,Pensioners
+1817,Everyday main-bank
+1847,Pensioners
+1848,"Newer, light users"
+1851,Everyday main-bank
+1852,"Newer, light users"
+1886,Power users (loans & many orders)
+1887,Everyday main-bank
+1888,Overdraft-stressed
+1889,Pensioners
+1908,Pensioners
+1909,Power users (loans & many orders)
+1910,Everyday main-bank
+1911,"Cash-only, no bills"
+1939,Everyday main-bank
+1940,Pensioners
+1941,"Cash-only, no bills"
+1943,Power users (loans & many orders)
+1944,Everyday main-bank
+2041,"Cash-only, no bills"
+2042,"Newer, light users"
+2043,Everyday main-bank
+2044,Everyday main-bank
+2045,Pensioners
+2046,Everyday main-bank
+2065,Everyday main-bank
+2066,"Newer, light users"
+2067,"Cash-only, no bills"
+2068,Power users (loans & many orders)
+2096,Everyday main-bank
+2097,"Newer, light users"
+2099,"Cash-only, no bills"
+2101,Power users (loans & many orders)
+2102,Everyday main-bank
+2148,"Newer, light users"
+2149,Pensioners
+2150,"Newer, light users"
+2151,Power users (loans & many orders)
+2152,Pensioners
+2153,Power users (loans & many orders)
+2186,Pensioners
+2187,"Cash-only, no bills"
+2189,Power users (loans & many orders)
+2272,"Newer, light users"
+2274,"Newer, light users"
+2275,"Newer, light users"
+2276,Pensioners
+2278,Everyday main-bank
+2279,"Cash-only, no bills"
+2307,Pensioners
+2309,Everyday main-bank
+2310,Everyday main-bank
+2311,"Newer, light users"
+2312,Pensioners
+2313,Everyday main-bank
+2331,"Newer, light users"
+2332,Everyday main-bank
+2333,"Cash-only, no bills"
+2334,Power users (loans & many orders)
+2365,Pensioners
+2366,Pensioners
+2367,Everyday main-bank
+2369,Everyday main-bank
+2370,"Newer, light users"
+2371,"Newer, light users"
+2372,Power users (loans & many orders)
+2373,Pensioners
+2404,Everyday main-bank
+2405,Everyday main-bank
+2406,Pensioners
+2407,Everyday main-bank
+2408,Everyday main-bank
+2409,Everyday main-bank
+2410,Pensioners
+2455,Pensioners
+2456,Power users (loans & many orders)
+2457,"Newer, light users"
+2458,"Cash-only, no bills"
+2487,Power users (loans & many orders)
+2488,"Newer, light users"
+2501,Power users (loans & many orders)
+2502,"Newer, light users"
+2503,Everyday main-bank
+2504,Everyday main-bank
+2514,Everyday main-bank
+2515,"Cash-only, no bills"
+2516,"Cash-only, no bills"
+2517,Everyday main-bank
+2535,Power users (loans & many orders)
+2536,Pensioners
+2537,Everyday main-bank
+2538,Pensioners
+2539,Pensioners
+2540,"Cash-only, no bills"
+2543,Pensioners
+2544,Power users (loans & many orders)
+2545,Power users (loans & many orders)
+2546,Power users (loans & many orders)
+2634,"Newer, light users"
+2635,"Cash-only, no bills"
+2636,Pensioners
+2637,Everyday main-bank
+2638,Power users (loans & many orders)
+2639,Everyday main-bank
+2668,Everyday main-bank
+2670,Everyday main-bank
+2671,Everyday main-bank
+2695,Everyday main-bank
+2696,Pensioners
+2697,Power users (loans & many orders)
+2715,"Newer, light users"
+2716,Everyday main-bank
+2717,"Newer, light users"
+2718,"Cash-only, no bills"
+2719,Pensioners
+2720,Power users (loans & many orders)
+2721,"Newer, light users"
+2747,"Newer, light users"
+2749,Everyday main-bank
+2750,Everyday main-bank
+2751,Everyday main-bank
+2774,"Newer, light users"
+2775,"Newer, light users"
+2776,Pensioners
+2777,"Newer, light users"
+2778,Everyday main-bank
+2779,Power users (loans & many orders)
+2839,Power users (loans & many orders)
+2840,Everyday main-bank
+2841,Everyday main-bank
+2886,Everyday main-bank
+2887,Everyday main-bank
+2888,Pensioners
+2889,Everyday main-bank
+2890,Everyday main-bank
+2926,Power users (loans & many orders)
+2939,Pensioners
+2940,Everyday main-bank
+2942,"Newer, light users"
+2944,Everyday main-bank
+2945,Pensioners
+2946,Pensioners
+2973,Everyday main-bank
+2974,Pensioners
+2976,Everyday main-bank
+2977,Everyday main-bank
+2988,"Cash-only, no bills"
+2989,Pensioners
+2990,Everyday main-bank
+2991,Power users (loans & many orders)
+3072,Everyday main-bank
+3074,"Cash-only, no bills"
+3075,Pensioners
+3076,Pensioners
+3103,"Newer, light users"
+3104,"Newer, light users"
+3105,"Newer, light users"
+3106,"Cash-only, no bills"
+3107,Pensioners
+3108,"Newer, light users"
+3109,Overdraft-stressed
+3134,Everyday main-bank
+3135,Everyday main-bank
+3156,"Newer, light users"
+3157,Pensioners
+3158,"Newer, light users"
+3160,Everyday main-bank
+3161,"Cash-only, no bills"
+3162,Everyday main-bank
+3184,Pensioners
+3185,Everyday main-bank
+3186,Everyday main-bank
+3187,"Newer, light users"
+3188,Everyday main-bank
+3189,Overdraft-stressed
+3190,Everyday main-bank
+3268,Power users (loans & many orders)
+3269,"Cash-only, no bills"
+3270,Everyday main-bank
+3271,"Newer, light users"
+3272,Power users (loans & many orders)
+3298,"Cash-only, no bills"
+3299,"Newer, light users"
+3300,Everyday main-bank
+3301,Everyday main-bank
+3302,Power users (loans & many orders)
+3347,Pensioners
+3348,Everyday main-bank
+1741,Pensioners
+1742,Everyday main-bank
+1762,Power users (loans & many orders)
+1763,Everyday main-bank
+1787,Overdraft-stressed
+1788,"Newer, light users"
+1837,Everyday main-bank
+1838,Everyday main-bank
+1839,Everyday main-bank
+1840,"Newer, light users"
+1841,"Newer, light users"
+1863,Power users (loans & many orders)
+1865,Pensioners
+1866,"Newer, light users"
+1867,"Cash-only, no bills"
+1868,"Newer, light users"
+1869,"Cash-only, no bills"
+1870,"Cash-only, no bills"
+1890,Overdraft-stressed
+1891,Power users (loans & many orders)
+1892,Pensioners
+1927,"Newer, light users"
+1928,"Cash-only, no bills"
+1929,"Newer, light users"
+1930,Pensioners
+1960,"Newer, light users"
+1961,Pensioners
+1962,Power users (loans & many orders)
+1963,Everyday main-bank
+1964,Pensioners
+1971,Everyday main-bank
+1972,Pensioners
+1973,"Newer, light users"
+1974,"Newer, light users"
+1975,Power users (loans & many orders)
+1994,Power users (loans & many orders)
+1995,Pensioners
+1996,"Cash-only, no bills"
+1997,Pensioners
+1998,"Cash-only, no bills"
+2110,"Newer, light users"
+2111,"Cash-only, no bills"
+2112,Everyday main-bank
+2113,"Cash-only, no bills"
+2114,Everyday main-bank
+2158,"Cash-only, no bills"
+2159,Everyday main-bank
+2160,Everyday main-bank
+2161,Everyday main-bank
+2162,Everyday main-bank
+2163,Everyday main-bank
+2209,Power users (loans & many orders)
+2210,Pensioners
+2211,"Newer, light users"
+2212,Pensioners
+2213,Everyday main-bank
+2214,"Cash-only, no bills"
+2240,"Cash-only, no bills"
+2241,Power users (loans & many orders)
+2242,Everyday main-bank
+2268,Power users (loans & many orders)
+2269,Everyday main-bank
+2270,Pensioners
+2271,"Newer, light users"
+2335,Overdraft-stressed
+2336,Everyday main-bank
+2337,Everyday main-bank
+2338,"Newer, light users"
+2339,Pensioners
+2340,"Cash-only, no bills"
+2361,Power users (loans & many orders)
+2362,"Newer, light users"
+2363,Pensioners
+2364,Pensioners
+2399,"Cash-only, no bills"
+2400,Pensioners
+2401,Pensioners
+2402,Pensioners
+2403,Everyday main-bank
+2432,Pensioners
+2433,Pensioners
+2434,"Newer, light users"
+2465,Pensioners
+2466,Everyday main-bank
+2467,Everyday main-bank
+2468,"Newer, light users"
+2469,"Newer, light users"
+2523,Power users (loans & many orders)
+2524,Pensioners
+2525,Everyday main-bank
+2547,Everyday main-bank
+2548,"Cash-only, no bills"
+2549,Pensioners
+2550,Power users (loans & many orders)
+2564,Everyday main-bank
+2565,"Newer, light users"
+2566,"Newer, light users"
+2567,"Newer, light users"
+2568,Power users (loans & many orders)
+2583,"Newer, light users"
+2584,Pensioners
+2585,Overdraft-stressed
+2614,"Newer, light users"
+2615,"Cash-only, no bills"
+2616,Everyday main-bank
+2617,"Newer, light users"
+2640,Everyday main-bank
+2641,Everyday main-bank
+2642,Overdraft-stressed
+2661,Everyday main-bank
+2662,Pensioners
+2663,Pensioners
+2664,Everyday main-bank
+2752,"Cash-only, no bills"
+2753,Power users (loans & many orders)
+2754,Power users (loans & many orders)
+2755,Pensioners
+2780,"Cash-only, no bills"
+2781,"Cash-only, no bills"
+2782,"Cash-only, no bills"
+2783,"Cash-only, no bills"
+2784,Pensioners
+2814,Pensioners
+2816,Everyday main-bank
+2817,"Cash-only, no bills"
+2842,Power users (loans & many orders)
+2843,Everyday main-bank
+2844,"Cash-only, no bills"
+2845,"Newer, light users"
+2870,Everyday main-bank
+2871,Pensioners
+2872,Power users (loans & many orders)
+2873,Power users (loans & many orders)
+2874,"Newer, light users"
+2875,"Cash-only, no bills"
+2876,Everyday main-bank
+2896,Everyday main-bank
+2897,Everyday main-bank
+2898,Everyday main-bank
+2899,Everyday main-bank
+2900,"Newer, light users"
+2901,Everyday main-bank
+2902,Everyday main-bank
+2915,"Cash-only, no bills"
+2916,Power users (loans & many orders)
+2917,Everyday main-bank
+2918,"Newer, light users"
+2919,Everyday main-bank
+2992,Everyday main-bank
+2993,"Cash-only, no bills"
+2994,Power users (loans & many orders)
+2995,"Newer, light users"
+2996,Power users (loans & many orders)
+3039,Everyday main-bank
+3040,"Newer, light users"
+3041,Power users (loans & many orders)
+3042,Everyday main-bank
+3064,Power users (loans & many orders)
+3066,Everyday main-bank
+3067,Everyday main-bank
+3094,Power users (loans & many orders)
+3096,Power users (loans & many orders)
+3180,Everyday main-bank
+3181,"Cash-only, no bills"
+3182,Everyday main-bank
+3183,Pensioners
+3196,Pensioners
+3197,"Newer, light users"
+3199,Everyday main-bank
+3200,"Cash-only, no bills"
+3201,Everyday main-bank
+3208,Overdraft-stressed
+3209,"Newer, light users"
+3210,Everyday main-bank
+3211,"Newer, light users"
+3212,Power users (loans & many orders)
+3219,Everyday main-bank
+3220,"Cash-only, no bills"
+3221,Pensioners
+3222,Power users (loans & many orders)
+3223,"Cash-only, no bills"
+3224,Pensioners
+3225,Everyday main-bank
+3226,Everyday main-bank
+3227,Power users (loans & many orders)
+3228,Everyday main-bank
+3229,Power users (loans & many orders)
+3230,"Cash-only, no bills"
+3231,Pensioners
+3232,Pensioners
+3233,Everyday main-bank
+3234,"Newer, light users"
+3235,Everyday main-bank
+3236,Pensioners
+3237,Everyday main-bank
+3320,"Newer, light users"
+3321,"Cash-only, no bills"
+3322,Everyday main-bank
+3323,Everyday main-bank
+3370,"Cash-only, no bills"
+3371,Everyday main-bank
+3372,Everyday main-bank
+3411,Everyday main-bank
+3412,Pensioners
+3413,Power users (loans & many orders)
+3415,"Newer, light users"
+3446,Everyday main-bank
+3448,"Cash-only, no bills"
+2868,Pensioners
+2869,Pensioners
+2877,Everyday main-bank
+2878,Pensioners
+2879,"Newer, light users"
+2880,Everyday main-bank
+2881,Everyday main-bank
+2906,Power users (loans & many orders)
+2907,Pensioners
+2908,Everyday main-bank
+2909,Everyday main-bank
+2910,Everyday main-bank
+2911,Power users (loans & many orders)
+2968,Everyday main-bank
+2969,"Newer, light users"
+2970,"Newer, light users"
+2971,"Cash-only, no bills"
+2972,"Cash-only, no bills"
+3003,"Cash-only, no bills"
+3004,Pensioners
+3005,Everyday main-bank
+3006,Pensioners
+3007,Power users (loans & many orders)
+3029,Pensioners
+3030,"Newer, light users"
+3031,Pensioners
+3032,Pensioners
+3033,"Newer, light users"
+3035,Everyday main-bank
+3048,"Newer, light users"
+3049,Everyday main-bank
+3050,Power users (loans & many orders)
+3089,"Cash-only, no bills"
+3090,Power users (loans & many orders)
+3091,Everyday main-bank
+3092,Pensioners
+3093,Everyday main-bank
+3238,Everyday main-bank
+3239,Everyday main-bank
+3240,Overdraft-stressed
+3241,Pensioners
+3247,Everyday main-bank
+3248,Pensioners
+3249,Power users (loans & many orders)
+3250,Pensioners
+3251,"Newer, light users"
+3261,Everyday main-bank
+3262,Everyday main-bank
+3263,"Newer, light users"
+3284,Everyday main-bank
+3285,"Newer, light users"
+3286,Everyday main-bank
+3287,Everyday main-bank
+3310,Pensioners
+3311,Power users (loans & many orders)
+3312,Power users (loans & many orders)
+3314,"Newer, light users"
+3315,"Cash-only, no bills"
+3353,Power users (loans & many orders)
+3354,Power users (loans & many orders)
+3355,Pensioners
+3417,"Newer, light users"
+3418,"Cash-only, no bills"
+3419,Power users (loans & many orders)
+3421,Everyday main-bank
+3465,Everyday main-bank
+3466,Power users (loans & many orders)
+3467,Power users (loans & many orders)
+3484,Everyday main-bank
+3485,Everyday main-bank
+3486,Pensioners
+3487,Everyday main-bank
+3510,"Cash-only, no bills"
+3511,Pensioners
+3512,"Newer, light users"
+3513,Everyday main-bank
+3526,Everyday main-bank
+3527,Everyday main-bank
+3528,Everyday main-bank
+3529,"Cash-only, no bills"
+3530,Pensioners
+3531,Pensioners
+3554,"Cash-only, no bills"
+3555,Everyday main-bank
+3556,Everyday main-bank
+3557,"Newer, light users"
+3558,Power users (loans & many orders)
+3577,Everyday main-bank
+3578,Everyday main-bank
+3579,Everyday main-bank
+3580,Everyday main-bank
+3623,Everyday main-bank
+3624,"Newer, light users"
+3625,Pensioners
+3626,Everyday main-bank
+3628,Power users (loans & many orders)
+3656,"Newer, light users"
+3657,Pensioners
+3658,"Cash-only, no bills"
+3659,Power users (loans & many orders)
+3660,"Newer, light users"
+3679,Power users (loans & many orders)
+3680,Pensioners
+3681,Everyday main-bank
+3682,Everyday main-bank
+3683,Everyday main-bank
+3698,"Newer, light users"
+3699,Everyday main-bank
+3700,Everyday main-bank
+3701,Pensioners
+3735,Everyday main-bank
+3736,Pensioners
+3737,Pensioners
+3785,Everyday main-bank
+3786,Overdraft-stressed
+3787,Everyday main-bank
+3818,Power users (loans & many orders)
+3819,Everyday main-bank
+3820,Everyday main-bank
+3836,"Newer, light users"
+3837,"Cash-only, no bills"
+3838,"Cash-only, no bills"
+3839,"Cash-only, no bills"
+3840,Pensioners
+3868,Pensioners
+3869,Everyday main-bank
+3870,Pensioners
+3871,Pensioners
+3904,"Newer, light users"
+3905,Everyday main-bank
+3906,"Cash-only, no bills"
+3907,"Cash-only, no bills"
+3908,Pensioners
+3909,Power users (loans & many orders)
+3928,"Cash-only, no bills"
+3930,Everyday main-bank
+3931,"Cash-only, no bills"
+3932,Pensioners
+3933,"Cash-only, no bills"
+3948,Power users (loans & many orders)
+3949,"Newer, light users"
+3950,Everyday main-bank
+3951,"Newer, light users"
+3952,Pensioners
+4033,Power users (loans & many orders)
+4034,"Cash-only, no bills"
+4035,"Cash-only, no bills"
+4047,"Cash-only, no bills"
+4127,Overdraft-stressed
+4128,"Newer, light users"
+4130,"Newer, light users"
+4131,Power users (loans & many orders)
+4132,"Newer, light users"
+4134,Everyday main-bank
+4258,"Cash-only, no bills"
+4259,Power users (loans & many orders)
+4260,Power users (loans & many orders)
+4342,Power users (loans & many orders)
+4343,"Cash-only, no bills"
+4346,Everyday main-bank
+4347,"Newer, light users"
+4416,"Cash-only, no bills"
+4418,Power users (loans & many orders)
+4631,"Cash-only, no bills"
+4650,Power users (loans & many orders)
+4659,"Cash-only, no bills"
+4660,Power users (loans & many orders)
+4681,Power users (loans & many orders)
+4858,Overdraft-stressed
+4863,Power users (loans & many orders)
+4894,"Cash-only, no bills"
+4907,Power users (loans & many orders)
+4999,Power users (loans & many orders)
+5001,Power users (loans & many orders)
+5011,Overdraft-stressed
+5118,Power users (loans & many orders)
+5120,Power users (loans & many orders)
+5125,Overdraft-stressed
+5228,"Cash-only, no bills"
+5387,Overdraft-stressed
+5395,"Cash-only, no bills"
+5422,Power users (loans & many orders)
+5483,"Cash-only, no bills"
+5505,Overdraft-stressed
+5541,Power users (loans & many orders)
+5546,"Cash-only, no bills"
+5661,Overdraft-stressed
+5692,"Cash-only, no bills"
+5698,Everyday main-bank
+5700,Overdraft-stressed
+5708,Everyday main-bank
+5724,Power users (loans & many orders)
+5944,Everyday main-bank
+5952,Power users (loans & many orders)
+6636,"Cash-only, no bills"
+6649,"Cash-only, no bills"
+6678,"Cash-only, no bills"
+6686,"Cash-only, no bills"
+6806,"Cash-only, no bills"
+6856,Power users (loans & many orders)
+6866,Overdraft-stressed
+6872,"Cash-only, no bills"
+6897,"Cash-only, no bills"
+7136,Power users (loans & many orders)
+7156,"Cash-only, no bills"
+7176,Power users (loans & many orders)
+7180,Everyday main-bank
+7181,Power users (loans & many orders)
+3548,Pensioners
+3549,Pensioners
+3550,Power users (loans & many orders)
+3568,Pensioners
+3569,"Cash-only, no bills"
+3570,Everyday main-bank
+3571,Everyday main-bank
+3600,Pensioners
+3601,Pensioners
+3602,"Cash-only, no bills"
+3603,"Newer, light users"
+3604,Pensioners
+3652,Pensioners
+3653,Everyday main-bank
+3654,Everyday main-bank
+3655,Power users (loans & many orders)
+3673,"Newer, light users"
+3674,Power users (loans & many orders)
+3675,Everyday main-bank
+3693,Everyday main-bank
+3694,Everyday main-bank
+3695,Everyday main-bank
+3696,Everyday main-bank
+3697,Everyday main-bank
+3729,Pensioners
+3730,Pensioners
+3731,"Newer, light users"
+3732,Pensioners
+3733,Everyday main-bank
+3734,Overdraft-stressed
+3772,Everyday main-bank
+3773,Pensioners
+3774,Everyday main-bank
+3775,Pensioners
+3776,Everyday main-bank
+3777,"Newer, light users"
+3803,Everyday main-bank
+3804,Power users (loans & many orders)
+3805,Everyday main-bank
+3806,Power users (loans & many orders)
+3878,Power users (loans & many orders)
+3880,Pensioners
+3881,Everyday main-bank
+3882,Power users (loans & many orders)
+3919,"Newer, light users"
+3920,"Cash-only, no bills"
+3921,"Cash-only, no bills"
+3922,Pensioners
+3923,Everyday main-bank
+3941,"Newer, light users"
+3942,Power users (loans & many orders)
+3943,"Newer, light users"
+3944,Everyday main-bank
+3945,"Newer, light users"
+3946,Everyday main-bank
+3947,Everyday main-bank
+3957,"Cash-only, no bills"
+3958,"Newer, light users"
+3959,Overdraft-stressed
+3960,Pensioners
+3961,"Newer, light users"
+3962,"Newer, light users"
+3963,"Newer, light users"
+3964,"Newer, light users"
+3965,"Cash-only, no bills"
+3979,Everyday main-bank
+3980,Everyday main-bank
+3981,Power users (loans & many orders)
+4105,"Cash-only, no bills"
+4109,"Cash-only, no bills"
+4116,Everyday main-bank
+4119,"Cash-only, no bills"
+4121,"Cash-only, no bills"
+4293,Power users (loans & many orders)
+4296,"Cash-only, no bills"
+4301,"Cash-only, no bills"
+4309,"Newer, light users"
+4318,Everyday main-bank
+4354,Everyday main-bank
+4355,"Cash-only, no bills"
+4356,Overdraft-stressed
+4358,"Cash-only, no bills"
+4423,Power users (loans & many orders)
+4424,"Cash-only, no bills"
+4427,"Newer, light users"
+4458,"Newer, light users"
+4462,Overdraft-stressed
+4463,"Cash-only, no bills"
+4467,Everyday main-bank
+4470,"Cash-only, no bills"
+5126,Power users (loans & many orders)
+5129,Everyday main-bank
+5133,Power users (loans & many orders)
+5164,Everyday main-bank
+5317,Power users (loans & many orders)
+5343,Overdraft-stressed
+5423,Power users (loans & many orders)
+5428,"Cash-only, no bills"
+5628,"Cash-only, no bills"
+5632,"Cash-only, no bills"
+5648,Overdraft-stressed
+5650,Power users (loans & many orders)
+5794,"Cash-only, no bills"
+5817,Overdraft-stressed
+5837,"Cash-only, no bills"
+5868,"Cash-only, no bills"
+6051,Overdraft-stressed
+6061,Power users (loans & many orders)
+6062,Power users (loans & many orders)
+6064,Overdraft-stressed
+6075,Overdraft-stressed
+6363,"Cash-only, no bills"
+6397,"Cash-only, no bills"
+6400,Power users (loans & many orders)
+6715,"Cash-only, no bills"
+6738,"Cash-only, no bills"
+6792,Power users (loans & many orders)
+6927,"Newer, light users"
+6930,"Cash-only, no bills"
+6950,Power users (loans & many orders)
+6985,Power users (loans & many orders)
+7437,Power users (loans & many orders)
+7445,"Cash-only, no bills"
+7449,"Cash-only, no bills"
+7594,Power users (loans & many orders)
+7606,Power users (loans & many orders)
+7607,Power users (loans & many orders)
+7819,Power users (loans & many orders)
+7824,Power users (loans & many orders)
+7859,"Cash-only, no bills"
+7861,Power users (loans & many orders)
+8073,Power users (loans & many orders)
+8085,Overdraft-stressed
+8153,Overdraft-stressed
+8158,Power users (loans & many orders)
+8159,Power users (loans & many orders)
+8169,Power users (loans & many orders)
+8173,"Cash-only, no bills"
+8776,"Cash-only, no bills"
+8784,Power users (loans & many orders)
+8856,"Cash-only, no bills"
+9006,Power users (loans & many orders)
+9017,Overdraft-stressed
+9024,Power users (loans & many orders)
+9030,Power users (loans & many orders)
+9199,Overdraft-stressed
+9201,Power users (loans & many orders)
+9203,"Cash-only, no bills"
+9208,"Cash-only, no bills"
+9333,Overdraft-stressed
+9337,"Cash-only, no bills"
+9353,Power users (loans & many orders)
+9377,Power users (loans & many orders)
+9635,Pensioners
+9640,Power users (loans & many orders)
+10019,"Cash-only, no bills"
+10022,Power users (loans & many orders)
+10036,Overdraft-stressed
+10049,Power users (loans & many orders)
+10320,Power users (loans & many orders)
+10343,Overdraft-stressed
+10345,Power users (loans & many orders)
+10351,Power users (loans & many orders)
+10607,Everyday main-bank
+10613,"Cash-only, no bills"
+10630,Power users (loans & many orders)
+10644,Power users (loans & many orders)
+10645,Everyday main-bank
+10650,Everyday main-bank
+10652,Power users (loans & many orders)
+11069,"Cash-only, no bills"
+11079,"Cash-only, no bills"
+11096,Power users (loans & many orders)
+11111,Power users (loans & many orders)
+3505,Everyday main-bank
+3532,"Cash-only, no bills"
+3533,"Newer, light users"
+3534,Everyday main-bank
+3535,"Newer, light users"
+3559,Everyday main-bank
+3560,Pensioners
+3561,Pensioners
+3562,"Cash-only, no bills"
+3563,"Cash-only, no bills"
+3614,Power users (loans & many orders)
+3615,Everyday main-bank
+3616,"Newer, light users"
+3617,Power users (loans & many orders)
+3618,Everyday main-bank
+3639,Pensioners
+3640,Pensioners
+3641,"Newer, light users"
+3643,"Newer, light users"
+3644,"Newer, light users"
+3661,Pensioners
+3662,"Cash-only, no bills"
+3663,Everyday main-bank
+3664,"Cash-only, no bills"
+3665,"Newer, light users"
+3667,"Newer, light users"
+3684,Pensioners
+3686,"Newer, light users"
+3687,Everyday main-bank
+3722,"Newer, light users"
+3723,"Cash-only, no bills"
+3724,"Newer, light users"
+3725,Everyday main-bank
+3726,Everyday main-bank
+3727,Power users (loans & many orders)
+3728,"Cash-only, no bills"
+3756,Everyday main-bank
+3757,Everyday main-bank
+3758,Everyday main-bank
+3759,Pensioners
+3807,Everyday main-bank
+3808,Everyday main-bank
+3809,Power users (loans & many orders)
+3810,Pensioners
+3845,Everyday main-bank
+3846,"Newer, light users"
+3847,Power users (loans & many orders)
+3848,Everyday main-bank
+3849,Everyday main-bank
+3887,Everyday main-bank
+3888,"Newer, light users"
+3889,"Newer, light users"
+3890,Everyday main-bank
+3891,Everyday main-bank
+3915,Everyday main-bank
+3916,"Newer, light users"
+3917,Power users (loans & many orders)
+3918,Everyday main-bank
+3938,Everyday main-bank
+3939,Everyday main-bank
+3940,"Cash-only, no bills"
+4000,"Cash-only, no bills"
+4001,"Newer, light users"
+4003,Everyday main-bank
+4008,"Newer, light users"
+4009,"Cash-only, no bills"
+4081,Overdraft-stressed
+4082,"Cash-only, no bills"
+4086,"Cash-only, no bills"
+4088,Power users (loans & many orders)
+4225,"Cash-only, no bills"
+4237,"Cash-only, no bills"
+4240,"Cash-only, no bills"
+4273,Everyday main-bank
+4276,"Cash-only, no bills"
+4283,"Cash-only, no bills"
+4286,"Newer, light users"
+4287,"Cash-only, no bills"
+4361,"Cash-only, no bills"
+4368,"Cash-only, no bills"
+4375,"Cash-only, no bills"
+4377,"Cash-only, no bills"
+4379,"Newer, light users"
+4413,Power users (loans & many orders)
+4414,Power users (loans & many orders)
+4415,Power users (loans & many orders)
+4442,Everyday main-bank
+4445,"Newer, light users"
+4447,"Cash-only, no bills"
+4448,"Cash-only, no bills"
+4454,"Cash-only, no bills"
+4456,"Cash-only, no bills"
+5269,Power users (loans & many orders)
+5270,"Cash-only, no bills"
+5283,Everyday main-bank
+5290,Power users (loans & many orders)
+5305,"Cash-only, no bills"
+5313,Power users (loans & many orders)
+5429,Overdraft-stressed
+5442,Overdraft-stressed
+5445,Power users (loans & many orders)
+5726,Overdraft-stressed
+5735,"Cash-only, no bills"
+5740,Overdraft-stressed
+6034,"Cash-only, no bills"
+6040,Power users (loans & many orders)
+6306,Overdraft-stressed
+6321,Everyday main-bank
+6353,Power users (loans & many orders)
+6358,Power users (loans & many orders)
+6495,Power users (loans & many orders)
+6505,"Newer, light users"
+6510,"Cash-only, no bills"
+6511,"Cash-only, no bills"
+6512,Overdraft-stressed
+7274,Everyday main-bank
+7401,Power users (loans & many orders)
+7418,Overdraft-stressed
+7424,Power users (loans & many orders)
+7614,"Cash-only, no bills"
+7618,"Cash-only, no bills"
+7632,Power users (loans & many orders)
+7636,Power users (loans & many orders)
+7890,Power users (loans & many orders)
+7894,Power users (loans & many orders)
+7907,Power users (loans & many orders)
+7926,"Cash-only, no bills"
+7944,"Cash-only, no bills"
+8092,Power users (loans & many orders)
+8094,Power users (loans & many orders)
+8114,Power users (loans & many orders)
+8127,Power users (loans & many orders)
+8268,Power users (loans & many orders)
+8316,"Cash-only, no bills"
+8320,Power users (loans & many orders)
+8321,Power users (loans & many orders)
+8411,Power users (loans & many orders)
+8475,Power users (loans & many orders)
+9241,Power users (loans & many orders)
+9242,"Cash-only, no bills"
+9263,Power users (loans & many orders)
+9265,Power users (loans & many orders)
+9528,Overdraft-stressed
+9548,Power users (loans & many orders)
+9549,"Cash-only, no bills"
+9560,Everyday main-bank
+9583,Power users (loans & many orders)
+9591,Power users (loans & many orders)
+9645,Power users (loans & many orders)
+9646,"Cash-only, no bills"
+9656,Power users (loans & many orders)
+9673,Everyday main-bank
+9869,Power users (loans & many orders)
+9883,Power users (loans & many orders)
+10257,Everyday main-bank
+10266,"Cash-only, no bills"
+10280,"Cash-only, no bills"
+10297,Power users (loans & many orders)
+10440,Power users (loans & many orders)
+10445,Power users (loans & many orders)
+10451,Power users (loans & many orders)
+10656,Overdraft-stressed
+10663,Power users (loans & many orders)
+10670,"Cash-only, no bills"
+11317,Power users (loans & many orders)
+11320,Overdraft-stressed
+11325,Everyday main-bank
+11327,"Newer, light users"
+11328,"Cash-only, no bills"
+7454,Power users (loans & many orders)
+7465,"Newer, light users"
+7485,Power users (loans & many orders)
+7774,"Cash-only, no bills"
+7795,"Cash-only, no bills"
+7815,Power users (loans & many orders)
+7990,Power users (loans & many orders)
+7997,"Cash-only, no bills"
+8026,"Cash-only, no bills"
+8027,"Cash-only, no bills"
+8038,Power users (loans & many orders)
+8688,"Cash-only, no bills"
+8713,"Cash-only, no bills"
+8742,Power users (loans & many orders)
+8759,"Cash-only, no bills"
+8772,"Newer, light users"
+9031,Power users (loans & many orders)
+9034,Power users (loans & many orders)
+9403,Power users (loans & many orders)
+9422,Power users (loans & many orders)
+9424,"Cash-only, no bills"
+10093,Power users (loans & many orders)
+10105,"Cash-only, no bills"
+10679,Power users (loans & many orders)
+10694,Overdraft-stressed
+10710,Overdraft-stressed
+10711,Power users (loans & many orders)
+10954,"Cash-only, no bills"
+10963,"Cash-only, no bills"
+10973,"Cash-only, no bills"
+11013,Power users (loans & many orders)
+11333,"Cash-only, no bills"
+11349,Power users (loans & many orders)
+11359,Power users (loans & many orders)
+3349,Everyday main-bank
+3350,"Newer, light users"
+3351,Pensioners
+3352,Everyday main-bank
+3385,"Newer, light users"
+3386,"Cash-only, no bills"
+3387,"Cash-only, no bills"
+3389,Everyday main-bank
+3390,Power users (loans & many orders)
+3391,Everyday main-bank
+3438,Pensioners
+3439,Everyday main-bank
+3440,Power users (loans & many orders)
+3442,"Newer, light users"
+3443,Pensioners
+3444,"Cash-only, no bills"
+3445,"Cash-only, no bills"
+3551,Power users (loans & many orders)
+3552,Power users (loans & many orders)
+3553,"Cash-only, no bills"
+3587,Everyday main-bank
+3588,Pensioners
+3589,Everyday main-bank
+3590,Everyday main-bank
+3591,Everyday main-bank
+3620,"Cash-only, no bills"
+3621,Everyday main-bank
+3622,Everyday main-bank
+3645,Everyday main-bank
+3646,Power users (loans & many orders)
+3647,Everyday main-bank
+3648,Power users (loans & many orders)
+3649,Everyday main-bank
+3668,"Newer, light users"
+3669,Power users (loans & many orders)
+3670,Pensioners
+3671,Pensioners
+3672,Everyday main-bank
+3714,Power users (loans & many orders)
+3715,"Newer, light users"
+3716,"Newer, light users"
+3717,Everyday main-bank
+3752,Power users (loans & many orders)
+3753,Pensioners
+3754,Power users (loans & many orders)
+3755,Everyday main-bank
+3781,Everyday main-bank
+3782,Power users (loans & many orders)
+3783,Everyday main-bank
+3784,Everyday main-bank
+3826,Everyday main-bank
+3827,"Cash-only, no bills"
+3828,"Newer, light users"
+3830,Everyday main-bank
+3832,Everyday main-bank
+3833,Everyday main-bank
+3841,Pensioners
+3842,Pensioners
+3843,"Newer, light users"
+3844,"Newer, light users"
+3883,"Cash-only, no bills"
+3884,"Newer, light users"
+3885,"Newer, light users"
+3886,"Cash-only, no bills"
+3966,Pensioners
+3967,"Cash-only, no bills"
+3968,"Cash-only, no bills"
+3969,Everyday main-bank
+3987,"Newer, light users"
+3988,"Cash-only, no bills"
+3989,Pensioners
+3990,Everyday main-bank
+3991,Pensioners
+3992,"Newer, light users"
+3993,Everyday main-bank
+3994,"Cash-only, no bills"
+3995,Power users (loans & many orders)
+4052,"Cash-only, no bills"
+4055,"Cash-only, no bills"
+4059,Overdraft-stressed
+4066,Everyday main-bank
+4140,"Newer, light users"
+4143,"Newer, light users"
+4144,Power users (loans & many orders)
+4150,Everyday main-bank
+4156,Everyday main-bank
+4158,"Cash-only, no bills"
+4159,"Cash-only, no bills"
+4320,Overdraft-stressed
+4321,"Cash-only, no bills"
+4328,"Cash-only, no bills"
+4434,Everyday main-bank
+4437,"Cash-only, no bills"
+4438,"Cash-only, no bills"
+4439,"Newer, light users"
+4480,"Cash-only, no bills"
+4484,"Cash-only, no bills"
+4488,"Cash-only, no bills"
+4493,"Cash-only, no bills"
+4503,"Cash-only, no bills"
+4511,Everyday main-bank
+4514,"Cash-only, no bills"
+4519,"Newer, light users"
+4588,Overdraft-stressed
+4589,"Cash-only, no bills"
+4596,"Cash-only, no bills"
+4616,Power users (loans & many orders)
+4618,Overdraft-stressed
+4626,"Cash-only, no bills"
+4784,"Cash-only, no bills"
+4794,Power users (loans & many orders)
+4803,"Cash-only, no bills"
+4825,"Cash-only, no bills"
+4851,Power users (loans & many orders)
+4852,Power users (loans & many orders)
+4949,"Cash-only, no bills"
+4969,Power users (loans & many orders)
+4981,Power users (loans & many orders)
+4994,"Cash-only, no bills"
+4995,"Cash-only, no bills"
+5357,"Cash-only, no bills"
+5358,Power users (loans & many orders)
+5362,Power users (loans & many orders)
+5366,Overdraft-stressed
+5572,Everyday main-bank
+5574,Power users (loans & many orders)
+5591,Power users (loans & many orders)
+5742,"Cash-only, no bills"
+5758,Power users (loans & many orders)
+5767,Everyday main-bank
+5774,Power users (loans & many orders)
+5984,Overdraft-stressed
+5991,Power users (loans & many orders)
+6030,"Cash-only, no bills"
+6273,"Cash-only, no bills"
+6281,Overdraft-stressed
+6289,"Cash-only, no bills"
+7184,Power users (loans & many orders)
+7190,Power users (loans & many orders)
+7203,"Newer, light users"
+7487,Everyday main-bank
+7520,Overdraft-stressed
+7523,Everyday main-bank
+7542,Power users (loans & many orders)
+7637,Power users (loans & many orders)
+7674,Power users (loans & many orders)
+7713,Power users (loans & many orders)
+7721,"Cash-only, no bills"
+7733,"Cash-only, no bills"
+7745,Power users (loans & many orders)
+7753,"Cash-only, no bills"
+7828,Everyday main-bank
+7844,"Cash-only, no bills"
+7857,Power users (loans & many orders)
+8039,Power users (loans & many orders)
+8041,"Cash-only, no bills"
+8051,"Cash-only, no bills"
+8212,"Cash-only, no bills"
+8225,Overdraft-stressed
+8260,"Cash-only, no bills"
+8327,Power users (loans & many orders)
+8330,Power users (loans & many orders)
+9138,Power users (loans & many orders)
+9140,Everyday main-bank
+9153,Power users (loans & many orders)
+9156,"Newer, light users"
+9159,Power users (loans & many orders)
+9167,Power users (loans & many orders)
+9179,"Cash-only, no bills"
+9307,Power users (loans & many orders)
+9493,Power users (loans & many orders)
+9494,Power users (loans & many orders)
+9504,"Cash-only, no bills"
+9510,"Cash-only, no bills"
+9513,Power users (loans & many orders)
+9677,Power users (loans & many orders)
+9703,"Cash-only, no bills"
+9707,"Cash-only, no bills"
+9897,Power users (loans & many orders)
+9928,Power users (loans & many orders)
+10001,"Cash-only, no bills"
+10005,"Newer, light users"
+10018,Overdraft-stressed
+10220,Overdraft-stressed
+10227,"Cash-only, no bills"
+10233,Power users (loans & many orders)
+10243,"Cash-only, no bills"
+10361,"Cash-only, no bills"
+10364,Power users (loans & many orders)
+10365,Power users (loans & many orders)
+10404,Power users (loans & many orders)
+10915,Power users (loans & many orders)
+10940,Power users (loans & many orders)
+10942,Power users (loans & many orders)
+11141,"Cash-only, no bills"
+11186,Power users (loans & many orders)
+11231,Power users (loans & many orders)
+11244,Power users (loans & many orders)
+11265,Power users (loans & many orders)
+3449,"Cash-only, no bills"
+3450,"Cash-only, no bills"
+3451,Everyday main-bank
+3452,Pensioners
+3474,Power users (loans & many orders)
+3476,Everyday main-bank
+3477,"Newer, light users"
+3478,Everyday main-bank
+3493,"Newer, light users"
+3494,Pensioners
+3495,Everyday main-bank
+3496,"Cash-only, no bills"
+3497,Power users (loans & many orders)

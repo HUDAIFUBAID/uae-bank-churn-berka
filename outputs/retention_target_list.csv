@@ -1,0 +1,899 @@
+priority,account_id,segment,risk_decile,churn_prob,value_aed_year,value_at_risk_aed,expected_net_aed,recommended_action
+1,390,Everyday main-bank,1,0.24,1088.31,799.87,193.91,"Relationship check-in: loyalty reward, product review"
+2,521,Everyday main-bank,1,0.24,1063.26,781.46,189.3,"Relationship check-in: loyalty reward, product review"
+3,8899,Power users (loans & many orders),1,0.24,965.64,709.71,171.37,Relationship manager call: rate review on loan / deposits
+4,3646,Power users (loans & many orders),1,0.24,960.78,706.14,170.47,Relationship manager call: rate review on loan / deposits
+5,3437,Everyday main-bank,1,0.24,952.07,699.74,168.87,"Relationship check-in: loyalty reward, product review"
+6,167,"Cash-only, no bills",1,0.24,914.17,671.88,161.91,Main-bank offer: AED reward for moving salary or setting up a bill payment
+7,4131,Power users (loans & many orders),1,0.24,884.85,650.33,156.52,Relationship manager call: rate review on loan / deposits
+8,1456,"Cash-only, no bills",1,0.24,877.9,645.23,155.24,Main-bank offer: AED reward for moving salary or setting up a bill payment
+9,532,"Cash-only, no bills",1,0.24,866.4,636.77,153.13,Main-bank offer: AED reward for moving salary or setting up a bill payment
+10,11111,Power users (loans & many orders),1,0.24,860.26,632.26,152.0,Relationship manager call: rate review on loan / deposits
+11,4746,"Cash-only, no bills",1,0.24,848.58,623.68,149.86,Main-bank offer: AED reward for moving salary or setting up a bill payment
+12,377,"Cash-only, no bills",1,0.24,840.17,617.49,148.31,Main-bank offer: AED reward for moving salary or setting up a bill payment
+13,8856,"Cash-only, no bills",1,0.24,836.38,614.71,147.62,Main-bank offer: AED reward for moving salary or setting up a bill payment
+14,1124,Power users (loans & many orders),1,0.24,826.18,607.21,145.74,Relationship manager call: rate review on loan / deposits
+15,1965,Everyday main-bank,1,0.24,824.7,606.13,145.47,"Relationship check-in: loyalty reward, product review"
+16,3364,Power users (loans & many orders),1,0.24,819.77,602.51,144.56,Relationship manager call: rate review on loan / deposits
+17,3258,Power users (loans & many orders),1,0.24,813.46,597.87,143.4,Relationship manager call: rate review on loan / deposits
+18,2962,"Cash-only, no bills",1,0.24,809.28,594.79,142.64,Main-bank offer: AED reward for moving salary or setting up a bill payment
+19,2262,"Cash-only, no bills",1,0.24,807.69,593.62,142.34,Main-bank offer: AED reward for moving salary or setting up a bill payment
+20,3446,Everyday main-bank,1,0.24,806.07,592.43,142.05,"Relationship check-in: loyalty reward, product review"
+21,2811,Everyday main-bank,1,0.24,800.95,588.68,141.11,"Relationship check-in: loyalty reward, product review"
+22,1139,Power users (loans & many orders),1,0.24,800.44,588.3,141.01,Relationship manager call: rate review on loan / deposits
+23,635,Power users (loans & many orders),1,0.24,792.75,582.64,139.6,Relationship manager call: rate review on loan / deposits
+24,218,Overdraft-stressed,1,0.24,791.83,581.97,139.43,Financial-health offer: overdraft plan / restructuring before they leave
+25,5129,Everyday main-bank,1,0.24,789.74,580.43,139.05,"Relationship check-in: loyalty reward, product review"
+26,7753,"Cash-only, no bills",1,0.24,785.46,577.29,138.26,Main-bank offer: AED reward for moving salary or setting up a bill payment
+27,11317,Power users (loans & many orders),1,0.24,779.3,572.76,137.13,Relationship manager call: rate review on loan / deposits
+28,4014,"Cash-only, no bills",1,0.24,778.74,572.35,137.02,Main-bank offer: AED reward for moving salary or setting up a bill payment
+29,3714,Power users (loans & many orders),1,0.24,770.61,566.37,135.53,Relationship manager call: rate review on loan / deposits
+30,3051,Power users (loans & many orders),1,0.24,768.64,564.92,135.17,Relationship manager call: rate review on loan / deposits
+31,8073,Power users (loans & many orders),1,0.24,764.68,562.02,134.44,Relationship manager call: rate review on loan / deposits
+32,1004,"Cash-only, no bills",1,0.24,764.5,561.88,134.41,Main-bank offer: AED reward for moving salary or setting up a bill payment
+33,6910,"Cash-only, no bills",1,0.24,754.96,554.87,132.66,Main-bank offer: AED reward for moving salary or setting up a bill payment
+34,5868,"Cash-only, no bills",1,0.24,754.96,554.87,132.66,Main-bank offer: AED reward for moving salary or setting up a bill payment
+35,2930,Everyday main-bank,1,0.24,754.6,554.6,132.59,"Relationship check-in: loyalty reward, product review"
+36,3153,Power users (loans & many orders),1,0.24,751.71,552.48,132.06,Relationship manager call: rate review on loan / deposits
+37,4580,Power users (loans & many orders),1,0.24,750.39,551.51,131.82,Relationship manager call: rate review on loan / deposits
+38,10105,"Cash-only, no bills",1,0.24,749.94,551.18,131.73,Main-bank offer: AED reward for moving salary or setting up a bill payment
+39,2660,Everyday main-bank,1,0.24,749.44,550.82,131.64,"Relationship check-in: loyalty reward, product review"
+40,1897,Power users (loans & many orders),1,0.24,748.85,550.38,131.53,Relationship manager call: rate review on loan / deposits
+41,5632,"Cash-only, no bills",1,0.24,746.19,548.43,131.04,Main-bank offer: AED reward for moving salary or setting up a bill payment
+42,4003,Everyday main-bank,1,0.24,744.93,547.5,130.81,"Relationship check-in: loyalty reward, product review"
+43,5593,Power users (loans & many orders),1,0.24,743.78,546.65,130.6,Relationship manager call: rate review on loan / deposits
+44,3507,Everyday main-bank,1,0.24,741.82,545.22,130.24,"Relationship check-in: loyalty reward, product review"
+45,10906,"Cash-only, no bills",1,0.24,740.79,544.46,130.05,Main-bank offer: AED reward for moving salary or setting up a bill payment
+46,3112,Power users (loans & many orders),1,0.24,738.03,542.43,129.54,Relationship manager call: rate review on loan / deposits
+47,3200,"Cash-only, no bills",1,0.24,734.05,539.5,128.81,Main-bank offer: AED reward for moving salary or setting up a bill payment
+48,6083,Power users (loans & many orders),1,0.24,730.81,537.12,128.22,Relationship manager call: rate review on loan / deposits
+49,1169,Power users (loans & many orders),1,0.24,725.1,532.93,127.17,Relationship manager call: rate review on loan / deposits
+50,9707,"Cash-only, no bills",1,0.24,725.01,532.86,127.15,Main-bank offer: AED reward for moving salary or setting up a bill payment
+51,11021,"Cash-only, no bills",1,0.24,722.26,530.84,126.65,Main-bank offer: AED reward for moving salary or setting up a bill payment
+52,1828,Power users (loans & many orders),1,0.24,718.37,527.98,125.93,Relationship manager call: rate review on loan / deposits
+53,11053,Overdraft-stressed,1,0.24,716.11,526.32,125.52,Financial-health offer: overdraft plan / restructuring before they leave
+54,3786,Overdraft-stressed,1,0.24,711.15,522.67,124.61,Financial-health offer: overdraft plan / restructuring before they leave
+55,384,"Cash-only, no bills",1,0.24,706.32,519.12,123.72,Main-bank offer: AED reward for moving salary or setting up a bill payment
+56,7231,"Cash-only, no bills",1,0.24,706.31,519.11,123.72,Main-bank offer: AED reward for moving salary or setting up a bill payment
+57,7765,Power users (loans & many orders),1,0.24,704.58,517.84,123.4,Relationship manager call: rate review on loan / deposits
+58,1646,Everyday main-bank,1,0.24,700.9,515.13,122.72,"Relationship check-in: loyalty reward, product review"
+59,3089,"Cash-only, no bills",1,0.24,699.03,513.76,122.38,Main-bank offer: AED reward for moving salary or setting up a bill payment
+60,30,"Cash-only, no bills",1,0.24,694.17,510.19,121.49,Main-bank offer: AED reward for moving salary or setting up a bill payment
+61,2934,"Cash-only, no bills",1,0.24,693.23,509.5,121.31,Main-bank offer: AED reward for moving salary or setting up a bill payment
+62,4533,Everyday main-bank,1,0.24,685.98,504.17,119.98,"Relationship check-in: loyalty reward, product review"
+63,2464,Power users (loans & many orders),1,0.24,668.4,491.25,116.75,Relationship manager call: rate review on loan / deposits
+64,4969,Power users (loans & many orders),1,0.24,664.44,488.34,116.02,Relationship manager call: rate review on loan / deposits
+65,1694,"Cash-only, no bills",1,0.24,657.61,483.32,114.77,Main-bank offer: AED reward for moving salary or setting up a bill payment
+66,1330,Everyday main-bank,1,0.24,657.24,483.05,114.7,"Relationship check-in: loyalty reward, product review"
+67,2390,Power users (loans & many orders),1,0.24,657.04,482.9,114.66,Relationship manager call: rate review on loan / deposits
+68,6463,Everyday main-bank,1,0.24,655.38,481.68,114.36,"Relationship check-in: loyalty reward, product review"
+69,8153,Overdraft-stressed,1,0.24,653.04,479.96,113.93,Financial-health offer: overdraft plan / restructuring before they leave
+70,3597,Everyday main-bank,1,0.24,648.75,476.81,113.14,"Relationship check-in: loyalty reward, product review"
+71,3286,Everyday main-bank,1,0.24,647.93,476.21,112.99,"Relationship check-in: loyalty reward, product review"
+72,3311,Power users (loans & many orders),1,0.24,646.48,475.14,112.72,Relationship manager call: rate review on loan / deposits
+73,211,"Cash-only, no bills",1,0.24,644.8,473.91,112.41,Main-bank offer: AED reward for moving salary or setting up a bill payment
+74,347,Overdraft-stressed,1,0.24,643.83,473.2,112.24,Financial-health offer: overdraft plan / restructuring before they leave
+75,649,"Cash-only, no bills",1,0.24,641.96,471.82,111.89,Main-bank offer: AED reward for moving salary or setting up a bill payment
+76,10973,"Cash-only, no bills",1,0.24,640.7,470.89,111.66,Main-bank offer: AED reward for moving salary or setting up a bill payment
+77,5256,"Cash-only, no bills",1,0.24,639.5,470.01,111.44,Main-bank offer: AED reward for moving salary or setting up a bill payment
+78,3589,Everyday main-bank,1,0.24,635.87,467.34,110.77,"Relationship check-in: loyalty reward, product review"
+79,2322,Power users (loans & many orders),1,0.24,634.41,466.27,110.51,Relationship manager call: rate review on loan / deposits
+80,2857,Everyday main-bank,1,0.24,631.95,464.46,110.05,"Relationship check-in: loyalty reward, product review"
+81,3760,"Cash-only, no bills",1,0.24,629.15,462.4,109.54,Main-bank offer: AED reward for moving salary or setting up a bill payment
+82,1804,"Cash-only, no bills",1,0.24,622.77,457.71,108.37,Main-bank offer: AED reward for moving salary or setting up a bill payment
+83,1660,"Cash-only, no bills",1,0.24,618.94,454.9,107.66,Main-bank offer: AED reward for moving salary or setting up a bill payment
+84,4377,"Cash-only, no bills",1,0.24,616.82,453.34,107.27,Main-bank offer: AED reward for moving salary or setting up a bill payment
+85,4214,"Cash-only, no bills",1,0.24,616.42,453.05,107.2,Main-bank offer: AED reward for moving salary or setting up a bill payment
+86,3526,Everyday main-bank,2,0.13,1153.37,446.96,107.13,"Relationship check-in: loyalty reward, product review"
+87,9333,Overdraft-stressed,1,0.24,614.78,451.85,106.9,Financial-health offer: overdraft plan / restructuring before they leave
+88,3876,Everyday main-bank,1,0.24,608.31,447.09,105.71,"Relationship check-in: loyalty reward, product review"
+89,243,Everyday main-bank,1,0.24,606.69,445.9,105.41,"Relationship check-in: loyalty reward, product review"
+90,2350,Power users (loans & many orders),1,0.24,604.74,444.46,105.05,Relationship manager call: rate review on loan / deposits
+91,9646,"Cash-only, no bills",1,0.24,603.41,443.48,104.81,Main-bank offer: AED reward for moving salary or setting up a bill payment
+92,290,Power users (loans & many orders),1,0.24,602.03,442.48,104.56,Relationship manager call: rate review on loan / deposits
+93,9041,"Cash-only, no bills",1,0.24,598.23,439.68,103.86,Main-bank offer: AED reward for moving salary or setting up a bill payment
+94,1344,"Cash-only, no bills",1,0.24,597.82,439.38,103.78,Main-bank offer: AED reward for moving salary or setting up a bill payment
+95,3921,"Cash-only, no bills",1,0.24,596.7,438.55,103.58,Main-bank offer: AED reward for moving salary or setting up a bill payment
+96,3460,"Cash-only, no bills",1,0.24,596.48,438.4,103.54,Main-bank offer: AED reward for moving salary or setting up a bill payment
+97,8957,"Cash-only, no bills",1,0.24,594.43,436.89,103.16,Main-bank offer: AED reward for moving salary or setting up a bill payment
+98,10812,"Cash-only, no bills",1,0.24,591.44,434.69,102.61,Main-bank offer: AED reward for moving salary or setting up a bill payment
+99,10266,"Cash-only, no bills",1,0.24,590.75,434.18,102.48,Main-bank offer: AED reward for moving salary or setting up a bill payment
+100,2051,Overdraft-stressed,1,0.24,581.31,427.24,100.75,Financial-health offer: overdraft plan / restructuring before they leave
+101,2993,"Cash-only, no bills",1,0.24,580.31,426.51,100.57,Main-bank offer: AED reward for moving salary or setting up a bill payment
+102,3689,"Cash-only, no bills",1,0.24,578.46,425.15,100.22,Main-bank offer: AED reward for moving salary or setting up a bill payment
+103,11138,"Cash-only, no bills",2,0.13,1080.1,418.57,100.03,Main-bank offer: AED reward for moving salary or setting up a bill payment
+104,1695,Everyday main-bank,2,0.13,1078.55,417.97,99.88,"Relationship check-in: loyalty reward, product review"
+105,2633,"Cash-only, no bills",2,0.13,1077.74,417.65,99.8,Main-bank offer: AED reward for moving salary or setting up a bill payment
+106,144,Overdraft-stressed,1,0.24,574.77,422.43,99.55,Financial-health offer: overdraft plan / restructuring before they leave
+107,3265,Everyday main-bank,1,0.24,572.11,420.48,99.06,"Relationship check-in: loyalty reward, product review"
+108,6034,"Cash-only, no bills",1,0.24,571.43,419.98,98.93,Main-bank offer: AED reward for moving salary or setting up a bill payment
+109,595,Everyday main-bank,1,0.24,568.91,418.13,98.47,"Relationship check-in: loyalty reward, product review"
+110,9225,"Cash-only, no bills",1,0.24,561.86,412.95,97.18,Main-bank offer: AED reward for moving salary or setting up a bill payment
+111,1511,"Cash-only, no bills",1,0.24,557.18,409.51,96.31,Main-bank offer: AED reward for moving salary or setting up a bill payment
+112,6461,"Cash-only, no bills",1,0.24,555.93,408.59,96.09,Main-bank offer: AED reward for moving salary or setting up a bill payment
+113,5065,"Cash-only, no bills",1,0.24,553.62,406.89,95.66,Main-bank offer: AED reward for moving salary or setting up a bill payment
+114,1598,Everyday main-bank,1,0.24,551.19,405.1,95.21,"Relationship check-in: loyalty reward, product review"
+115,2418,"Cash-only, no bills",1,0.24,549.05,403.54,94.82,Main-bank offer: AED reward for moving salary or setting up a bill payment
+116,10607,Everyday main-bank,1,0.24,548.9,403.43,94.79,"Relationship check-in: loyalty reward, product review"
+117,1221,Overdraft-stressed,1,0.24,545.35,400.82,94.14,Financial-health offer: overdraft plan / restructuring before they leave
+118,10738,Power users (loans & many orders),2,0.13,1014.76,393.25,93.7,Relationship manager call: rate review on loan / deposits
+119,2321,"Cash-only, no bills",1,0.24,539.8,396.74,93.12,Main-bank offer: AED reward for moving salary or setting up a bill payment
+120,1480,"Cash-only, no bills",1,0.24,539.78,396.72,93.12,Main-bank offer: AED reward for moving salary or setting up a bill payment
+121,3516,"Cash-only, no bills",1,0.24,539.6,396.59,93.09,Main-bank offer: AED reward for moving salary or setting up a bill payment
+122,2216,Everyday main-bank,1,0.24,534.09,392.53,92.07,"Relationship check-in: loyalty reward, product review"
+123,2646,Everyday main-bank,1,0.24,532.56,391.41,91.79,"Relationship check-in: loyalty reward, product review"
+124,5870,"Cash-only, no bills",1,0.24,529.5,389.16,91.23,Main-bank offer: AED reward for moving salary or setting up a bill payment
+125,1067,Everyday main-bank,2,0.13,987.44,382.66,91.05,"Relationship check-in: loyalty reward, product review"
+126,8558,"Cash-only, no bills",1,0.24,527.81,387.92,90.92,Main-bank offer: AED reward for moving salary or setting up a bill payment
+127,2295,"Cash-only, no bills",1,0.24,526.55,386.99,90.69,Main-bank offer: AED reward for moving salary or setting up a bill payment
+128,5428,"Cash-only, no bills",1,0.24,525.74,386.4,90.54,Main-bank offer: AED reward for moving salary or setting up a bill payment
+129,1010,Everyday main-bank,1,0.24,517.88,380.62,89.09,"Relationship check-in: loyalty reward, product review"
+130,3869,Everyday main-bank,2,0.13,964.96,373.95,88.87,"Relationship check-in: loyalty reward, product review"
+131,7594,Power users (loans & many orders),1,0.24,515.6,378.95,88.67,Relationship manager call: rate review on loan / deposits
+132,1651,"Cash-only, no bills",1,0.24,513.74,377.58,88.33,Main-bank offer: AED reward for moving salary or setting up a bill payment
+133,803,"Cash-only, no bills",1,0.24,510.57,375.25,87.75,Main-bank offer: AED reward for moving salary or setting up a bill payment
+134,1701,Everyday main-bank,1,0.24,509.14,374.2,87.49,"Relationship check-in: loyalty reward, product review"
+135,3705,"Cash-only, no bills",1,0.24,508.65,373.84,87.4,Main-bank offer: AED reward for moving salary or setting up a bill payment
+136,4484,"Cash-only, no bills",2,0.13,947.25,367.08,87.16,Main-bank offer: AED reward for moving salary or setting up a bill payment
+137,2092,Everyday main-bank,1,0.24,507.33,372.87,87.15,"Relationship check-in: loyalty reward, product review"
+138,10558,Everyday main-bank,1,0.24,505.49,371.52,86.82,"Relationship check-in: loyalty reward, product review"
+139,4626,"Cash-only, no bills",1,0.24,505.39,371.45,86.8,Main-bank offer: AED reward for moving salary or setting up a bill payment
+140,5477,Power users (loans & many orders),2,0.13,942.87,365.39,86.73,Relationship manager call: rate review on loan / deposits
+141,6289,"Cash-only, no bills",1,0.24,501.95,368.92,86.17,Main-bank offer: AED reward for moving salary or setting up a bill payment
+142,10243,"Cash-only, no bills",2,0.13,934.21,362.03,85.89,Main-bank offer: AED reward for moving salary or setting up a bill payment
+143,3403,"Cash-only, no bills",1,0.24,499.39,367.04,85.7,Main-bank offer: AED reward for moving salary or setting up a bill payment
+144,8896,"Cash-only, no bills",1,0.24,496.99,365.27,85.26,Main-bank offer: AED reward for moving salary or setting up a bill payment
+145,9265,Power users (loans & many orders),2,0.13,923.49,357.88,84.85,Relationship manager call: rate review on loan / deposits
+146,10065,"Cash-only, no bills",2,0.13,922.96,357.67,84.8,Main-bank offer: AED reward for moving salary or setting up a bill payment
+147,10036,Overdraft-stressed,1,0.24,493.83,362.95,84.68,Financial-health offer: overdraft plan / restructuring before they leave
+148,7745,Power users (loans & many orders),1,0.24,493.75,362.89,84.66,Relationship manager call: rate review on loan / deposits
+149,5011,Overdraft-stressed,1,0.24,493.52,362.72,84.62,Financial-health offer: overdraft plan / restructuring before they leave
+150,6321,Everyday main-bank,1,0.24,491.56,361.28,84.26,"Relationship check-in: loyalty reward, product review"
+151,4320,Overdraft-stressed,1,0.24,489.81,360.0,83.94,Financial-health offer: overdraft plan / restructuring before they leave
+152,6678,"Cash-only, no bills",2,0.13,912.79,353.73,83.82,Main-bank offer: AED reward for moving salary or setting up a bill payment
+153,4537,"Cash-only, no bills",1,0.24,489.17,359.52,83.82,Main-bank offer: AED reward for moving salary or setting up a bill payment
+154,3496,"Cash-only, no bills",1,0.24,488.27,358.86,83.65,Main-bank offer: AED reward for moving salary or setting up a bill payment
+155,2922,"Cash-only, no bills",1,0.24,487.29,358.14,83.47,Main-bank offer: AED reward for moving salary or setting up a bill payment
+156,2938,Power users (loans & many orders),2,0.13,906.27,351.21,83.19,Relationship manager call: rate review on loan / deposits
+157,3789,Everyday main-bank,1,0.24,484.4,356.01,82.94,"Relationship check-in: loyalty reward, product review"
+158,7824,Power users (loans & many orders),1,0.24,481.58,353.95,82.42,Relationship manager call: rate review on loan / deposits
+159,9750,"Cash-only, no bills",1,0.24,481.17,353.65,82.35,Main-bank offer: AED reward for moving salary or setting up a bill payment
+160,3127,Everyday main-bank,1,0.24,478.31,351.54,81.82,"Relationship check-in: loyalty reward, product review"
+161,3106,"Cash-only, no bills",1,0.24,477.56,350.99,81.68,Main-bank offer: AED reward for moving salary or setting up a bill payment
+162,1039,"Cash-only, no bills",2,0.13,890.73,345.18,81.68,Main-bank offer: AED reward for moving salary or setting up a bill payment
+163,510,Everyday main-bank,1,0.24,476.7,350.36,81.53,"Relationship check-in: loyalty reward, product review"
+164,2720,Power users (loans & many orders),2,0.13,885.18,343.03,81.14,Relationship manager call: rate review on loan / deposits
+165,10520,"Cash-only, no bills",1,0.24,472.74,347.45,80.8,Main-bank offer: AED reward for moving salary or setting up a bill payment
+166,1029,Power users (loans & many orders),2,0.13,879.44,340.81,80.59,Relationship manager call: rate review on loan / deposits
+167,1254,"Cash-only, no bills",1,0.24,467.15,343.34,79.77,Main-bank offer: AED reward for moving salary or setting up a bill payment
+168,624,"Cash-only, no bills",2,0.13,864.57,335.04,79.15,Main-bank offer: AED reward for moving salary or setting up a bill payment
+169,1022,"Cash-only, no bills",2,0.13,863.98,334.82,79.09,Main-bank offer: AED reward for moving salary or setting up a bill payment
+170,4768,Overdraft-stressed,1,0.24,462.73,340.09,78.96,Financial-health offer: overdraft plan / restructuring before they leave
+171,9203,"Cash-only, no bills",2,0.13,855.95,331.71,78.31,Main-bank offer: AED reward for moving salary or setting up a bill payment
+172,3337,Everyday main-bank,2,0.13,853.84,330.89,78.11,"Relationship check-in: loyalty reward, product review"
+173,1993,"Cash-only, no bills",1,0.24,455.91,335.08,77.71,Main-bank offer: AED reward for moving salary or setting up a bill payment
+174,1538,Everyday main-bank,2,0.13,843.31,326.81,77.09,"Relationship check-in: loyalty reward, product review"
+175,1196,Everyday main-bank,2,0.13,842.12,326.34,76.97,"Relationship check-in: loyalty reward, product review"
+176,5837,"Cash-only, no bills",1,0.24,449.86,330.63,76.6,Main-bank offer: AED reward for moving salary or setting up a bill payment
+177,8212,"Cash-only, no bills",2,0.13,833.57,323.03,76.14,Main-bank offer: AED reward for moving salary or setting up a bill payment
+178,2130,"Cash-only, no bills",1,0.24,446.94,328.48,76.06,Main-bank offer: AED reward for moving salary or setting up a bill payment
+179,277,"Cash-only, no bills",2,0.13,831.67,322.3,75.96,Main-bank offer: AED reward for moving salary or setting up a bill payment
+180,4088,Power users (loans & many orders),1,0.24,445.9,327.72,75.87,Relationship manager call: rate review on loan / deposits
+181,9337,"Cash-only, no bills",2,0.13,830.71,321.92,75.87,Main-bank offer: AED reward for moving salary or setting up a bill payment
+182,1813,Power users (loans & many orders),2,0.13,829.58,321.49,75.76,Relationship manager call: rate review on loan / deposits
+183,2959,Overdraft-stressed,1,0.24,444.31,326.55,75.58,Financial-health offer: overdraft plan / restructuring before they leave
+184,11079,"Cash-only, no bills",2,0.13,824.68,319.59,75.28,Main-bank offer: AED reward for moving salary or setting up a bill payment
+185,3994,"Cash-only, no bills",2,0.13,824.61,319.56,75.28,Main-bank offer: AED reward for moving salary or setting up a bill payment
+186,816,Power users (loans & many orders),2,0.13,820.84,318.1,74.91,Relationship manager call: rate review on loan / deposits
+187,1715,"Cash-only, no bills",1,0.24,439.7,323.16,74.73,Main-bank offer: AED reward for moving salary or setting up a bill payment
+188,4358,"Cash-only, no bills",2,0.13,814.59,315.68,74.3,Main-bank offer: AED reward for moving salary or setting up a bill payment
+189,1404,Power users (loans & many orders),2,0.13,813.42,315.22,74.19,Relationship manager call: rate review on loan / deposits
+190,2988,"Cash-only, no bills",1,0.24,435.24,319.89,73.91,Main-bank offer: AED reward for moving salary or setting up a bill payment
+191,7123,Power users (loans & many orders),2,0.13,807.11,312.78,73.58,Relationship manager call: rate review on loan / deposits
+192,2781,"Cash-only, no bills",1,0.24,431.57,317.19,73.23,Main-bank offer: AED reward for moving salary or setting up a bill payment
+193,2972,"Cash-only, no bills",2,0.13,802.89,311.14,73.17,Main-bank offer: AED reward for moving salary or setting up a bill payment
+194,9814,"Cash-only, no bills",2,0.13,802.82,311.11,73.16,Main-bank offer: AED reward for moving salary or setting up a bill payment
+195,3733,Everyday main-bank,2,0.13,802.62,311.04,73.14,"Relationship check-in: loyalty reward, product review"
+196,1754,"Cash-only, no bills",2,0.13,801.05,310.43,72.99,Main-bank offer: AED reward for moving salary or setting up a bill payment
+197,3735,Everyday main-bank,1,0.24,429.53,315.69,72.86,"Relationship check-in: loyalty reward, product review"
+198,2144,Overdraft-stressed,1,0.24,428.79,315.14,72.72,Financial-health offer: overdraft plan / restructuring before they leave
+199,730,"Cash-only, no bills",2,0.13,795.13,308.14,72.42,Main-bank offer: AED reward for moving salary or setting up a bill payment
+200,3771,"Cash-only, no bills",2,0.13,794.67,307.96,72.37,Main-bank offer: AED reward for moving salary or setting up a bill payment
+201,2338,"Newer, light users",1,0.24,424.73,312.16,71.98,"Onboarding journey: app activation, first standing order, welcome reward"
+202,741,"Cash-only, no bills",1,0.24,424.68,312.12,71.97,Main-bank offer: AED reward for moving salary or setting up a bill payment
+203,733,"Cash-only, no bills",2,0.13,787.34,305.12,71.66,Main-bank offer: AED reward for moving salary or setting up a bill payment
+204,8931,Power users (loans & many orders),2,0.13,786.1,304.64,71.54,Relationship manager call: rate review on loan / deposits
+205,1745,Overdraft-stressed,2,0.13,784.56,304.04,71.39,Financial-health offer: overdraft plan / restructuring before they leave
+206,2710,"Cash-only, no bills",2,0.13,781.78,302.96,71.13,Main-bank offer: AED reward for moving salary or setting up a bill payment
+207,4350,"Cash-only, no bills",2,0.13,779.57,302.11,70.91,Main-bank offer: AED reward for moving salary or setting up a bill payment
+208,9833,Power users (loans & many orders),2,0.13,777.22,301.19,70.68,Relationship manager call: rate review on loan / deposits
+209,5661,Overdraft-stressed,1,0.24,417.68,306.98,70.68,Financial-health offer: overdraft plan / restructuring before they leave
+210,1805,Everyday main-bank,2,0.13,773.59,299.79,70.33,"Relationship check-in: loyalty reward, product review"
+211,9307,Power users (loans & many orders),2,0.13,771.5,298.98,70.13,Relationship manager call: rate review on loan / deposits
+212,4743,"Cash-only, no bills",2,0.13,769.84,298.33,69.97,Main-bank offer: AED reward for moving salary or setting up a bill payment
+213,1464,"Cash-only, no bills",2,0.13,768.93,297.98,69.88,Main-bank offer: AED reward for moving salary or setting up a bill payment
+214,4405,Overdraft-stressed,1,0.24,413.28,303.75,69.87,Financial-health offer: overdraft plan / restructuring before they leave
+215,2749,Everyday main-bank,2,0.13,768.7,297.89,69.86,"Relationship check-in: loyalty reward, product review"
+216,1994,Power users (loans & many orders),1,0.24,412.61,303.25,69.75,Relationship manager call: rate review on loan / deposits
+217,1605,Everyday main-bank,2,0.13,766.24,296.94,69.62,"Relationship check-in: loyalty reward, product review"
+218,9472,Power users (loans & many orders),1,0.24,411.73,302.61,69.59,Relationship manager call: rate review on loan / deposits
+219,10789,Power users (loans & many orders),2,0.13,764.37,296.21,69.44,Relationship manager call: rate review on loan / deposits
+220,7136,Power users (loans & many orders),2,0.13,761.12,294.95,69.12,Relationship manager call: rate review on loan / deposits
+221,1939,Everyday main-bank,2,0.13,758.96,294.12,68.92,"Relationship check-in: loyalty reward, product review"
+222,2537,Everyday main-bank,2,0.13,758.02,293.75,68.82,"Relationship check-in: loyalty reward, product review"
+223,2219,"Cash-only, no bills",2,0.13,757.51,293.56,68.77,Main-bank offer: AED reward for moving salary or setting up a bill payment
+224,4416,"Cash-only, no bills",1,0.24,407.21,299.29,68.76,Main-bank offer: AED reward for moving salary or setting up a bill payment
+225,186,Everyday main-bank,2,0.13,756.12,293.02,68.64,"Relationship check-in: loyalty reward, product review"
+226,18,"Cash-only, no bills",2,0.13,755.93,292.94,68.62,Main-bank offer: AED reward for moving salary or setting up a bill payment
+227,82,"Cash-only, no bills",2,0.13,755.66,292.84,68.6,Main-bank offer: AED reward for moving salary or setting up a bill payment
+228,2762,Power users (loans & many orders),2,0.13,753.51,292.01,68.39,Relationship manager call: rate review on loan / deposits
+229,472,"Cash-only, no bills",2,0.13,752.58,291.65,68.3,Main-bank offer: AED reward for moving salary or setting up a bill payment
+230,9006,Power users (loans & many orders),2,0.13,747.04,289.5,67.76,Relationship manager call: rate review on loan / deposits
+231,7733,"Cash-only, no bills",2,0.13,745.91,289.06,67.65,Main-bank offer: AED reward for moving salary or setting up a bill payment
+232,969,"Cash-only, no bills",1,0.24,399.59,293.68,67.36,Main-bank offer: AED reward for moving salary or setting up a bill payment
+233,7674,Power users (loans & many orders),2,0.13,736.99,285.6,66.79,Relationship manager call: rate review on loan / deposits
+234,685,"Cash-only, no bills",2,0.13,735.96,285.2,66.69,Main-bank offer: AED reward for moving salary or setting up a bill payment
+235,1156,"Newer, light users",1,0.24,394.88,290.22,66.49,"Onboarding journey: app activation, first standing order, welcome reward"
+236,2122,Everyday main-bank,2,0.13,732.23,283.76,66.32,"Relationship check-in: loyalty reward, product review"
+237,6985,Power users (loans & many orders),2,0.13,731.82,283.6,66.29,Relationship manager call: rate review on loan / deposits
+238,9549,"Cash-only, no bills",2,0.13,724.4,280.73,65.57,Main-bank offer: AED reward for moving salary or setting up a bill payment
+239,6592,Power users (loans & many orders),2,0.13,722.84,280.12,65.42,Relationship manager call: rate review on loan / deposits
+240,2894,"Cash-only, no bills",2,0.13,722.65,280.05,65.4,Main-bank offer: AED reward for moving salary or setting up a bill payment
+241,4336,Everyday main-bank,2,0.13,721.39,279.56,65.27,"Relationship check-in: loyalty reward, product review"
+242,378,Power users (loans & many orders),2,0.13,720.98,279.4,65.24,Relationship manager call: rate review on loan / deposits
+243,3510,"Cash-only, no bills",2,0.13,719.82,278.95,65.12,Main-bank offer: AED reward for moving salary or setting up a bill payment
+244,4337,"Cash-only, no bills",2,0.13,719.29,278.74,65.07,Main-bank offer: AED reward for moving salary or setting up a bill payment
+245,11325,Everyday main-bank,1,0.24,384.18,282.36,64.53,"Relationship check-in: loyalty reward, product review"
+246,4994,"Cash-only, no bills",2,0.13,712.99,276.3,64.46,Main-bank offer: AED reward for moving salary or setting up a bill payment
+247,2571,"Cash-only, no bills",2,0.13,712.96,276.29,64.46,Main-bank offer: AED reward for moving salary or setting up a bill payment
+248,539,"Cash-only, no bills",2,0.13,711.22,275.62,64.29,Main-bank offer: AED reward for moving salary or setting up a bill payment
+249,176,Power users (loans & many orders),2,0.13,710.85,275.48,64.25,Relationship manager call: rate review on loan / deposits
+250,2175,"Cash-only, no bills",2,0.13,710.66,275.4,64.24,Main-bank offer: AED reward for moving salary or setting up a bill payment
+251,1545,Everyday main-bank,2,0.13,705.22,273.29,63.71,"Relationship check-in: loyalty reward, product review"
+252,3386,"Cash-only, no bills",1,0.24,379.56,278.96,63.68,Main-bank offer: AED reward for moving salary or setting up a bill payment
+253,1040,Everyday main-bank,2,0.13,703.49,272.62,63.54,"Relationship check-in: loyalty reward, product review"
+254,1632,"Cash-only, no bills",2,0.13,702.35,272.18,63.43,Main-bank offer: AED reward for moving salary or setting up a bill payment
+255,2013,"Cash-only, no bills",1,0.24,377.79,277.66,63.35,Main-bank offer: AED reward for moving salary or setting up a bill payment
+256,10645,Everyday main-bank,2,0.13,701.08,271.69,63.31,"Relationship check-in: loyalty reward, product review"
+257,498,"Cash-only, no bills",2,0.13,695.18,269.4,62.74,Main-bank offer: AED reward for moving salary or setting up a bill payment
+258,3407,Overdraft-stressed,1,0.24,372.41,273.71,62.36,Financial-health offer: overdraft plan / restructuring before they leave
+259,11244,Power users (loans & many orders),2,0.13,691.31,267.9,62.36,Relationship manager call: rate review on loan / deposits
+260,4456,"Cash-only, no bills",2,0.13,690.95,267.76,62.33,Main-bank offer: AED reward for moving salary or setting up a bill payment
+261,3020,"Cash-only, no bills",1,0.24,371.73,273.21,62.24,Main-bank offer: AED reward for moving salary or setting up a bill payment
+262,10710,Overdraft-stressed,1,0.24,370.8,272.53,62.07,Financial-health offer: overdraft plan / restructuring before they leave
+263,1077,"Cash-only, no bills",1,0.24,370.74,272.48,62.06,Main-bank offer: AED reward for moving salary or setting up a bill payment
+264,7445,"Cash-only, no bills",1,0.24,370.72,272.47,62.06,Main-bank offer: AED reward for moving salary or setting up a bill payment
+265,1641,Power users (loans & many orders),2,0.13,687.28,266.34,61.97,Relationship manager call: rate review on loan / deposits
+266,1286,Everyday main-bank,2,0.13,686.73,266.13,61.92,"Relationship check-in: loyalty reward, product review"
+267,8759,"Cash-only, no bills",1,0.24,368.25,270.65,61.6,Main-bank offer: AED reward for moving salary or setting up a bill payment
+268,8566,Power users (loans & many orders),2,0.13,683.02,264.69,61.56,Relationship manager call: rate review on loan / deposits
+269,10963,"Cash-only, no bills",2,0.13,682.72,264.57,61.53,Main-bank offer: AED reward for moving salary or setting up a bill payment
+270,1374,"Cash-only, no bills",2,0.13,681.74,264.19,61.43,Main-bank offer: AED reward for moving salary or setting up a bill payment
+271,6609,Power users (loans & many orders),1,0.24,367.04,269.76,61.38,Relationship manager call: rate review on loan / deposits
+272,4423,Power users (loans & many orders),2,0.13,679.26,263.23,61.19,Relationship manager call: rate review on loan / deposits
+273,11069,"Cash-only, no bills",2,0.13,676.48,262.16,60.92,Main-bank offer: AED reward for moving salary or setting up a bill payment
+274,9353,Power users (loans & many orders),2,0.13,676.03,261.98,60.88,Relationship manager call: rate review on loan / deposits
+275,128,"Cash-only, no bills",1,0.24,364.18,267.66,60.85,Main-bank offer: AED reward for moving salary or setting up a bill payment
+276,3307,"Cash-only, no bills",1,0.24,363.84,267.41,60.79,Main-bank offer: AED reward for moving salary or setting up a bill payment
+277,3883,"Cash-only, no bills",1,0.24,363.18,266.93,60.67,Main-bank offer: AED reward for moving salary or setting up a bill payment
+278,6649,"Cash-only, no bills",2,0.13,668.91,259.22,60.19,Main-bank offer: AED reward for moving salary or setting up a bill payment
+279,1106,Overdraft-stressed,1,0.24,359.33,264.1,59.96,Financial-health offer: overdraft plan / restructuring before they leave
+280,5366,Overdraft-stressed,2,0.13,666.15,258.15,59.92,Financial-health offer: overdraft plan / restructuring before they leave
+281,3862,Power users (loans & many orders),2,0.13,665.24,257.8,59.83,Relationship manager call: rate review on loan / deposits
+282,6897,"Cash-only, no bills",2,0.13,664.91,257.67,59.8,Main-bank offer: AED reward for moving salary or setting up a bill payment
+283,8041,"Cash-only, no bills",2,0.13,664.46,257.5,59.76,Main-bank offer: AED reward for moving salary or setting up a bill payment
+284,6158,Overdraft-stressed,1,0.24,356.48,262.0,59.44,Financial-health offer: overdraft plan / restructuring before they leave
+285,3664,"Cash-only, no bills",2,0.13,660.59,256.0,59.38,Main-bank offer: AED reward for moving salary or setting up a bill payment
+286,10670,"Cash-only, no bills",2,0.13,656.84,254.54,59.02,Main-bank offer: AED reward for moving salary or setting up a bill payment
+287,8523,"Cash-only, no bills",2,0.13,653.62,253.3,58.71,Main-bank offer: AED reward for moving salary or setting up a bill payment
+288,689,Power users (loans & many orders),2,0.13,652.5,252.86,58.6,Relationship manager call: rate review on loan / deposits
+289,1935,"Cash-only, no bills",2,0.13,651.63,252.52,58.52,Main-bank offer: AED reward for moving salary or setting up a bill payment
+290,2480,"Cash-only, no bills",2,0.13,650.07,251.92,58.37,Main-bank offer: AED reward for moving salary or setting up a bill payment
+291,1360,"Cash-only, no bills",1,0.24,350.23,257.41,58.29,Main-bank offer: AED reward for moving salary or setting up a bill payment
+292,5648,Overdraft-stressed,2,0.13,648.47,251.3,58.21,Financial-health offer: overdraft plan / restructuring before they leave
+293,3675,Everyday main-bank,2,0.13,647.69,251.0,58.14,"Relationship check-in: loyalty reward, product review"
+294,3010,"Cash-only, no bills",1,0.24,348.98,256.49,58.06,Main-bank offer: AED reward for moving salary or setting up a bill payment
+295,3113,Power users (loans & many orders),2,0.13,646.45,250.52,58.01,Relationship manager call: rate review on loan / deposits
+296,2245,"Cash-only, no bills",2,0.13,642.1,248.83,57.59,Main-bank offer: AED reward for moving salary or setting up a bill payment
+297,11333,"Cash-only, no bills",2,0.13,641.99,248.79,57.58,Main-bank offer: AED reward for moving salary or setting up a bill payment
+298,2859,"Cash-only, no bills",2,0.13,641.74,248.69,57.56,Main-bank offer: AED reward for moving salary or setting up a bill payment
+299,5267,"Cash-only, no bills",2,0.13,640.58,248.24,57.45,Main-bank offer: AED reward for moving salary or setting up a bill payment
+300,10478,"Cash-only, no bills",2,0.13,639.53,247.83,57.34,Main-bank offer: AED reward for moving salary or setting up a bill payment
+301,2190,Power users (loans & many orders),2,0.13,638.67,247.5,57.26,Relationship manager call: rate review on loan / deposits
+302,1757,"Cash-only, no bills",2,0.13,637.32,246.98,57.13,Main-bank offer: AED reward for moving salary or setting up a bill payment
+303,586,"Cash-only, no bills",1,0.24,343.55,252.5,57.06,Main-bank offer: AED reward for moving salary or setting up a bill payment
+304,2966,Everyday main-bank,2,0.13,634.26,245.79,56.83,"Relationship check-in: loyalty reward, product review"
+305,9627,"Cash-only, no bills",2,0.13,633.77,245.6,56.79,Main-bank offer: AED reward for moving salary or setting up a bill payment
+306,773,Everyday main-bank,1,0.24,341.88,251.27,56.76,"Relationship check-in: loyalty reward, product review"
+307,3724,"Newer, light users",1,0.24,341.21,250.77,56.63,"Onboarding journey: app activation, first standing order, welcome reward"
+308,566,"Cash-only, no bills",2,0.13,630.89,244.49,56.51,Main-bank offer: AED reward for moving salary or setting up a bill payment
+309,4437,"Cash-only, no bills",1,0.24,340.13,249.98,56.43,Main-bank offer: AED reward for moving salary or setting up a bill payment
+310,5505,Overdraft-stressed,2,0.13,629.79,244.06,56.4,Financial-health offer: overdraft plan / restructuring before they leave
+311,3014,"Cash-only, no bills",2,0.13,628.48,243.55,56.27,Main-bank offer: AED reward for moving salary or setting up a bill payment
+312,4159,"Cash-only, no bills",1,0.24,338.53,248.81,56.14,Main-bank offer: AED reward for moving salary or setting up a bill payment
+313,452,Everyday main-bank,2,0.13,627.09,243.01,56.14,"Relationship check-in: loyalty reward, product review"
+314,2187,"Cash-only, no bills",2,0.13,625.48,242.39,55.98,Main-bank offer: AED reward for moving salary or setting up a bill payment
+315,3269,"Cash-only, no bills",2,0.13,624.52,242.02,55.89,Main-bank offer: AED reward for moving salary or setting up a bill payment
+316,3314,"Newer, light users",1,0.24,336.85,247.58,55.83,"Onboarding journey: app activation, first standing order, welcome reward"
+317,3450,"Cash-only, no bills",2,0.13,623.03,241.44,55.75,Main-bank offer: AED reward for moving salary or setting up a bill payment
+318,4103,"Cash-only, no bills",1,0.24,333.89,245.4,55.29,Main-bank offer: AED reward for moving salary or setting up a bill payment
+319,5817,Overdraft-stressed,2,0.13,617.48,239.29,55.21,Financial-health offer: overdraft plan / restructuring before they leave
+320,4119,"Cash-only, no bills",1,0.24,332.75,244.56,55.08,Main-bank offer: AED reward for moving salary or setting up a bill payment
+321,5735,"Cash-only, no bills",2,0.13,615.7,238.6,55.04,Main-bank offer: AED reward for moving salary or setting up a bill payment
+322,3449,"Cash-only, no bills",1,0.24,332.44,244.33,55.02,Main-bank offer: AED reward for moving salary or setting up a bill payment
+323,5726,Overdraft-stressed,1,0.24,332.31,244.24,55.0,Financial-health offer: overdraft plan / restructuring before they leave
+324,10079,"Cash-only, no bills",2,0.13,614.79,238.25,54.95,Main-bank offer: AED reward for moving salary or setting up a bill payment
+325,2355,"Cash-only, no bills",2,0.13,612.79,237.47,54.75,Main-bank offer: AED reward for moving salary or setting up a bill payment
+326,2933,Power users (loans & many orders),2,0.13,611.8,237.09,54.66,Relationship manager call: rate review on loan / deposits
+327,11141,"Cash-only, no bills",2,0.13,610.65,236.64,54.55,Main-bank offer: AED reward for moving salary or setting up a bill payment
+328,9192,Overdraft-stressed,1,0.24,328.89,241.72,54.37,Financial-health offer: overdraft plan / restructuring before they leave
+329,132,"Cash-only, no bills",2,0.13,608.54,235.83,54.34,Main-bank offer: AED reward for moving salary or setting up a bill payment
+330,3967,"Cash-only, no bills",2,0.13,607.84,235.55,54.27,Main-bank offer: AED reward for moving salary or setting up a bill payment
+331,10131,"Cash-only, no bills",2,0.13,606.31,234.96,54.13,Main-bank offer: AED reward for moving salary or setting up a bill payment
+332,7997,"Cash-only, no bills",2,0.13,605.04,234.47,54.0,Main-bank offer: AED reward for moving salary or setting up a bill payment
+333,3755,Everyday main-bank,2,0.13,604.97,234.44,54.0,"Relationship check-in: loyalty reward, product review"
+334,6473,"Cash-only, no bills",2,0.13,603.68,233.94,53.87,Main-bank offer: AED reward for moving salary or setting up a bill payment
+335,4237,"Cash-only, no bills",2,0.13,603.18,233.75,53.82,Main-bank offer: AED reward for moving salary or setting up a bill payment
+336,4383,Power users (loans & many orders),2,0.13,600.96,232.89,53.61,Relationship manager call: rate review on loan / deposits
+337,2665,"Cash-only, no bills",1,0.24,324.27,238.33,53.52,Main-bank offer: AED reward for moving salary or setting up a bill payment
+338,3499,"Cash-only, no bills",2,0.13,599.83,232.45,53.5,Main-bank offer: AED reward for moving salary or setting up a bill payment
+339,179,Power users (loans & many orders),2,0.13,598.79,232.05,53.4,Relationship manager call: rate review on loan / deposits
+340,1453,Everyday main-bank,2,0.13,598.19,231.82,53.34,"Relationship check-in: loyalty reward, product review"
+341,4434,Everyday main-bank,2,0.13,597.29,231.47,53.25,"Relationship check-in: loyalty reward, product review"
+342,2763,Everyday main-bank,2,0.13,597.07,231.38,53.23,"Relationship check-in: loyalty reward, product review"
+343,3723,"Cash-only, no bills",1,0.24,322.07,236.71,53.11,Main-bank offer: AED reward for moving salary or setting up a bill payment
+344,3602,"Cash-only, no bills",2,0.13,594.41,230.35,52.97,Main-bank offer: AED reward for moving salary or setting up a bill payment
+345,2797,"Cash-only, no bills",1,0.24,321.14,236.03,52.94,Main-bank offer: AED reward for moving salary or setting up a bill payment
+346,2279,"Cash-only, no bills",2,0.13,593.08,229.83,52.84,Main-bank offer: AED reward for moving salary or setting up a bill payment
+347,9790,Power users (loans & many orders),2,0.13,590.94,229.01,52.64,Relationship manager call: rate review on loan / deposits
+348,4116,Everyday main-bank,2,0.13,588.34,228.0,52.39,"Relationship check-in: loyalty reward, product review"
+349,417,"Cash-only, no bills",2,0.13,585.4,226.86,52.1,Main-bank offer: AED reward for moving salary or setting up a bill payment
+350,1247,"Cash-only, no bills",2,0.13,584.17,226.38,51.98,Main-bank offer: AED reward for moving salary or setting up a bill payment
+351,399,Everyday main-bank,2,0.13,583.43,226.09,51.91,"Relationship check-in: loyalty reward, product review"
+352,1583,Overdraft-stressed,2,0.13,582.89,225.89,51.86,Financial-health offer: overdraft plan / restructuring before they leave
+353,3920,"Cash-only, no bills",1,0.24,314.86,231.41,51.79,Main-bank offer: AED reward for moving salary or setting up a bill payment
+354,699,"Cash-only, no bills",2,0.13,581.05,225.17,51.68,Main-bank offer: AED reward for moving salary or setting up a bill payment
+355,8533,"Cash-only, no bills",2,0.13,580.82,225.08,51.66,Main-bank offer: AED reward for moving salary or setting up a bill payment
+356,2808,"Cash-only, no bills",1,0.24,313.88,230.69,51.61,Main-bank offer: AED reward for moving salary or setting up a bill payment
+357,2236,Overdraft-stressed,1,0.24,313.72,230.57,51.58,Financial-health offer: overdraft plan / restructuring before they leave
+358,964,"Cash-only, no bills",1,0.24,313.58,230.47,51.55,Main-bank offer: AED reward for moving salary or setting up a bill payment
+359,1753,"Newer, light users",1,0.24,313.07,230.09,51.46,"Onboarding journey: app activation, first standing order, welcome reward"
+360,3726,Everyday main-bank,2,0.13,578.06,224.01,51.39,"Relationship check-in: loyalty reward, product review"
+361,645,Everyday main-bank,2,0.13,577.4,223.76,51.32,"Relationship check-in: loyalty reward, product review"
+362,3606,"Cash-only, no bills",1,0.24,312.17,229.43,51.3,Main-bank offer: AED reward for moving salary or setting up a bill payment
+363,1953,"Cash-only, no bills",2,0.13,574.39,222.59,51.03,Main-bank offer: AED reward for moving salary or setting up a bill payment
+364,1967,Power users (loans & many orders),2,0.13,572.79,221.97,50.88,Relationship manager call: rate review on loan / deposits
+365,9104,"Cash-only, no bills",2,0.13,572.15,221.72,50.82,Main-bank offer: AED reward for moving salary or setting up a bill payment
+366,3330,Everyday main-bank,2,0.13,571.6,221.51,50.76,"Relationship check-in: loyalty reward, product review"
+367,1339,"Newer, light users",1,0.24,308.82,226.97,50.68,"Onboarding journey: app activation, first standing order, welcome reward"
+368,2246,"Cash-only, no bills",2,0.13,570.05,220.91,50.61,Main-bank offer: AED reward for moving salary or setting up a bill payment
+369,846,"Cash-only, no bills",2,0.13,569.38,220.65,50.55,Main-bank offer: AED reward for moving salary or setting up a bill payment
+370,3382,"Newer, light users",1,0.24,307.77,226.2,50.49,"Onboarding journey: app activation, first standing order, welcome reward"
+371,7011,"Cash-only, no bills",2,0.13,567.41,219.89,50.36,Main-bank offer: AED reward for moving salary or setting up a bill payment
+372,4082,"Cash-only, no bills",2,0.13,566.6,219.57,50.28,Main-bank offer: AED reward for moving salary or setting up a bill payment
+373,2927,"Newer, light users",1,0.24,306.35,225.16,50.23,"Onboarding journey: app activation, first standing order, welcome reward"
+374,2860,"Cash-only, no bills",2,0.13,566.03,219.35,50.22,Main-bank offer: AED reward for moving salary or setting up a bill payment
+375,765,"Cash-only, no bills",1,0.24,305.98,224.89,50.16,Main-bank offer: AED reward for moving salary or setting up a bill payment
+376,7769,"Cash-only, no bills",2,0.13,565.0,218.95,50.12,Main-bank offer: AED reward for moving salary or setting up a bill payment
+377,4858,Overdraft-stressed,2,0.13,564.76,218.86,50.1,Financial-health offer: overdraft plan / restructuring before they leave
+378,1606,"Cash-only, no bills",1,0.24,305.24,224.34,50.02,Main-bank offer: AED reward for moving salary or setting up a bill payment
+379,849,Overdraft-stressed,1,0.24,305.19,224.31,50.01,Financial-health offer: overdraft plan / restructuring before they leave
+380,3001,"Cash-only, no bills",1,0.24,305.16,224.28,50.01,Main-bank offer: AED reward for moving salary or setting up a bill payment
+381,1372,"Cash-only, no bills",1,0.24,304.79,224.01,49.94,Main-bank offer: AED reward for moving salary or setting up a bill payment
+382,2840,Everyday main-bank,2,0.13,562.88,218.13,49.92,"Relationship check-in: loyalty reward, product review"
+383,180,"Cash-only, no bills",2,0.13,562.83,218.11,49.91,Main-bank offer: AED reward for moving salary or setting up a bill payment
+384,466,"Newer, light users",1,0.24,304.6,223.87,49.9,"Onboarding journey: app activation, first standing order, welcome reward"
+385,994,"Cash-only, no bills",1,0.24,304.33,223.67,49.86,Main-bank offer: AED reward for moving salary or setting up a bill payment
+386,4086,"Cash-only, no bills",2,0.13,561.92,217.76,49.83,Main-bank offer: AED reward for moving salary or setting up a bill payment
+387,1230,"Cash-only, no bills",2,0.13,561.71,217.68,49.8,Main-bank offer: AED reward for moving salary or setting up a bill payment
+388,10018,Overdraft-stressed,1,0.24,303.64,223.16,49.73,Financial-health offer: overdraft plan / restructuring before they leave
+389,1682,"Cash-only, no bills",1,0.24,303.48,223.05,49.7,Main-bank offer: AED reward for moving salary or setting up a bill payment
+390,4937,Power users (loans & many orders),1,0.24,303.0,222.7,49.61,Relationship manager call: rate review on loan / deposits
+391,3321,"Cash-only, no bills",1,0.24,302.81,222.55,49.58,Main-bank offer: AED reward for moving salary or setting up a bill payment
+392,5120,Power users (loans & many orders),2,0.13,559.1,216.67,49.55,Relationship manager call: rate review on loan / deposits
+393,1421,"Cash-only, no bills",1,0.24,302.67,222.45,49.55,Main-bank offer: AED reward for moving salary or setting up a bill payment
+394,1313,"Cash-only, no bills",2,0.13,557.89,216.2,49.44,Main-bank offer: AED reward for moving salary or setting up a bill payment
+395,7966,Overdraft-stressed,2,0.13,557.51,216.05,49.4,Financial-health offer: overdraft plan / restructuring before they leave
+396,31,Everyday main-bank,2,0.13,553.08,214.33,48.97,"Relationship check-in: loyalty reward, product review"
+397,3539,"Cash-only, no bills",1,0.24,298.2,219.17,48.73,Main-bank offer: AED reward for moving salary or setting up a bill payment
+398,2540,"Cash-only, no bills",1,0.24,298.06,219.07,48.7,Main-bank offer: AED reward for moving salary or setting up a bill payment
+399,4273,Everyday main-bank,2,0.13,549.56,212.97,48.63,"Relationship check-in: loyalty reward, product review"
+400,2586,"Cash-only, no bills",2,0.13,547.47,212.16,48.43,Main-bank offer: AED reward for moving salary or setting up a bill payment
+401,1808,"Cash-only, no bills",2,0.13,545.72,211.48,48.26,Main-bank offer: AED reward for moving salary or setting up a bill payment
+402,2158,"Cash-only, no bills",1,0.24,295.41,217.12,48.22,Main-bank offer: AED reward for moving salary or setting up a bill payment
+403,6306,Overdraft-stressed,1,0.24,295.37,217.09,48.21,Financial-health offer: overdraft plan / restructuring before they leave
+404,5194,Everyday main-bank,2,0.13,545.1,211.24,48.2,"Relationship check-in: loyalty reward, product review"
+405,316,"Cash-only, no bills",1,0.24,295.12,216.9,48.16,Main-bank offer: AED reward for moving salary or setting up a bill payment
+406,2430,"Cash-only, no bills",1,0.24,294.54,216.47,48.06,Main-bank offer: AED reward for moving salary or setting up a bill payment
+407,3074,"Cash-only, no bills",2,0.13,543.38,210.58,48.03,Main-bank offer: AED reward for moving salary or setting up a bill payment
+408,1968,"Newer, light users",1,0.24,294.12,216.17,47.98,"Onboarding journey: app activation, first standing order, welcome reward"
+409,10788,"Cash-only, no bills",2,0.13,542.58,210.27,47.95,Main-bank offer: AED reward for moving salary or setting up a bill payment
+410,2056,"Cash-only, no bills",2,0.13,541.67,209.91,47.86,Main-bank offer: AED reward for moving salary or setting up a bill payment
+411,2799,Power users (loans & many orders),2,0.13,538.54,208.7,47.56,Relationship manager call: rate review on loan / deposits
+412,3521,"Cash-only, no bills",2,0.13,536.59,207.95,47.37,Main-bank offer: AED reward for moving salary or setting up a bill payment
+413,2728,Everyday main-bank,2,0.13,535.48,207.51,47.26,"Relationship check-in: loyalty reward, product review"
+414,8628,Everyday main-bank,2,0.13,534.42,207.1,47.16,"Relationship check-in: loyalty reward, product review"
+415,7828,Everyday main-bank,1,0.24,289.64,212.88,47.16,"Relationship check-in: loyalty reward, product review"
+416,2804,"Cash-only, no bills",1,0.24,289.55,212.81,47.14,Main-bank offer: AED reward for moving salary or setting up a bill payment
+417,126,Everyday main-bank,2,0.13,534.1,206.98,47.13,"Relationship check-in: loyalty reward, product review"
+418,140,"Newer, light users",1,0.24,289.31,212.63,47.1,"Onboarding journey: app activation, first standing order, welcome reward"
+419,1232,"Newer, light users",1,0.24,288.8,212.26,47.0,"Onboarding journey: app activation, first standing order, welcome reward"
+420,3374,Overdraft-stressed,1,0.24,288.54,212.07,46.96,Financial-health offer: overdraft plan / restructuring before they leave
+421,3273,Overdraft-stressed,2,0.13,532.2,206.24,46.95,Financial-health offer: overdraft plan / restructuring before they leave
+422,2371,"Newer, light users",1,0.24,288.2,211.81,46.89,"Onboarding journey: app activation, first standing order, welcome reward"
+423,1060,"Newer, light users",1,0.24,288.17,211.79,46.89,"Onboarding journey: app activation, first standing order, welcome reward"
+424,10068,"Cash-only, no bills",2,0.13,531.42,205.94,46.87,Main-bank offer: AED reward for moving salary or setting up a bill payment
+425,387,"Newer, light users",1,0.24,288.08,211.73,46.87,"Onboarding journey: app activation, first standing order, welcome reward"
+426,7926,"Cash-only, no bills",2,0.13,530.98,205.77,46.83,Main-bank offer: AED reward for moving salary or setting up a bill payment
+427,2698,"Newer, light users",1,0.24,287.75,211.48,46.81,"Onboarding journey: app activation, first standing order, welcome reward"
+428,2435,Everyday main-bank,2,0.13,527.31,204.35,46.47,"Relationship check-in: loyalty reward, product review"
+429,2995,"Newer, light users",1,0.24,285.68,209.96,46.43,"Onboarding journey: app activation, first standing order, welcome reward"
+430,3708,"Cash-only, no bills",1,0.24,284.63,209.19,46.24,Main-bank offer: AED reward for moving salary or setting up a bill payment
+431,297,"Cash-only, no bills",1,0.24,284.57,209.15,46.22,Main-bank offer: AED reward for moving salary or setting up a bill payment
+432,3163,Everyday main-bank,2,0.13,524.27,203.17,46.18,"Relationship check-in: loyalty reward, product review"
+433,9826,Overdraft-stressed,1,0.24,283.22,208.15,45.98,Financial-health offer: overdraft plan / restructuring before they leave
+434,486,"Newer, light users",1,0.24,283.01,208.0,45.94,"Onboarding journey: app activation, first standing order, welcome reward"
+435,805,Overdraft-stressed,1,0.24,282.4,207.55,45.83,Financial-health offer: overdraft plan / restructuring before they leave
+436,3928,"Cash-only, no bills",1,0.24,281.84,207.15,45.72,Main-bank offer: AED reward for moving salary or setting up a bill payment
+437,554,"Cash-only, no bills",1,0.24,280.87,206.43,45.55,Main-bank offer: AED reward for moving salary or setting up a bill payment
+438,2240,"Cash-only, no bills",2,0.13,517.62,200.59,45.53,Main-bank offer: AED reward for moving salary or setting up a bill payment
+439,3768,"Cash-only, no bills",2,0.13,515.66,199.83,45.34,Main-bank offer: AED reward for moving salary or setting up a bill payment
+440,2615,"Cash-only, no bills",1,0.24,279.4,205.35,45.27,Main-bank offer: AED reward for moving salary or setting up a bill payment
+441,2445,"Cash-only, no bills",2,0.13,514.52,199.39,45.23,Main-bank offer: AED reward for moving salary or setting up a bill payment
+442,3532,"Cash-only, no bills",1,0.24,276.37,203.12,44.72,Main-bank offer: AED reward for moving salary or setting up a bill payment
+443,8381,Overdraft-stressed,2,0.13,507.7,196.75,44.57,Financial-health offer: overdraft plan / restructuring before they leave
+444,2971,"Cash-only, no bills",2,0.13,506.35,196.22,44.44,Main-bank offer: AED reward for moving salary or setting up a bill payment
+445,9052,Everyday main-bank,2,0.13,502.99,194.92,44.12,"Relationship check-in: loyalty reward, product review"
+446,10227,"Cash-only, no bills",1,0.24,272.64,200.38,44.03,Main-bank offer: AED reward for moving salary or setting up a bill payment
+447,1580,"Cash-only, no bills",2,0.13,502.1,194.58,44.03,Main-bank offer: AED reward for moving salary or setting up a bill payment
+448,99,Everyday main-bank,2,0.13,501.62,194.39,43.98,"Relationship check-in: loyalty reward, product review"
+449,3665,"Newer, light users",1,0.24,272.26,200.1,43.96,"Onboarding journey: app activation, first standing order, welcome reward"
+450,4948,Power users (loans & many orders),2,0.13,501.25,194.25,43.95,Relationship manager call: rate review on loan / deposits
+451,10220,Overdraft-stressed,1,0.24,271.66,199.66,43.85,Financial-health offer: overdraft plan / restructuring before they leave
+452,8341,Overdraft-stressed,1,0.24,271.03,199.2,43.74,Financial-health offer: overdraft plan / restructuring before they leave
+453,3208,Overdraft-stressed,2,0.13,497.45,192.78,43.58,Financial-health offer: overdraft plan / restructuring before they leave
+454,956,"Cash-only, no bills",1,0.24,269.49,198.07,43.45,Main-bank offer: AED reward for moving salary or setting up a bill payment
+455,2183,"Cash-only, no bills",1,0.24,268.18,197.1,43.21,Main-bank offer: AED reward for moving salary or setting up a bill payment
+456,4000,"Cash-only, no bills",2,0.13,492.57,190.88,43.11,Main-bank offer: AED reward for moving salary or setting up a bill payment
+457,4134,Everyday main-bank,2,0.13,492.47,190.84,43.1,"Relationship check-in: loyalty reward, product review"
+458,1243,"Newer, light users",1,0.24,267.36,196.5,43.06,"Onboarding journey: app activation, first standing order, welcome reward"
+459,2454,"Cash-only, no bills",1,0.24,266.99,196.23,43.0,Main-bank offer: AED reward for moving salary or setting up a bill payment
+460,1478,Everyday main-bank,2,0.13,490.95,190.26,42.95,"Relationship check-in: loyalty reward, product review"
+461,2807,"Cash-only, no bills",1,0.24,266.57,195.92,42.92,Main-bank offer: AED reward for moving salary or setting up a bill payment
+462,103,Overdraft-stressed,2,0.13,489.57,189.72,42.82,Financial-health offer: overdraft plan / restructuring before they leave
+463,351,"Cash-only, no bills",1,0.24,265.95,195.47,42.8,Main-bank offer: AED reward for moving salary or setting up a bill payment
+464,1878,Overdraft-stressed,1,0.24,265.5,195.13,42.72,Financial-health offer: overdraft plan / restructuring before they leave
+465,1149,"Newer, light users",1,0.24,265.28,194.97,42.68,"Onboarding journey: app activation, first standing order, welcome reward"
+466,2039,"Cash-only, no bills",1,0.24,265.24,194.95,42.67,Main-bank offer: AED reward for moving salary or setting up a bill payment
+467,9156,"Newer, light users",1,0.24,265.08,194.83,42.64,"Onboarding journey: app activation, first standing order, welcome reward"
+468,4263,"Cash-only, no bills",1,0.24,264.78,194.61,42.59,Main-bank offer: AED reward for moving salary or setting up a bill payment
+469,777,"Cash-only, no bills",2,0.13,486.45,188.51,42.51,Main-bank offer: AED reward for moving salary or setting up a bill payment
+470,4156,Everyday main-bank,2,0.13,483.38,187.33,42.22,"Relationship check-in: loyalty reward, product review"
+471,567,"Cash-only, no bills",1,0.24,262.72,193.09,42.21,Main-bank offer: AED reward for moving salary or setting up a bill payment
+472,6872,"Cash-only, no bills",2,0.13,481.18,186.47,42.0,Main-bank offer: AED reward for moving salary or setting up a bill payment
+473,223,"Cash-only, no bills",1,0.24,261.16,191.95,41.92,Main-bank offer: AED reward for moving salary or setting up a bill payment
+474,1801,Power users (loans & many orders),2,0.13,475.94,184.44,41.5,Relationship manager call: rate review on loan / deposits
+475,4130,"Newer, light users",1,0.24,258.69,190.13,41.47,"Onboarding journey: app activation, first standing order, welcome reward"
+476,523,"Cash-only, no bills",2,0.13,474.88,184.03,41.39,Main-bank offer: AED reward for moving salary or setting up a bill payment
+477,6265,Power users (loans & many orders),2,0.13,473.98,183.68,41.3,Relationship manager call: rate review on loan / deposits
+478,4269,"Cash-only, no bills",2,0.13,471.99,182.91,41.11,Main-bank offer: AED reward for moving salary or setting up a bill payment
+479,2599,Everyday main-bank,2,0.13,471.73,182.81,41.09,"Relationship check-in: loyalty reward, product review"
+480,2398,"Cash-only, no bills",1,0.24,255.21,187.57,40.83,Main-bank offer: AED reward for moving salary or setting up a bill payment
+481,3788,"Cash-only, no bills",2,0.13,467.61,181.21,40.69,Main-bank offer: AED reward for moving salary or setting up a bill payment
+482,1523,"Newer, light users",2,0.13,466.6,180.82,40.59,"Onboarding journey: app activation, first standing order, welcome reward"
+483,1071,"Cash-only, no bills",2,0.13,466.41,180.75,40.57,Main-bank offer: AED reward for moving salary or setting up a bill payment
+484,6440,"Cash-only, no bills",2,0.13,463.74,179.71,40.31,Main-bank offer: AED reward for moving salary or setting up a bill payment
+485,701,"Cash-only, no bills",1,0.24,252.0,185.21,40.24,Main-bank offer: AED reward for moving salary or setting up a bill payment
+486,4330,Everyday main-bank,2,0.13,462.22,179.12,40.17,"Relationship check-in: loyalty reward, product review"
+487,2125,Everyday main-bank,2,0.13,461.48,178.84,40.09,"Relationship check-in: loyalty reward, product review"
+488,5395,"Cash-only, no bills",2,0.13,460.74,178.55,40.02,Main-bank offer: AED reward for moving salary or setting up a bill payment
+489,3690,Everyday main-bank,2,0.13,458.65,177.74,39.82,"Relationship check-in: loyalty reward, product review"
+490,6434,Power users (loans & many orders),2,0.13,458.38,177.63,39.79,Relationship manager call: rate review on loan / deposits
+491,3418,"Cash-only, no bills",2,0.13,456.16,176.77,39.58,Main-bank offer: AED reward for moving salary or setting up a bill payment
+492,430,"Newer, light users",1,0.24,247.39,181.82,39.39,"Onboarding journey: app activation, first standing order, welcome reward"
+493,2436,"Cash-only, no bills",2,0.13,454.14,175.99,39.38,Main-bank offer: AED reward for moving salary or setting up a bill payment
+494,2007,"Cash-only, no bills",2,0.13,452.86,175.5,39.26,Main-bank offer: AED reward for moving salary or setting up a bill payment
+495,2803,"Cash-only, no bills",2,0.13,452.46,175.34,39.22,Main-bank offer: AED reward for moving salary or setting up a bill payment
+496,5602,"Cash-only, no bills",2,0.13,451.39,174.92,39.12,Main-bank offer: AED reward for moving salary or setting up a bill payment
+497,3821,"Cash-only, no bills",1,0.24,245.84,180.69,39.11,Main-bank offer: AED reward for moving salary or setting up a bill payment
+498,1007,"Cash-only, no bills",1,0.24,245.84,180.69,39.11,Main-bank offer: AED reward for moving salary or setting up a bill payment
+499,2162,Everyday main-bank,2,0.13,450.33,174.52,39.01,"Relationship check-in: loyalty reward, product review"
+500,1543,"Cash-only, no bills",1,0.24,245.24,180.24,39.0,Main-bank offer: AED reward for moving salary or setting up a bill payment
+501,722,Overdraft-stressed,2,0.13,449.77,174.3,38.96,Financial-health offer: overdraft plan / restructuring before they leave
+502,4105,"Cash-only, no bills",1,0.24,244.8,179.92,38.92,Main-bank offer: AED reward for moving salary or setting up a bill payment
+503,1693,Everyday main-bank,2,0.13,449.18,174.07,38.9,"Relationship check-in: loyalty reward, product review"
+504,1585,"Newer, light users",1,0.24,243.92,179.27,38.76,"Onboarding journey: app activation, first standing order, welcome reward"
+505,2648,"Cash-only, no bills",1,0.24,243.85,179.22,38.74,Main-bank offer: AED reward for moving salary or setting up a bill payment
+506,4254,"Newer, light users",1,0.24,243.07,178.65,38.6,"Onboarding journey: app activation, first standing order, welcome reward"
+507,2089,Overdraft-stressed,2,0.13,445.78,172.75,38.57,Financial-health offer: overdraft plan / restructuring before they leave
+508,4659,"Cash-only, no bills",2,0.13,445.75,172.74,38.57,Main-bank offer: AED reward for moving salary or setting up a bill payment
+509,3766,Everyday main-bank,2,0.13,444.74,172.35,38.47,"Relationship check-in: loyalty reward, product review"
+510,3279,Everyday main-bank,2,0.13,444.1,172.1,38.41,"Relationship check-in: loyalty reward, product review"
+511,245,"Cash-only, no bills",2,0.13,443.06,171.7,38.31,Main-bank offer: AED reward for moving salary or setting up a bill payment
+512,3949,"Newer, light users",1,0.24,240.98,177.11,38.22,"Onboarding journey: app activation, first standing order, welcome reward"
+513,6510,"Cash-only, no bills",2,0.13,441.6,171.13,38.17,Main-bank offer: AED reward for moving salary or setting up a bill payment
+514,2399,"Cash-only, no bills",1,0.24,240.61,176.84,38.15,Main-bank offer: AED reward for moving salary or setting up a bill payment
+515,2752,"Cash-only, no bills",1,0.24,240.41,176.69,38.11,Main-bank offer: AED reward for moving salary or setting up a bill payment
+516,3253,"Cash-only, no bills",2,0.13,440.43,170.68,38.05,Main-bank offer: AED reward for moving salary or setting up a bill payment
+517,2285,"Cash-only, no bills",1,0.24,238.31,175.15,37.73,Main-bank offer: AED reward for moving salary or setting up a bill payment
+518,298,"Newer, light users",1,0.24,238.14,175.03,37.69,"Onboarding journey: app activation, first standing order, welcome reward"
+519,3036,"Cash-only, no bills",2,0.13,435.88,168.92,37.61,Main-bank offer: AED reward for moving salary or setting up a bill payment
+520,942,"Cash-only, no bills",1,0.24,237.37,174.46,37.55,Main-bank offer: AED reward for moving salary or setting up a bill payment
+521,1539,Overdraft-stressed,2,0.13,433.31,167.92,37.37,Financial-health offer: overdraft plan / restructuring before they leave
+522,4102,"Newer, light users",1,0.24,235.94,173.41,37.29,"Onboarding journey: app activation, first standing order, welcome reward"
+523,2708,"Cash-only, no bills",2,0.13,429.72,166.53,37.02,Main-bank offer: AED reward for moving salary or setting up a bill payment
+524,3018,Overdraft-stressed,2,0.13,429.72,166.53,37.02,Financial-health offer: overdraft plan / restructuring before they leave
+525,1885,"Cash-only, no bills",1,0.24,234.34,172.23,37.0,Main-bank offer: AED reward for moving salary or setting up a bill payment
+526,4503,"Cash-only, no bills",2,0.13,429.4,166.4,36.99,Main-bank offer: AED reward for moving salary or setting up a bill payment
+527,3230,"Cash-only, no bills",2,0.13,428.41,166.02,36.89,Main-bank offer: AED reward for moving salary or setting up a bill payment
+528,1359,"Newer, light users",1,0.24,233.38,171.53,36.82,"Onboarding journey: app activation, first standing order, welcome reward"
+529,1853,"Cash-only, no bills",1,0.24,233.28,171.45,36.8,Main-bank offer: AED reward for moving salary or setting up a bill payment
+530,5250,Overdraft-stressed,2,0.13,427.48,165.66,36.8,Financial-health offer: overdraft plan / restructuring before they leave
+531,1319,Everyday main-bank,2,0.13,427.48,165.66,36.8,"Relationship check-in: loyalty reward, product review"
+532,4753,Overdraft-stressed,1,0.24,232.96,171.22,36.74,Financial-health offer: overdraft plan / restructuring before they leave
+533,1056,"Newer, light users",1,0.24,232.74,171.06,36.7,"Onboarding journey: app activation, first standing order, welcome reward"
+534,3614,Power users (loans & many orders),2,0.13,426.19,165.16,36.67,Relationship manager call: rate review on loan / deposits
+535,5708,Everyday main-bank,2,0.13,424.53,164.52,36.51,"Relationship check-in: loyalty reward, product review"
+536,1498,"Cash-only, no bills",2,0.13,423.84,164.25,36.45,Main-bank offer: AED reward for moving salary or setting up a bill payment
+537,3564,"Cash-only, no bills",1,0.24,230.81,169.64,36.35,Main-bank offer: AED reward for moving salary or setting up a bill payment
+538,525,Power users (loans & many orders),2,0.13,422.6,163.77,36.33,Relationship manager call: rate review on loan / deposits
+539,2900,"Newer, light users",1,0.24,230.57,169.46,36.3,"Onboarding journey: app activation, first standing order, welcome reward"
+540,6511,"Cash-only, no bills",2,0.13,421.66,163.41,36.24,Main-bank offer: AED reward for moving salary or setting up a bill payment
+541,10019,"Cash-only, no bills",2,0.13,420.76,163.06,36.15,Main-bank offer: AED reward for moving salary or setting up a bill payment
+542,3156,"Newer, light users",1,0.24,229.44,168.63,36.1,"Onboarding journey: app activation, first standing order, welcome reward"
+543,9,"Cash-only, no bills",1,0.24,228.53,167.96,35.93,Main-bank offer: AED reward for moving salary or setting up a bill payment
+544,4488,"Cash-only, no bills",1,0.24,228.52,167.96,35.93,Main-bank offer: AED reward for moving salary or setting up a bill payment
+545,4121,"Cash-only, no bills",1,0.24,228.43,167.89,35.91,Main-bank offer: AED reward for moving salary or setting up a bill payment
+546,982,Power users (loans & many orders),1,0.24,228.35,167.83,35.9,Relationship manager call: rate review on loan / deposits
+547,3656,"Newer, light users",1,0.24,227.64,167.31,35.76,"Onboarding journey: app activation, first standing order, welcome reward"
+548,1164,"Cash-only, no bills",1,0.24,227.04,166.87,35.65,Main-bank offer: AED reward for moving salary or setting up a bill payment
+549,3662,"Cash-only, no bills",2,0.13,414.93,160.8,35.58,Main-bank offer: AED reward for moving salary or setting up a bill payment
+550,8547,"Cash-only, no bills",2,0.13,414.9,160.79,35.58,Main-bank offer: AED reward for moving salary or setting up a bill payment
+551,3790,"Cash-only, no bills",2,0.13,414.2,160.51,35.51,Main-bank offer: AED reward for moving salary or setting up a bill payment
+552,4329,"Cash-only, no bills",1,0.24,226.13,166.2,35.49,Main-bank offer: AED reward for moving salary or setting up a bill payment
+553,1125,Everyday main-bank,2,0.13,413.84,160.38,35.48,"Relationship check-in: loyalty reward, product review"
+554,796,"Newer, light users",1,0.24,225.11,165.45,35.3,"Onboarding journey: app activation, first standing order, welcome reward"
+555,2598,"Cash-only, no bills",2,0.13,411.62,159.51,35.26,Main-bank offer: AED reward for moving salary or setting up a bill payment
+556,5442,Overdraft-stressed,2,0.13,409.29,158.61,35.04,Financial-health offer: overdraft plan / restructuring before they leave
+557,1274,"Cash-only, no bills",2,0.13,409.19,158.57,35.03,Main-bank offer: AED reward for moving salary or setting up a bill payment
+558,3816,"Newer, light users",1,0.24,223.46,164.23,35.0,"Onboarding journey: app activation, first standing order, welcome reward"
+559,1281,"Cash-only, no bills",2,0.13,408.64,158.36,34.97,Main-bank offer: AED reward for moving salary or setting up a bill payment
+560,3988,"Cash-only, no bills",1,0.24,222.49,163.52,34.82,Main-bank offer: AED reward for moving salary or setting up a bill payment
+561,1648,"Newer, light users",1,0.24,222.2,163.31,34.77,"Onboarding journey: app activation, first standing order, welcome reward"
+562,9528,Overdraft-stressed,2,0.13,405.3,157.06,34.65,Financial-health offer: overdraft plan / restructuring before they leave
+563,1751,"Cash-only, no bills",1,0.24,220.93,162.37,34.53,Main-bank offer: AED reward for moving salary or setting up a bill payment
+564,2319,Everyday main-bank,2,0.13,404.01,156.57,34.53,"Relationship check-in: loyalty reward, product review"
+565,1880,"Cash-only, no bills",1,0.24,220.64,162.17,34.48,Main-bank offer: AED reward for moving salary or setting up a bill payment
+566,2097,"Newer, light users",1,0.24,220.26,161.88,34.41,"Onboarding journey: app activation, first standing order, welcome reward"
+567,553,"Cash-only, no bills",1,0.24,220.2,161.84,34.4,Main-bank offer: AED reward for moving salary or setting up a bill payment
+568,5180,"Newer, light users",1,0.24,220.13,161.79,34.38,"Onboarding journey: app activation, first standing order, welcome reward"
+569,9560,Everyday main-bank,2,0.13,401.74,155.68,34.31,"Relationship check-in: loyalty reward, product review"
+570,5794,"Cash-only, no bills",2,0.13,401.53,155.6,34.29,Main-bank offer: AED reward for moving salary or setting up a bill payment
+571,4995,"Cash-only, no bills",2,0.13,401.37,155.54,34.27,Main-bank offer: AED reward for moving salary or setting up a bill payment
+572,10152,"Cash-only, no bills",2,0.13,401.21,155.48,34.26,Main-bank offer: AED reward for moving salary or setting up a bill payment
+573,3103,"Newer, light users",1,0.24,218.97,160.93,34.17,"Onboarding journey: app activation, first standing order, welcome reward"
+574,109,"Newer, light users",1,0.24,218.96,160.93,34.17,"Onboarding journey: app activation, first standing order, welcome reward"
+575,4309,"Newer, light users",1,0.24,217.28,159.7,33.86,"Onboarding journey: app activation, first standing order, welcome reward"
+576,438,"Newer, light users",1,0.24,216.01,158.76,33.63,"Onboarding journey: app activation, first standing order, welcome reward"
+577,1541,"Cash-only, no bills",1,0.24,215.16,158.14,33.47,Main-bank offer: AED reward for moving salary or setting up a bill payment
+578,511,"Cash-only, no bills",2,0.13,391.55,151.74,33.32,Main-bank offer: AED reward for moving salary or setting up a bill payment
+579,4534,"Newer, light users",1,0.24,214.25,157.47,33.3,"Onboarding journey: app activation, first standing order, welcome reward"
+580,1547,"Cash-only, no bills",2,0.13,389.66,151.0,33.14,Main-bank offer: AED reward for moving salary or setting up a bill payment
+581,7274,Everyday main-bank,2,0.13,389.22,150.83,33.09,"Relationship check-in: loyalty reward, product review"
+582,3523,"Newer, light users",1,0.24,212.11,155.89,32.91,"Onboarding journey: app activation, first standing order, welcome reward"
+583,494,Everyday main-bank,2,0.13,386.22,149.67,32.8,"Relationship check-in: loyalty reward, product review"
+584,2794,Overdraft-stressed,1,0.24,210.75,154.9,32.66,Financial-health offer: overdraft plan / restructuring before they leave
+585,1091,"Newer, light users",2,0.13,383.87,148.76,32.58,"Onboarding journey: app activation, first standing order, welcome reward"
+586,3519,"Newer, light users",1,0.24,209.39,153.89,32.41,"Onboarding journey: app activation, first standing order, welcome reward"
+587,2718,"Cash-only, no bills",1,0.24,209.12,153.7,32.36,Main-bank offer: AED reward for moving salary or setting up a bill payment
+588,2714,"Cash-only, no bills",1,0.24,208.47,153.22,32.24,Main-bank offer: AED reward for moving salary or setting up a bill payment
+589,2759,Everyday main-bank,2,0.13,379.59,147.1,32.16,"Relationship check-in: loyalty reward, product review"
+590,2573,"Newer, light users",1,0.24,207.49,152.5,32.06,"Onboarding journey: app activation, first standing order, welcome reward"
+591,2067,"Cash-only, no bills",2,0.13,378.4,146.64,32.05,Main-bank offer: AED reward for moving salary or setting up a bill payment
+592,2247,Power users (loans & many orders),2,0.13,376.07,145.74,31.82,Relationship manager call: rate review on loan / deposits
+593,2392,"Newer, light users",1,0.24,206.16,151.52,31.82,"Onboarding journey: app activation, first standing order, welcome reward"
+594,1362,"Newer, light users",1,0.24,204.99,150.66,31.6,"Onboarding journey: app activation, first standing order, welcome reward"
+595,2036,"Newer, light users",1,0.24,204.88,150.58,31.58,"Onboarding journey: app activation, first standing order, welcome reward"
+596,3162,Everyday main-bank,2,0.13,372.55,144.37,31.48,"Relationship check-in: loyalty reward, product review"
+597,4480,"Cash-only, no bills",1,0.24,204.09,150.0,31.44,Main-bank offer: AED reward for moving salary or setting up a bill payment
+598,1564,"Cash-only, no bills",1,0.24,203.43,149.51,31.32,Main-bank offer: AED reward for moving salary or setting up a bill payment
+599,11328,"Cash-only, no bills",2,0.13,370.8,143.69,31.31,Main-bank offer: AED reward for moving salary or setting up a bill payment
+600,949,"Cash-only, no bills",2,0.13,370.38,143.53,31.27,Main-bank offer: AED reward for moving salary or setting up a bill payment
+601,3971,Power users (loans & many orders),2,0.13,370.06,143.41,31.24,Relationship manager call: rate review on loan / deposits
+602,2835,"Cash-only, no bills",1,0.24,201.96,148.43,31.05,Main-bank offer: AED reward for moving salary or setting up a bill payment
+603,4008,"Newer, light users",1,0.24,201.64,148.2,30.99,"Onboarding journey: app activation, first standing order, welcome reward"
+604,2333,"Cash-only, no bills",1,0.24,201.17,147.85,30.9,Main-bank offer: AED reward for moving salary or setting up a bill payment
+605,3326,Overdraft-stressed,1,0.24,199.7,146.78,30.63,Financial-health offer: overdraft plan / restructuring before they leave
+606,3005,Everyday main-bank,2,0.13,363.77,140.97,30.63,"Relationship check-in: loyalty reward, product review"
+607,3383,"Newer, light users",1,0.24,198.77,146.09,30.46,"Onboarding journey: app activation, first standing order, welcome reward"
+608,2028,"Newer, light users",1,0.24,198.75,146.08,30.46,"Onboarding journey: app activation, first standing order, welcome reward"
+609,4527,"Cash-only, no bills",2,0.13,361.83,140.22,30.44,Main-bank offer: AED reward for moving salary or setting up a bill payment
+610,2109,"Newer, light users",2,0.13,361.58,140.12,30.42,"Onboarding journey: app activation, first standing order, welcome reward"
+611,5125,Overdraft-stressed,2,0.13,361.54,140.11,30.41,Financial-health offer: overdraft plan / restructuring before they leave
+612,4161,"Cash-only, no bills",2,0.13,360.91,139.86,30.35,Main-bank offer: AED reward for moving salary or setting up a bill payment
+613,493,"Cash-only, no bills",2,0.13,360.13,139.56,30.28,Main-bank offer: AED reward for moving salary or setting up a bill payment
+614,3554,"Cash-only, no bills",1,0.24,196.92,144.73,30.12,Main-bank offer: AED reward for moving salary or setting up a bill payment
+615,5984,Overdraft-stressed,1,0.24,196.36,144.32,30.02,Financial-health offer: overdraft plan / restructuring before they leave
+616,3299,"Newer, light users",2,0.13,355.04,137.59,29.78,"Onboarding journey: app activation, first standing order, welcome reward"
+617,2674,"Cash-only, no bills",1,0.24,195.0,143.32,29.77,Main-bank offer: AED reward for moving salary or setting up a bill payment
+618,10656,Overdraft-stressed,1,0.24,194.22,142.75,29.62,Financial-health offer: overdraft plan / restructuring before they leave
+619,3037,Everyday main-bank,2,0.13,352.09,136.45,29.5,"Relationship check-in: loyalty reward, product review"
+620,10440,Power users (loans & many orders),2,0.13,351.17,136.09,29.41,Relationship manager call: rate review on loan / deposits
+621,4034,"Cash-only, no bills",2,0.13,350.79,135.94,29.37,Main-bank offer: AED reward for moving salary or setting up a bill payment
+622,1508,Everyday main-bank,2,0.13,350.7,135.91,29.36,"Relationship check-in: loyalty reward, product review"
+623,3177,"Newer, light users",1,0.24,191.53,140.77,29.13,"Onboarding journey: app activation, first standing order, welcome reward"
+624,2594,Everyday main-bank,2,0.13,347.96,134.84,29.1,"Relationship check-in: loyalty reward, product review"
+625,4140,"Newer, light users",2,0.13,347.84,134.8,29.08,"Onboarding journey: app activation, first standing order, welcome reward"
+626,3965,"Cash-only, no bills",2,0.13,347.58,134.7,29.06,Main-bank offer: AED reward for moving salary or setting up a bill payment
+627,4128,"Newer, light users",2,0.13,347.27,134.58,29.03,"Onboarding journey: app activation, first standing order, welcome reward"
+628,7101,Overdraft-stressed,1,0.24,190.97,140.36,29.03,Financial-health offer: overdraft plan / restructuring before they leave
+629,4355,"Cash-only, no bills",1,0.24,189.46,139.24,28.75,Main-bank offer: AED reward for moving salary or setting up a bill payment
+630,9484,"Cash-only, no bills",1,0.24,188.65,138.65,28.6,Main-bank offer: AED reward for moving salary or setting up a bill payment
+631,8998,Overdraft-stressed,1,0.24,188.4,138.47,28.55,Financial-health offer: overdraft plan / restructuring before they leave
+632,3298,"Cash-only, no bills",2,0.13,341.97,132.52,28.52,Main-bank offer: AED reward for moving salary or setting up a bill payment
+633,4258,"Cash-only, no bills",2,0.13,341.62,132.39,28.48,Main-bank offer: AED reward for moving salary or setting up a bill payment
+634,2261,Everyday main-bank,2,0.13,341.19,132.22,28.44,"Relationship check-in: loyalty reward, product review"
+635,847,"Newer, light users",1,0.24,187.5,137.8,28.39,"Onboarding journey: app activation, first standing order, welcome reward"
+636,2370,"Newer, light users",2,0.13,340.61,132.0,28.38,"Onboarding journey: app activation, first standing order, welcome reward"
+637,1387,"Newer, light users",1,0.24,187.3,137.66,28.35,"Onboarding journey: app activation, first standing order, welcome reward"
+638,1475,Overdraft-stressed,2,0.13,338.81,131.3,28.21,Financial-health offer: overdraft plan / restructuring before they leave
+639,3658,"Cash-only, no bills",1,0.24,186.38,136.98,28.18,Main-bank offer: AED reward for moving salary or setting up a bill payment
+640,2082,Everyday main-bank,1,0.24,185.94,136.66,28.1,"Relationship check-in: loyalty reward, product review"
+641,4204,"Newer, light users",1,0.24,185.92,136.65,28.1,"Onboarding journey: app activation, first standing order, welcome reward"
+642,433,"Newer, light users",1,0.24,185.61,136.42,28.04,"Onboarding journey: app activation, first standing order, welcome reward"
+643,5692,"Cash-only, no bills",2,0.13,336.77,130.51,28.01,Main-bank offer: AED reward for moving salary or setting up a bill payment
+644,1065,"Cash-only, no bills",1,0.24,184.63,135.69,27.86,Main-bank offer: AED reward for moving salary or setting up a bill payment
+645,164,"Newer, light users",1,0.24,183.84,135.11,27.72,"Onboarding journey: app activation, first standing order, welcome reward"
+646,10202,Power users (loans & many orders),2,0.13,333.25,129.14,27.67,Relationship manager call: rate review on loan / deposits
+647,3643,"Newer, light users",1,0.24,183.48,134.85,27.65,"Onboarding journey: app activation, first standing order, welcome reward"
+648,4803,"Cash-only, no bills",1,0.24,183.28,134.7,27.61,Main-bank offer: AED reward for moving salary or setting up a bill payment
+649,4729,"Cash-only, no bills",1,0.24,183.1,134.57,27.58,Main-bank offer: AED reward for moving salary or setting up a bill payment
+650,677,"Newer, light users",2,0.13,331.96,128.65,27.55,"Onboarding journey: app activation, first standing order, welcome reward"
+651,4543,"Cash-only, no bills",2,0.13,331.11,128.31,27.46,Main-bank offer: AED reward for moving salary or setting up a bill payment
+652,3711,Overdraft-stressed,2,0.13,329.5,127.69,27.31,Financial-health offer: overdraft plan / restructuring before they leave
+653,6866,Overdraft-stressed,2,0.13,329.44,127.67,27.3,Financial-health offer: overdraft plan / restructuring before they leave
+654,17,"Newer, light users",2,0.13,329.42,127.66,27.3,"Onboarding journey: app activation, first standing order, welcome reward"
+655,3128,"Cash-only, no bills",2,0.13,328.01,127.11,27.16,Main-bank offer: AED reward for moving salary or setting up a bill payment
+656,2684,"Newer, light users",1,0.24,179.96,132.27,27.0,"Onboarding journey: app activation, first standing order, welcome reward"
+657,747,Everyday main-bank,1,0.24,179.42,131.87,26.9,"Relationship check-in: loyalty reward, product review"
+658,3569,"Cash-only, no bills",1,0.24,177.74,130.63,26.6,Main-bank offer: AED reward for moving salary or setting up a bill payment
+659,3668,"Newer, light users",1,0.24,177.7,130.61,26.59,"Onboarding journey: app activation, first standing order, welcome reward"
+660,4055,"Cash-only, no bills",2,0.13,320.24,124.1,26.41,Main-bank offer: AED reward for moving salary or setting up a bill payment
+661,1103,"Cash-only, no bills",2,0.13,320.01,124.01,26.39,Main-bank offer: AED reward for moving salary or setting up a bill payment
+662,10799,"Newer, light users",1,0.24,176.57,129.77,26.38,"Onboarding journey: app activation, first standing order, welcome reward"
+663,9510,"Cash-only, no bills",2,0.13,318.77,123.53,26.27,Main-bank offer: AED reward for moving salary or setting up a bill payment
+664,1356,"Newer, light users",1,0.24,175.32,128.86,26.15,"Onboarding journey: app activation, first standing order, welcome reward"
+665,391,"Cash-only, no bills",1,0.24,175.01,128.62,26.09,Main-bank offer: AED reward for moving salary or setting up a bill payment
+666,2829,"Newer, light users",1,0.24,174.19,128.03,25.94,"Onboarding journey: app activation, first standing order, welcome reward"
+667,11320,Overdraft-stressed,2,0.13,314.42,121.85,25.85,Financial-health offer: overdraft plan / restructuring before they leave
+668,2587,"Newer, light users",1,0.24,173.35,127.41,25.79,"Onboarding journey: app activation, first standing order, welcome reward"
+669,3263,"Newer, light users",1,0.24,172.9,127.08,25.71,"Onboarding journey: app activation, first standing order, welcome reward"
+670,10954,"Cash-only, no bills",2,0.13,311.14,120.57,25.53,Main-bank offer: AED reward for moving salary or setting up a bill payment
+671,1172,"Newer, light users",1,0.24,171.87,126.32,25.52,"Onboarding journey: app activation, first standing order, welcome reward"
+672,3334,"Newer, light users",1,0.24,171.87,126.32,25.52,"Onboarding journey: app activation, first standing order, welcome reward"
+673,790,"Cash-only, no bills",2,0.13,310.72,120.41,25.49,Main-bank offer: AED reward for moving salary or setting up a bill payment
+674,135,"Cash-only, no bills",2,0.13,309.97,120.12,25.42,Main-bank offer: AED reward for moving salary or setting up a bill payment
+675,105,"Newer, light users",2,0.13,309.18,119.82,25.34,"Onboarding journey: app activation, first standing order, welcome reward"
+676,91,Overdraft-stressed,1,0.24,170.67,125.44,25.3,Financial-health offer: overdraft plan / restructuring before they leave
+677,5740,Overdraft-stressed,2,0.13,308.63,119.6,25.29,Financial-health offer: overdraft plan / restructuring before they leave
+678,439,"Newer, light users",1,0.24,170.6,125.38,25.28,"Onboarding journey: app activation, first standing order, welcome reward"
+679,1553,"Newer, light users",1,0.24,170.57,125.36,25.28,"Onboarding journey: app activation, first standing order, welcome reward"
+680,3843,"Newer, light users",1,0.24,170.57,125.36,25.28,"Onboarding journey: app activation, first standing order, welcome reward"
+681,2460,"Cash-only, no bills",2,0.13,308.38,119.51,25.26,Main-bank offer: AED reward for moving salary or setting up a bill payment
+682,3622,Everyday main-bank,2,0.13,307.12,119.02,25.14,"Relationship check-in: loyalty reward, product review"
+683,3797,"Newer, light users",1,0.24,169.78,124.79,25.13,"Onboarding journey: app activation, first standing order, welcome reward"
+684,1186,"Newer, light users",1,0.24,168.25,123.66,24.85,"Onboarding journey: app activation, first standing order, welcome reward"
+685,1416,Overdraft-stressed,2,0.13,302.98,117.41,24.74,Financial-health offer: overdraft plan / restructuring before they leave
+686,1692,Everyday main-bank,2,0.13,302.46,117.21,24.69,"Relationship check-in: loyalty reward, product review"
+687,6505,"Newer, light users",1,0.24,165.69,121.77,24.38,"Onboarding journey: app activation, first standing order, welcome reward"
+688,373,Everyday main-bank,2,0.13,296.76,115.0,24.14,"Relationship check-in: loyalty reward, product review"
+689,540,"Newer, light users",1,0.24,163.97,120.51,24.07,"Onboarding journey: app activation, first standing order, welcome reward"
+690,4109,"Cash-only, no bills",2,0.13,295.47,114.5,24.01,Main-bank offer: AED reward for moving salary or setting up a bill payment
+691,1052,"Newer, light users",1,0.24,163.67,120.29,24.01,"Onboarding journey: app activation, first standing order, welcome reward"
+692,922,Power users (loans & many orders),2,0.13,294.89,114.28,23.95,Relationship manager call: rate review on loan / deposits
+693,149,"Newer, light users",1,0.24,162.99,119.79,23.89,"Onboarding journey: app activation, first standing order, welcome reward"
+694,11123,"Cash-only, no bills",2,0.13,292.22,113.24,23.7,Main-bank offer: AED reward for moving salary or setting up a bill payment
+695,45,"Newer, light users",1,0.24,161.92,119.0,23.69,"Onboarding journey: app activation, first standing order, welcome reward"
+696,3333,"Newer, light users",1,0.24,160.99,118.33,23.52,"Onboarding journey: app activation, first standing order, welcome reward"
+697,2299,"Cash-only, no bills",1,0.24,160.82,118.2,23.49,Main-bank offer: AED reward for moving salary or setting up a bill payment
+698,8934,"Cash-only, no bills",2,0.13,289.25,112.09,23.41,Main-bank offer: AED reward for moving salary or setting up a bill payment
+699,1114,Everyday main-bank,2,0.13,289.11,112.04,23.39,"Relationship check-in: loyalty reward, product review"
+700,3052,"Newer, light users",1,0.24,160.24,117.77,23.38,"Onboarding journey: app activation, first standing order, welcome reward"
+701,573,"Cash-only, no bills",2,0.13,287.89,111.56,23.28,Main-bank offer: AED reward for moving salary or setting up a bill payment
+702,1956,Everyday main-bank,2,0.13,287.17,111.29,23.21,"Relationship check-in: loyalty reward, product review"
+703,2783,"Cash-only, no bills",2,0.13,286.69,111.1,23.16,Main-bank offer: AED reward for moving salary or setting up a bill payment
+704,1023,"Cash-only, no bills",2,0.13,285.44,110.61,23.04,Main-bank offer: AED reward for moving salary or setting up a bill payment
+705,2449,"Newer, light users",1,0.24,158.27,116.33,23.02,"Onboarding journey: app activation, first standing order, welcome reward"
+706,568,"Cash-only, no bills",2,0.13,284.65,110.31,22.96,Main-bank offer: AED reward for moving salary or setting up a bill payment
+707,672,"Newer, light users",1,0.24,157.11,115.47,22.81,"Onboarding journey: app activation, first standing order, welcome reward"
+708,778,"Newer, light users",1,0.24,156.3,114.88,22.66,"Onboarding journey: app activation, first standing order, welcome reward"
+709,507,"Newer, light users",1,0.24,155.54,114.31,22.52,"Onboarding journey: app activation, first standing order, welcome reward"
+710,1454,"Newer, light users",1,0.24,154.8,113.78,22.38,"Onboarding journey: app activation, first standing order, welcome reward"
+711,371,"Newer, light users",2,0.13,278.11,107.78,22.33,"Onboarding journey: app activation, first standing order, welcome reward"
+712,500,Everyday main-bank,2,0.13,276.71,107.23,22.19,"Relationship check-in: loyalty reward, product review"
+713,4173,"Newer, light users",1,0.24,153.74,112.99,22.19,"Onboarding journey: app activation, first standing order, welcome reward"
+714,3149,"Cash-only, no bills",2,0.13,275.94,106.93,22.12,Main-bank offer: AED reward for moving salary or setting up a bill payment
+715,657,Everyday main-bank,2,0.13,275.93,106.93,22.12,"Relationship check-in: loyalty reward, product review"
+716,1263,"Cash-only, no bills",2,0.13,274.22,106.27,21.95,Main-bank offer: AED reward for moving salary or setting up a bill payment
+717,4286,"Newer, light users",1,0.24,152.26,111.9,21.91,"Onboarding journey: app activation, first standing order, welcome reward"
+718,1113,Everyday main-bank,2,0.13,273.75,106.08,21.91,"Relationship check-in: loyalty reward, product review"
+719,1781,"Cash-only, no bills",2,0.13,273.67,106.06,21.9,Main-bank offer: AED reward for moving salary or setting up a bill payment
+720,3428,"Cash-only, no bills",2,0.13,273.55,106.01,21.89,Main-bank offer: AED reward for moving salary or setting up a bill payment
+721,2969,"Newer, light users",1,0.24,150.66,110.73,21.62,"Onboarding journey: app activation, first standing order, welcome reward"
+722,1983,"Newer, light users",2,0.13,269.5,104.44,21.49,"Onboarding journey: app activation, first standing order, welcome reward"
+723,3859,Overdraft-stressed,2,0.13,268.73,104.14,21.42,Financial-health offer: overdraft plan / restructuring before they leave
+724,3858,"Cash-only, no bills",2,0.13,268.43,104.02,21.39,Main-bank offer: AED reward for moving salary or setting up a bill payment
+725,1033,"Newer, light users",1,0.24,149.4,109.81,21.39,"Onboarding journey: app activation, first standing order, welcome reward"
+726,3886,"Cash-only, no bills",2,0.13,268.3,103.97,21.38,Main-bank offer: AED reward for moving salary or setting up a bill payment
+727,2585,Overdraft-stressed,1,0.24,148.69,109.28,21.26,Financial-health offer: overdraft plan / restructuring before they leave
+728,2659,"Cash-only, no bills",2,0.13,266.92,103.44,21.24,Main-bank offer: AED reward for moving salary or setting up a bill payment
+729,102,Everyday main-bank,2,0.13,266.5,103.27,21.2,"Relationship check-in: loyalty reward, product review"
+730,562,"Cash-only, no bills",2,0.13,266.3,103.2,21.19,Main-bank offer: AED reward for moving salary or setting up a bill payment
+731,2565,"Newer, light users",1,0.24,148.24,108.95,21.18,"Onboarding journey: app activation, first standing order, welcome reward"
+732,2200,"Newer, light users",2,0.13,266.18,103.15,21.17,"Onboarding journey: app activation, first standing order, welcome reward"
+733,2777,"Newer, light users",1,0.24,147.64,108.51,21.07,"Onboarding journey: app activation, first standing order, welcome reward"
+734,4519,"Newer, light users",2,0.13,265.0,102.7,21.06,"Onboarding journey: app activation, first standing order, welcome reward"
+735,3927,Everyday main-bank,2,0.13,262.96,101.9,20.86,"Relationship check-in: loyalty reward, product review"
+736,1868,"Newer, light users",1,0.24,146.29,107.52,20.82,"Onboarding journey: app activation, first standing order, welcome reward"
+737,2091,"Cash-only, no bills",2,0.13,261.11,101.19,20.68,Main-bank offer: AED reward for moving salary or setting up a bill payment
+738,1713,"Newer, light users",1,0.24,145.53,106.96,20.68,"Onboarding journey: app activation, first standing order, welcome reward"
+739,4589,"Cash-only, no bills",1,0.24,145.35,106.83,20.64,Main-bank offer: AED reward for moving salary or setting up a bill payment
+740,492,Overdraft-stressed,1,0.24,145.01,106.58,20.58,Financial-health offer: overdraft plan / restructuring before they leave
+741,2500,"Newer, light users",1,0.24,144.77,106.4,20.54,"Onboarding journey: app activation, first standing order, welcome reward"
+742,3282,"Newer, light users",1,0.24,144.77,106.4,20.54,"Onboarding journey: app activation, first standing order, welcome reward"
+743,425,Power users (loans & many orders),2,0.13,255.95,99.19,20.18,Relationship manager call: rate review on loan / deposits
+744,4132,"Newer, light users",1,0.24,142.43,104.68,20.11,"Onboarding journey: app activation, first standing order, welcome reward"
+745,3109,Overdraft-stressed,2,0.13,254.88,98.77,20.08,Financial-health offer: overdraft plan / restructuring before they leave
+746,1506,"Newer, light users",1,0.24,142.11,104.44,20.05,"Onboarding journey: app activation, first standing order, welcome reward"
+747,6064,Overdraft-stressed,1,0.24,141.7,104.15,19.97,Financial-health offer: overdraft plan / restructuring before they leave
+748,877,Everyday main-bank,2,0.13,252.43,97.82,19.84,"Relationship check-in: loyalty reward, product review"
+749,2620,Everyday main-bank,2,0.13,250.94,97.25,19.7,"Relationship check-in: loyalty reward, product review"
+750,1431,"Newer, light users",1,0.24,140.07,102.95,19.68,"Onboarding journey: app activation, first standing order, welcome reward"
+751,3461,"Newer, light users",1,0.24,139.82,102.77,19.63,"Onboarding journey: app activation, first standing order, welcome reward"
+752,1788,"Newer, light users",1,0.24,139.27,102.36,19.53,"Onboarding journey: app activation, first standing order, welcome reward"
+753,2059,"Cash-only, no bills",2,0.13,248.98,96.49,19.51,Main-bank offer: AED reward for moving salary or setting up a bill payment
+754,4445,"Newer, light users",2,0.13,246.49,95.52,19.27,"Onboarding journey: app activation, first standing order, welcome reward"
+755,4458,"Newer, light users",1,0.24,135.85,99.85,18.9,"Onboarding journey: app activation, first standing order, welcome reward"
+756,2548,"Cash-only, no bills",2,0.13,242.07,93.81,18.84,Main-bank offer: AED reward for moving salary or setting up a bill payment
+757,9051,Overdraft-stressed,1,0.24,135.45,99.55,18.83,Financial-health offer: overdraft plan / restructuring before they leave
+758,2983,"Cash-only, no bills",2,0.13,240.9,93.36,18.72,Main-bank offer: AED reward for moving salary or setting up a bill payment
+759,3517,"Cash-only, no bills",2,0.13,238.09,92.27,18.45,Main-bank offer: AED reward for moving salary or setting up a bill payment
+760,2041,"Cash-only, no bills",2,0.13,236.91,91.81,18.34,Main-bank offer: AED reward for moving salary or setting up a bill payment
+761,2706,"Newer, light users",1,0.24,132.12,97.11,18.21,"Onboarding journey: app activation, first standing order, welcome reward"
+762,5387,Overdraft-stressed,1,0.24,132.11,97.1,18.21,Financial-health offer: overdraft plan / restructuring before they leave
+763,10343,Overdraft-stressed,1,0.24,132.09,97.08,18.21,Financial-health offer: overdraft plan / restructuring before they leave
+764,320,"Cash-only, no bills",2,0.13,235.25,91.17,18.18,Main-bank offer: AED reward for moving salary or setting up a bill payment
+765,2136,"Newer, light users",2,0.13,233.4,90.45,18.0,"Onboarding journey: app activation, first standing order, welcome reward"
+766,2675,"Newer, light users",1,0.24,129.37,95.08,17.71,"Onboarding journey: app activation, first standing order, welcome reward"
+767,2882,"Newer, light users",2,0.13,230.0,89.13,17.67,"Onboarding journey: app activation, first standing order, welcome reward"
+768,3827,"Cash-only, no bills",2,0.13,227.49,88.16,17.43,Main-bank offer: AED reward for moving salary or setting up a bill payment
+769,488,"Newer, light users",2,0.13,226.83,87.9,17.36,"Onboarding journey: app activation, first standing order, welcome reward"
+770,1398,"Newer, light users",2,0.13,225.54,87.4,17.24,"Onboarding journey: app activation, first standing order, welcome reward"
+771,150,"Cash-only, no bills",2,0.13,224.27,86.91,17.11,Main-bank offer: AED reward for moving salary or setting up a bill payment
+772,2340,"Cash-only, no bills",2,0.13,223.68,86.68,17.06,Main-bank offer: AED reward for moving salary or setting up a bill payment
+773,2918,"Newer, light users",2,0.13,221.79,85.95,16.87,"Onboarding journey: app activation, first standing order, welcome reward"
+774,3716,"Newer, light users",1,0.24,124.62,91.59,16.84,"Onboarding journey: app activation, first standing order, welcome reward"
+775,308,"Newer, light users",1,0.24,124.42,91.45,16.8,"Onboarding journey: app activation, first standing order, welcome reward"
+776,1138,"Newer, light users",1,0.24,123.93,91.09,16.71,"Onboarding journey: app activation, first standing order, welcome reward"
+777,318,Everyday main-bank,2,0.13,218.78,84.78,16.58,"Relationship check-in: loyalty reward, product review"
+778,585,"Newer, light users",1,0.24,123.09,90.47,16.56,"Onboarding journey: app activation, first standing order, welcome reward"
+779,1769,"Newer, light users",1,0.24,123.07,90.45,16.55,"Onboarding journey: app activation, first standing order, welcome reward"
+780,3571,Everyday main-bank,2,0.13,218.16,84.54,16.52,"Relationship check-in: loyalty reward, product review"
+781,10857,Overdraft-stressed,2,0.13,215.49,83.51,16.26,Financial-health offer: overdraft plan / restructuring before they leave
+782,3620,"Cash-only, no bills",2,0.13,215.39,83.47,16.25,Main-bank offer: AED reward for moving salary or setting up a bill payment
+783,2533,"Cash-only, no bills",2,0.13,213.92,82.9,16.11,Main-bank offer: AED reward for moving salary or setting up a bill payment
+784,1334,"Cash-only, no bills",2,0.13,213.54,82.75,16.07,Main-bank offer: AED reward for moving salary or setting up a bill payment
+785,2274,"Newer, light users",2,0.13,213.41,82.7,16.06,"Onboarding journey: app activation, first standing order, welcome reward"
+786,5033,Power users (loans & many orders),2,0.13,209.4,81.15,15.67,Relationship manager call: rate review on loan / deposits
+787,2077,"Cash-only, no bills",2,0.13,208.53,80.81,15.59,Main-bank offer: AED reward for moving salary or setting up a bill payment
+788,3945,"Newer, light users",2,0.13,207.95,80.59,15.53,"Onboarding journey: app activation, first standing order, welcome reward"
+789,1183,Everyday main-bank,2,0.13,207.71,80.49,15.51,"Relationship check-in: loyalty reward, product review"
+790,2461,"Newer, light users",1,0.24,116.71,85.78,15.38,"Onboarding journey: app activation, first standing order, welcome reward"
+791,4385,"Cash-only, no bills",2,0.13,206.24,79.92,15.37,Main-bank offer: AED reward for moving salary or setting up a bill payment
+792,5343,Overdraft-stressed,1,0.24,115.32,84.75,15.13,Financial-health offer: overdraft plan / restructuring before they leave
+793,3594,"Newer, light users",1,0.24,115.09,84.58,15.08,"Onboarding journey: app activation, first standing order, welcome reward"
+794,1122,"Cash-only, no bills",2,0.13,202.0,78.28,14.96,Main-bank offer: AED reward for moving salary or setting up a bill payment
+795,3632,"Newer, light users",2,0.13,201.69,78.16,14.93,"Onboarding journey: app activation, first standing order, welcome reward"
+796,4328,"Cash-only, no bills",2,0.13,199.83,77.44,14.74,Main-bank offer: AED reward for moving salary or setting up a bill payment
+797,2217,"Newer, light users",1,0.24,112.37,82.59,14.58,"Onboarding journey: app activation, first standing order, welcome reward"
+798,3048,"Newer, light users",2,0.13,197.55,76.56,14.52,"Onboarding journey: app activation, first standing order, welcome reward"
+799,64,"Newer, light users",2,0.13,197.15,76.4,14.49,"Onboarding journey: app activation, first standing order, welcome reward"
+800,758,"Newer, light users",1,0.24,110.81,81.44,14.3,"Onboarding journey: app activation, first standing order, welcome reward"
+801,2851,"Newer, light users",2,0.13,194.79,75.49,14.26,"Onboarding journey: app activation, first standing order, welcome reward"
+802,1522,"Newer, light users",2,0.13,193.93,75.15,14.17,"Onboarding journey: app activation, first standing order, welcome reward"
+803,5927,Overdraft-stressed,2,0.13,192.57,74.63,14.04,Financial-health offer: overdraft plan / restructuring before they leave
+804,774,"Cash-only, no bills",2,0.13,192.49,74.6,14.03,Main-bank offer: AED reward for moving salary or setting up a bill payment
+805,7520,Overdraft-stressed,2,0.13,191.67,74.28,13.95,Financial-health offer: overdraft plan / restructuring before they leave
+806,5369,Overdraft-stressed,1,0.24,108.27,79.57,13.83,Financial-health offer: overdraft plan / restructuring before they leave
+807,134,"Newer, light users",2,0.13,190.24,73.72,13.82,"Onboarding journey: app activation, first standing order, welcome reward"
+808,1685,"Newer, light users",2,0.13,187.96,72.84,13.6,"Onboarding journey: app activation, first standing order, welcome reward"
+809,476,"Newer, light users",1,0.24,105.62,77.63,13.34,"Onboarding journey: app activation, first standing order, welcome reward"
+810,961,"Newer, light users",2,0.13,184.47,71.49,13.26,"Onboarding journey: app activation, first standing order, welcome reward"
+811,1977,"Cash-only, no bills",2,0.13,184.45,71.48,13.26,Main-bank offer: AED reward for moving salary or setting up a bill payment
+812,643,"Newer, light users",2,0.13,183.55,71.13,13.17,"Onboarding journey: app activation, first standing order, welcome reward"
+813,1840,"Newer, light users",2,0.13,183.53,71.12,13.17,"Onboarding journey: app activation, first standing order, welcome reward"
+814,1028,"Newer, light users",1,0.24,104.31,76.66,13.1,"Onboarding journey: app activation, first standing order, welcome reward"
+815,587,"Newer, light users",1,0.24,102.71,75.49,12.81,"Onboarding journey: app activation, first standing order, welcome reward"
+816,9199,Overdraft-stressed,2,0.13,178.95,69.35,12.72,Financial-health offer: overdraft plan / restructuring before they leave
+817,1647,Everyday main-bank,2,0.13,177.76,68.89,12.61,"Relationship check-in: loyalty reward, product review"
+818,551,"Newer, light users",2,0.13,177.26,68.69,12.56,"Onboarding journey: app activation, first standing order, welcome reward"
+819,1321,Everyday main-bank,2,0.13,177.21,68.67,12.55,"Relationship check-in: loyalty reward, product review"
+820,3616,"Newer, light users",1,0.24,100.33,73.74,12.37,"Onboarding journey: app activation, first standing order, welcome reward"
+821,1181,"Newer, light users",2,0.13,175.04,67.83,12.34,"Onboarding journey: app activation, first standing order, welcome reward"
+822,4090,"Newer, light users",1,0.24,99.82,73.36,12.28,"Onboarding journey: app activation, first standing order, welcome reward"
+823,908,"Newer, light users",2,0.13,173.02,67.05,12.15,"Onboarding journey: app activation, first standing order, welcome reward"
+824,7033,Overdraft-stressed,1,0.24,98.13,72.12,11.97,Financial-health offer: overdraft plan / restructuring before they leave
+825,727,"Newer, light users",1,0.24,98.03,72.05,11.95,"Onboarding journey: app activation, first standing order, welcome reward"
+826,419,"Cash-only, no bills",2,0.13,170.88,66.22,11.94,Main-bank offer: AED reward for moving salary or setting up a bill payment
+827,5767,Everyday main-bank,2,0.13,169.44,65.66,11.8,"Relationship check-in: loyalty reward, product review"
+828,89,"Newer, light users",2,0.13,167.66,64.97,11.63,"Onboarding journey: app activation, first standing order, welcome reward"
+829,620,"Newer, light users",1,0.24,96.23,70.73,11.62,"Onboarding journey: app activation, first standing order, welcome reward"
+830,3885,"Newer, light users",2,0.13,167.31,64.84,11.59,"Onboarding journey: app activation, first standing order, welcome reward"
+831,3246,Everyday main-bank,2,0.13,165.19,64.01,11.39,"Relationship check-in: loyalty reward, product review"
+832,315,"Newer, light users",1,0.24,94.92,69.76,11.38,"Onboarding journey: app activation, first standing order, welcome reward"
+833,4287,"Cash-only, no bills",2,0.13,164.42,63.72,11.31,Main-bank offer: AED reward for moving salary or setting up a bill payment
+834,3660,"Newer, light users",1,0.24,94.28,69.29,11.26,"Onboarding journey: app activation, first standing order, welcome reward"
+835,1014,"Newer, light users",2,0.13,162.87,63.12,11.16,"Onboarding journey: app activation, first standing order, welcome reward"
+836,3490,"Newer, light users",1,0.24,93.6,68.79,11.14,"Onboarding journey: app activation, first standing order, welcome reward"
+837,3573,"Newer, light users",2,0.13,161.97,62.77,11.08,"Onboarding journey: app activation, first standing order, welcome reward"
+838,3139,"Newer, light users",2,0.13,161.37,62.53,11.02,"Onboarding journey: app activation, first standing order, welcome reward"
+839,3110,"Newer, light users",2,0.13,160.8,62.32,10.96,"Onboarding journey: app activation, first standing order, welcome reward"
+840,838,"Newer, light users",1,0.24,92.15,67.73,10.87,"Onboarding journey: app activation, first standing order, welcome reward"
+841,3592,Pensioners,2,0.13,156.03,60.46,10.5,Service call: pension-account benefits
+842,2892,"Newer, light users",1,0.24,89.75,65.97,10.43,"Onboarding journey: app activation, first standing order, welcome reward"
+843,5429,Overdraft-stressed,1,0.24,89.19,65.55,10.33,Financial-health offer: overdraft plan / restructuring before they leave
+844,2765,"Newer, light users",2,0.13,153.9,59.64,10.3,"Onboarding journey: app activation, first standing order, welcome reward"
+845,7418,Overdraft-stressed,2,0.13,153.64,59.54,10.27,Financial-health offer: overdraft plan / restructuring before they leave
+846,1787,Overdraft-stressed,2,0.13,153.54,59.5,10.26,Financial-health offer: overdraft plan / restructuring before they leave
+847,1430,"Newer, light users",1,0.24,87.54,64.34,10.02,"Onboarding journey: app activation, first standing order, welcome reward"
+848,3417,"Newer, light users",2,0.13,149.86,58.07,9.9,"Onboarding journey: app activation, first standing order, welcome reward"
+849,1721,"Newer, light users",1,0.24,86.4,63.5,9.81,"Onboarding journey: app activation, first standing order, welcome reward"
+850,708,"Newer, light users",1,0.24,85.54,62.87,9.65,"Onboarding journey: app activation, first standing order, welcome reward"
+851,236,"Newer, light users",1,0.24,85.46,62.81,9.64,"Onboarding journey: app activation, first standing order, welcome reward"
+852,3715,"Newer, light users",1,0.24,85.2,62.62,9.59,"Onboarding journey: app activation, first standing order, welcome reward"
+853,4439,"Newer, light users",2,0.13,145.95,56.56,9.52,"Onboarding journey: app activation, first standing order, welcome reward"
+854,3962,"Newer, light users",1,0.24,84.81,62.34,9.52,"Onboarding journey: app activation, first standing order, welcome reward"
+855,5472,Overdraft-stressed,1,0.24,84.77,62.3,9.51,Financial-health offer: overdraft plan / restructuring before they leave
+856,4347,"Newer, light users",2,0.13,145.2,56.27,9.45,"Onboarding journey: app activation, first standing order, welcome reward"
+857,4081,Overdraft-stressed,2,0.13,143.99,55.8,9.34,Financial-health offer: overdraft plan / restructuring before they leave
+858,2176,Overdraft-stressed,2,0.13,141.21,54.72,9.07,Financial-health offer: overdraft plan / restructuring before they leave
+859,2722,Pensioners,2,0.13,141.03,54.65,9.05,Service call: pension-account benefits
+860,3951,"Newer, light users",2,0.13,140.52,54.46,9.0,"Onboarding journey: app activation, first standing order, welcome reward"
+861,703,"Newer, light users",2,0.13,140.02,54.26,8.95,"Onboarding journey: app activation, first standing order, welcome reward"
+862,3888,"Newer, light users",1,0.24,81.29,59.74,8.87,"Onboarding journey: app activation, first standing order, welcome reward"
+863,4093,"Newer, light users",2,0.13,138.09,53.52,8.76,"Onboarding journey: app activation, first standing order, welcome reward"
+864,1455,"Newer, light users",2,0.13,134.63,52.17,8.43,"Onboarding journey: app activation, first standing order, welcome reward"
+865,2346,Overdraft-stressed,2,0.13,133.02,51.55,8.27,Financial-health offer: overdraft plan / restructuring before they leave
+866,740,"Newer, light users",2,0.13,131.01,50.77,8.08,"Onboarding journey: app activation, first standing order, welcome reward"
+867,7203,"Newer, light users",1,0.24,75.92,55.8,7.89,"Onboarding journey: app activation, first standing order, welcome reward"
+868,2335,Overdraft-stressed,2,0.13,128.45,49.78,7.83,Financial-health offer: overdraft plan / restructuring before they leave
+869,182,"Newer, light users",1,0.24,74.34,54.64,7.6,"Onboarding journey: app activation, first standing order, welcome reward"
+870,2495,"Newer, light users",2,0.13,125.96,48.81,7.59,"Onboarding journey: app activation, first standing order, welcome reward"
+871,3138,"Newer, light users",2,0.13,123.63,47.91,7.36,"Onboarding journey: app activation, first standing order, welcome reward"
+872,1236,"Newer, light users",2,0.13,118.54,45.94,6.87,"Onboarding journey: app activation, first standing order, welcome reward"
+873,1735,"Newer, light users",1,0.24,69.46,51.05,6.7,"Onboarding journey: app activation, first standing order, welcome reward"
+874,1974,"Newer, light users",1,0.24,68.77,50.55,6.57,"Onboarding journey: app activation, first standing order, welcome reward"
+875,4588,Overdraft-stressed,1,0.24,68.64,50.45,6.55,Financial-health offer: overdraft plan / restructuring before they leave
+876,3734,Overdraft-stressed,1,0.24,68.17,50.1,6.46,Financial-health offer: overdraft plan / restructuring before they leave
+877,6051,Overdraft-stressed,2,0.13,113.71,44.07,6.4,Financial-health offer: overdraft plan / restructuring before they leave
+878,451,"Newer, light users",2,0.13,113.58,44.01,6.39,"Onboarding journey: app activation, first standing order, welcome reward"
+879,2566,"Newer, light users",1,0.24,67.36,49.51,6.31,"Onboarding journey: app activation, first standing order, welcome reward"
+880,3512,"Newer, light users",2,0.13,106.93,41.44,5.75,"Onboarding journey: app activation, first standing order, welcome reward"
+881,1687,Pensioners,2,0.13,99.68,38.63,5.04,Service call: pension-account benefits
+882,2021,"Newer, light users",2,0.13,97.73,37.87,4.85,"Onboarding journey: app activation, first standing order, welcome reward"
+883,1505,Overdraft-stressed,2,0.13,96.04,37.22,4.69,Financial-health offer: overdraft plan / restructuring before they leave
+884,5700,Overdraft-stressed,2,0.13,94.0,36.43,4.49,Financial-health offer: overdraft plan / restructuring before they leave
+885,2300,"Newer, light users",2,0.13,93.03,36.05,4.4,"Onboarding journey: app activation, first standing order, welcome reward"
+886,58,Overdraft-stressed,2,0.13,91.86,35.6,4.28,Financial-health offer: overdraft plan / restructuring before they leave
+887,1589,"Newer, light users",2,0.13,91.47,35.45,4.25,"Onboarding journey: app activation, first standing order, welcome reward"
+888,2601,"Newer, light users",2,0.13,86.6,33.56,3.78,"Onboarding journey: app activation, first standing order, welcome reward"
+889,2260,Overdraft-stressed,2,0.13,81.15,31.45,3.25,Financial-health offer: overdraft plan / restructuring before they leave
+890,3187,"Newer, light users",2,0.13,79.94,30.98,3.13,"Onboarding journey: app activation, first standing order, welcome reward"
+891,671,"Newer, light users",2,0.13,78.83,30.55,3.02,"Onboarding journey: app activation, first standing order, welcome reward"
+892,9635,Pensioners,2,0.13,75.69,29.33,2.72,Service call: pension-account benefits
+893,3345,Overdraft-stressed,1,0.24,46.91,34.48,2.56,Financial-health offer: overdraft plan / restructuring before they leave
+894,2481,"Newer, light users",2,0.13,70.65,27.38,2.23,"Onboarding journey: app activation, first standing order, welcome reward"
+895,5092,Overdraft-stressed,1,0.24,39.03,28.68,1.11,Financial-health offer: overdraft plan / restructuring before they leave
+896,138,"Newer, light users",2,0.13,58.4,22.63,1.04,"Onboarding journey: app activation, first standing order, welcome reward"
+897,2305,Overdraft-stressed,2,0.13,32.62,12.64,-1.45,Financial-health offer: overdraft plan / restructuring before they leave
+898,4059,Overdraft-stressed,1,0.24,15.24,11.2,-3.26,Financial-health offer: overdraft plan / restructuring before they leave

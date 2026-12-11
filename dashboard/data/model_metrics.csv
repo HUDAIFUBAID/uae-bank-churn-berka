@@ -1,0 +1,7 @@
+metric,value
+ROC-AUC,0.905
+PR-AUC,0.292
+PR-AUC (random guess),0.045
+Churners caught in top 10%,0.55
+Churners caught in top 20%,0.84
+Lift in top 10%,5.5

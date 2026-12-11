@@ -1,0 +1,11 @@
+risk_decile,risk_group,risk_group_order,decile_churn_rate
+1,High risk (top 20%),1,0.245
+2,High risk (top 20%),1,0.1292
+3,Medium risk,2,0.0424
+4,Medium risk,2,0.02
+5,Low risk,3,0.0067
+6,Low risk,3,0.0
+7,Low risk,3,0.0
+8,Low risk,3,0.0
+9,Low risk,3,0.0
+10,Low risk,3,0.0022

@@ -1,0 +1,7 @@
+segment_id,segment,description,recommended_action
+1,Overdraft-stressed,Balance went negative in the last year,Financial-health offer: overdraft plan / restructuring before they leave
+2,"Cash-only, no bills","High balances, but no bills or transfers - a cash box, not their main bank",Main-bank offer: AED reward for moving salary or setting up a bill payment
+3,"Newer, light users","Newest accounts, lowest activity and income","Onboarding journey: app activation, first standing order, welcome reward"
+4,Power users (loans & many orders),"Most standing orders and transfers, half have a loan",Relationship manager call: rate review on loan / deposits
+5,Everyday main-bank,Pay household bills and make regular transfers from the account,"Relationship check-in: loyalty reward, product review"
+6,Pensioners,"Monthly pension income, average age 71",Service call: pension-account benefits
